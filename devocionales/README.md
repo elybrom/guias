@@ -44,6 +44,25 @@ El archivo es un **arreglo JSON** de objetos. Campos:
 | `oracion` | string | sí | Oración breve, concreta, ligada al pasaje. |
 | `bible_gateway` | string | sí | URL al texto completo: `https://www.biblegateway.com/passage/?search=Jueces+1&version=RVR1960` (ajusta libro y capítulo). |
 
+### Campos opcionales (mapa, pueblos, notitas, juez)
+
+Todos son **opcionales**: una entrada sin ellos sigue funcionando. Para Jueces, la app ya toma estos datos de [`atlas.json`](./atlas.json) (clave `capitulos["jueces-N"]`) y los **combina** con lo que traiga la entrada; lo de la entrada se añade (no borra lo del atlas). Para libros nuevos (Rut, 1 Samuel…) puedes ponerlos en la entrada o, mejor, añadir `capitulos["rut-1"]`, etc. al atlas.
+
+| Campo | Tipo | Descripción |
+|---|---|---|
+| `lugares` | arreglo | Pines del mapa. Cada elemento es un **id** de `atlas.lugares` (p. ej. `"gaza"`) o un objeto `{ "nombre", "lat", "lng", "precision": "sitio"\|"aprox"\|"debatido", "nota", "refs": ["Jueces 16:1"], "tipo": "region" (opcional) }`. Al tocar el pin se abre una notita con la nota y las referencias. Marca `aprox` o `debatido` cuando la ubicación no es segura. |
+| `pueblos` | arreglo | Ids de `atlas.pueblos` (`"filisteos"`, `"amonitas"`, …) u objetos con la misma forma que en el atlas. |
+| `notitas` | arreglo | Preguntas tipo sticky note. Objeto: `{ "pregunta", "observacion", "refs": [], "cita": { "ref", "texto" }, "contexto", "interpretacion", "doctrina", "aplicacion", "color": "rosa"\|"azul"\|"ama" }`. Solo `pregunta` es obligatoria; cada capa se muestra con su etiqueta (Lo que dice el texto / Contexto histórico / Interpretación / Doctrina / Para ti). `cita.texto` debe ser RVR1960 **exacta**. |
+| `juez` | string | Id de `atlas.jueces` (p. ej. `"sanson"`) para situar el día en el viaje en el tiempo. |
+
+Ejemplo:
+
+```json
+"lugares": ["gaza", "sorec", { "nombre": "Belén", "lat": 31.705, "lng": 35.2, "precision": "sitio", "nota": "Pueblo de Noemí.", "refs": ["Rut 1:1"] }],
+"pueblos": ["moabitas"],
+"notitas": [{ "pregunta": "¿Por qué fueron a Moab?", "observacion": "Hubo hambre en la tierra (Rut 1:1).", "refs": ["Rut 1:1"], "aplicacion": "…" }],
+"juez": "epilogo"
+
 ### Ejemplo mínimo de estructura
 
 ```json
@@ -78,8 +97,31 @@ La primera entrada (2026-11-12, Jueces 1) ya está escrita en este archivo como 
 ## Relación con la app
 
 - Marcar el devocional de hoy como leído alimenta la **racha** (`localStorage`) y, si el pasaje es un capítulo de un libro ya desplegado (p. ej. Jueces), también el progreso de ese capítulo.
-- El libro de **Jueces** está desarrollado entero, capítulo por capítulo, dentro de `index.html` (introducción, contexto, mapa, línea de tiempo, quizzes). El JSON diario no sustituye esa guía: es la lectura de cada día, en secuencia.
+- El libro de **Jueces** está desarrollado entero, capítulo por capítulo, dentro de `index.html` (introducción, contexto, mapa interactivo, viaje en el tiempo, pueblos, notitas, quizzes). El JSON diario no sustituye esa guía: es la lectura de cada día, en secuencia.
 - Tras un `git push`, GitHub Pages puede tardar un minuto. La app usa cache-busting para no quedar atrapada en un `diarios.json` viejo.
+
+## atlas.json (mapas, pueblos, notitas y viaje en el tiempo)
+
+La app carga [`atlas.json`](./atlas.json) al iniciar (con cache-busting). Si falla, todo lo demás sigue funcionando y el mapa cae al esquema ilustrado. Estructura:
+
+- `periodo`: nota sobre la cronología de los jueces (≈1380 o ≈1200 → ≈1050 a. C.; **aproximada y debatida**).
+- `lugares`: `{ id: { nombre, lat, lng, precision, nota, refs, tipo? } }`. Coordenadas aproximadas para orientarse, no para ubicar ruinas.
+- `pueblos`: `{ id: { nombre, quienes, donde, se_sabe, refs, en_jueces, debate?, img?, img_cap?, img_credito?, emoji, color, lat?, lng? } }`. Si no hay imagen antigua real, se muestra una **ilustración decorativa rotulada como tal**; nunca se presenta un rostro inventado como retrato.
+- `jueces`: nodos del viaje en el tiempo (`id, nombre, tipo: "juez"|"menor"|"mal"|"nota", opresor, opresion, anios, caps, de, resumen, refs, lugar?`). Los números son los que da el texto; el orden es el del libro, no una escala de años.
+- `capitulos`: `{ "jueces-16": { lugares: [ids], pueblos: [ids], notitas: [...], juez: "sanson" } }`.
+
+Rutas nuevas: `#/mapa`, `#/mapa/c/N`, `#/linea`, `#/linea/ID`, `#/pueblos`, `#/pueblos/ID`, `#/notitas`, y pestañas en cada capítulo y devocional: `#/libro/jueces/c/N/(mapa|pueblos|notitas|tiempo)`, `#/hoy/completo/(…)`, `#/archivo/FECHA/(…)`. El modo presentación (`…/presentacion`) incluye ahora diapositivas de mapa, viaje en el tiempo, notitas y pueblos.
+
+### Para la rutina diaria
+
+1. Escribe la entrada como siempre. Si el capítulo tiene lugares o pueblos, añade `lugares`, `pueblos`, `juez` y 2 o 3 `notitas` (en la entrada, o en `atlas.json` bajo `capitulos["libro-N"]`).
+2. Reutiliza ids existentes; si creas un lugar o pueblo nuevo, agrégalo a `atlas.lugares` / `atlas.pueblos` con `precision` honesta y referencias reales.
+3. Cada texto entre «» debe ser RVR1960 palabra por palabra. Lo que no sea cita, ponlo sin comillas o con “”.
+4. Valida: `python3 -m json.tool diarios.json` y `python3 -m json.tool atlas.json`. No borres entradas.
+
+### Lectura en el teléfono (modo presentación)
+
+El texto largo se divide en varias diapositivas (marcadas 1/3, 2/3…, con «(sigue)»). La letra del recuadro es Fraunces de unos 20 px sobre crema con tinta oscura. Si una diapositiva aún necesita desplazarse, aparece el aviso «Hay más texto · desliza hacia arriba». Las flechas están abajo para no tapar el texto.
 
 ## Fotos y créditos visuales
 
@@ -99,6 +141,25 @@ Las imágenes viven en [`img/`](./img/), en WebP optimizado para teléfono. Los 
 - Flores secas: Ore Liete, dominio público. *File:Dried flowers.jpg*.
 
 Las obras CC BY-SA se reutilizan con atribución. El recorte y la conversión a WebP, cuando aplica, se ofrecen bajo la misma licencia que el original.
+
+### Pueblos (Wikimedia Commons)
+
+Imágenes antiguas reales (objetos o relieves de cada pueblo, no retratos), reducidas a WebP ≤720 px:
+
+- Filisteos: dibujo del relieve de Medinet Habu (prisioneros peleset), Oltau, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). *File:02010 Sea People, Medinet Habu Ramses III. Tempel Nordostwand cropped.jpg*.
+- Moabitas: estela de Mesa (Louvre, AO 5066), dominio público. *File:Mesha stele (Louvre, AO 5066).jpg*.
+- Amonitas: estatua de un rey amonita (Museo de Jordania), Makeandtoss, CC0. *File:Statue of an Ammonite deified King on display at the Jordan Museum.jpg*.
+- Heteos: Yazılıkaya, cámara A, Bernard Gagnon, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). *File:Chamber A, Yazilikaya 01.jpg*.
+- Cananeos: marfil de Meguido (arpa ante un rey cananeo), dominio público. *File:Kinnor played before a Canaanite king.jpg*.
+- Amorreos: estela de Hammurabi, detalle (Louvre), Mbzt, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0). *File:P1050763 Louvre code Hammurabi face rwk.JPG*.
+- Sidonios: sarcófago de Eshmunazar II, Eric Chan, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). *File:Eshmunazar II sarcophagus.jpg*.
+- Jebuseos: carta de Amarna de Abdi-Heba de Jerusalén (Vorderasiatisches Museum, Berlín), Osama Shukir Muhammed Amin, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+
+Ferezeos, heveos, gergeseos, gesureos, madianitas y amalecitas no tienen imagen antigua identificada: la app muestra una ilustración decorativa con la leyenda «Ilustración decorativa · no hay retrato antiguo».
+
+### Mapas
+
+Mapa interactivo con [Leaflet](https://leafletjs.com) 1.9.4 (BSD-2, vía jsDelivr). Fondo de relieve: Esri World Terrain Base (© Esri; fuente: USGS, Esri, TANA, DeLorme, NPS), sin nombres ni fronteras modernas. Sin conexión, la app usa el mapa SVG ilustrado.
 
 ### Unsplash y Pexels
 

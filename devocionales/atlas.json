@@ -1,0 +1,1929 @@
+{
+ "version": 1,
+ "nota": "Datos de mapas, pueblos, línea del tiempo y notitas para devocionales. Ver README.md.",
+ "periodo": {
+  "titulo": "¿Cuándo pasó esto?",
+  "texto": "La Biblia no da años de calendario. Los estudiosos proponen dos marcos principales. Uno, a partir de 1 Reyes 6:1 (480 años desde la salida de Egipto hasta el templo de Salomón) y de Jueces 11:26 (300 años), sitúa a los jueces aproximadamente entre 1380 y 1050 a.C. Otro, que fecha el éxodo en el siglo XIII a.C., los sitúa aproximadamente entre 1200 y 1050 a.C. Las dos fechas son aproximadas y debatidas.",
+  "suma": "Si se suman uno tras otro los años que da el libro, el total es largo; por eso muchos piensan que algunos jueces actuaron al mismo tiempo en regiones distintas. El texto no lo aclara.",
+  "inicio": "≈1380 o ≈1200 a.C.",
+  "fin": "≈1050 a.C."
+ },
+ "lugares": {
+  "hazor": {
+   "nombre": "Hazor",
+   "lat": 33.0167,
+   "lng": 35.5669,
+   "precision": "sitio",
+   "nota": "Sede de Jabín, «rey de Canaán, el cual reinó en Hazor». Hoy Tel Hazor, al norte del mar de Galilea.",
+   "refs": [
+    "Jueces 4:2",
+    "Jueces 4:17"
+   ],
+   "tipo": "pin"
+  },
+  "cedes": {
+   "nombre": "Cedes de Neftalí",
+   "lat": 33.1116,
+   "lng": 35.5295,
+   "precision": "debatido",
+   "nota": "Ciudad de Barac (4:6). Suele ubicarse en Tel Cedes, en la Alta Galilea; algunos proponen otro sitio cerca del mar de Galilea.",
+   "refs": [
+    "Jueces 4:6"
+   ],
+   "tipo": "pin"
+  },
+  "tabor": {
+   "nombre": "Monte Tabor",
+   "lat": 32.6872,
+   "lng": 35.3903,
+   "precision": "sitio",
+   "nota": "Débora le dice a Barac que junte gente en el monte de Tabor; desde ahí baja contra Sísara.",
+   "refs": [
+    "Jueces 4:6",
+    "Jueces 4:14"
+   ],
+   "tipo": "pin"
+  },
+  "cison": {
+   "nombre": "Arroyo de Cisón",
+   "lat": 32.655,
+   "lng": 35.17,
+   "precision": "aprox",
+   "nota": "Jehová atrae a Sísara «al arroyo de Cisón» (4:7). El cántico dice: «Los barrió el torrente de Cisón» (5:21). Pin en un tramo aproximado del arroyo.",
+   "refs": [
+    "Jueces 4:7",
+    "Jueces 4:13",
+    "Jueces 5:21"
+   ],
+   "tipo": "pin"
+  },
+  "meguido": {
+   "nombre": "Meguido",
+   "lat": 32.5853,
+   "lng": 35.1844,
+   "precision": "sitio",
+   "nota": "Ciudad cananea que Manasés no echó (1:27). El cántico ubica la batalla «en Taanac, junto a las aguas de Meguido» (5:19).",
+   "refs": [
+    "Jueces 1:27",
+    "Jueces 5:19"
+   ],
+   "tipo": "pin"
+  },
+  "taanac": {
+   "nombre": "Taanac",
+   "lat": 32.5197,
+   "lng": 35.2211,
+   "precision": "sitio",
+   "nota": "Ciudad cananea del valle (1:27). Escenario del cántico de Débora (5:19).",
+   "refs": [
+    "Jueces 1:27",
+    "Jueces 5:19"
+   ],
+   "tipo": "pin"
+  },
+  "betsean": {
+   "nombre": "Bet-seán",
+   "lat": 32.504,
+   "lng": 35.503,
+   "precision": "sitio",
+   "nota": "Manasés no arrojó a los de Bet-seán (1:27). Ciudad del valle, con fuerte presencia egipcia en esa época según la arqueología.",
+   "refs": [
+    "Jueces 1:27"
+   ],
+   "tipo": "pin"
+  },
+  "gezer": {
+   "nombre": "Gezer",
+   "lat": 31.859,
+   "lng": 34.919,
+   "precision": "sitio",
+   "nota": "«Tampoco Efraín arrojó al cananeo que habitaba en Gezer» (1:29).",
+   "refs": [
+    "Jueces 1:29"
+   ],
+   "tipo": "pin"
+  },
+  "bezec": {
+   "nombre": "Bezec",
+   "lat": 32.37,
+   "lng": 35.38,
+   "precision": "debatido",
+   "nota": "Judá y Simeón vencen al cananeo y al ferezeo en Bezec y capturan a Adoni-bezec (1:4-7). El sitio exacto se discute.",
+   "refs": [
+    "Jueces 1:4",
+    "Jueces 1:5"
+   ],
+   "tipo": "pin"
+  },
+  "jebus": {
+   "nombre": "Jerusalén (Jebús)",
+   "lat": 31.773,
+   "lng": 35.235,
+   "precision": "sitio",
+   "nota": "Benjamín no echó al jebuseo de Jerusalén (1:21). En el cap. 19 el levita no quiere dormir en «Jebús, que es Jerusalén» por ser ciudad de extranjeros.",
+   "refs": [
+    "Jueces 1:8",
+    "Jueces 1:21",
+    "Jueces 19:10"
+   ],
+   "tipo": "pin"
+  },
+  "hebron": {
+   "nombre": "Hebrón",
+   "lat": 31.5286,
+   "lng": 35.0969,
+   "precision": "sitio",
+   "nota": "Judá vence en Hebrón (1:10). Sansón sube las puertas de Gaza «a la cumbre del monte que está delante de Hebrón» (16:3): el texto no dice si hasta Hebrón misma.",
+   "refs": [
+    "Jueces 1:10",
+    "Jueces 16:3"
+   ],
+   "tipo": "pin"
+  },
+  "gaza": {
+   "nombre": "Gaza",
+   "lat": 31.5075,
+   "lng": 34.4597,
+   "precision": "sitio",
+   "nota": "Una de las cinco ciudades de los príncipes filisteos (Josué 13:3). Sansón arranca sus puertas (16:1-3); allí lo llevan ciego a moler (16:21) y allí cae la casa de Dagón.",
+   "refs": [
+    "Jueces 1:18",
+    "Jueces 6:4",
+    "Jueces 16:1",
+    "Jueces 16:21"
+   ],
+   "tipo": "pin"
+  },
+  "ascalon": {
+   "nombre": "Ascalón",
+   "lat": 31.6667,
+   "lng": 34.5667,
+   "precision": "sitio",
+   "nota": "Ciudad filistea de la costa (Josué 13:3). Sansón mata ahí a treinta hombres para pagar la apuesta del enigma (14:19).",
+   "refs": [
+    "Jueces 1:18",
+    "Jueces 14:19"
+   ],
+   "tipo": "pin"
+  },
+  "ecron": {
+   "nombre": "Ecrón",
+   "lat": 31.778,
+   "lng": 34.849,
+   "precision": "sitio",
+   "nota": "Ciudad filistea (Josué 13:3); hoy Tel Miqne. Judá la toma en el prólogo (1:18).",
+   "refs": [
+    "Jueces 1:18"
+   ],
+   "tipo": "pin"
+  },
+  "betel": {
+   "nombre": "Bet-el (Luz)",
+   "lat": 31.9283,
+   "lng": 35.2383,
+   "precision": "sitio",
+   "nota": "La casa de José sube contra Bet-el, antes llamada Luz (1:22-23). La palmera de Débora está entre Ramá y Bet-el (4:5).",
+   "refs": [
+    "Jueces 1:22",
+    "Jueces 1:23",
+    "Jueces 4:5"
+   ],
+   "tipo": "pin"
+  },
+  "rama": {
+   "nombre": "Ramá",
+   "lat": 31.8536,
+   "lng": 35.2333,
+   "precision": "sitio",
+   "nota": "Débora juzga bajo una palmera «entre Ramá y Bet-el, en el monte de Efraín» (4:5).",
+   "refs": [
+    "Jueces 4:5"
+   ],
+   "tipo": "pin"
+  },
+  "gilgal": {
+   "nombre": "Gilgal",
+   "lat": 31.86,
+   "lng": 35.5,
+   "precision": "aprox",
+   "nota": "El ángel de Jehová sube de Gilgal a Boquim (2:1). Aod se vuelve «desde los ídolos que están en Gilgal» (3:19). Cerca de Jericó; el sitio exacto no se ha fijado.",
+   "refs": [
+    "Jueces 2:1",
+    "Jueces 3:19"
+   ],
+   "tipo": "pin"
+  },
+  "timnatsera": {
+   "nombre": "Timnat-sera",
+   "lat": 32.0083,
+   "lng": 35.1111,
+   "precision": "debatido",
+   "nota": "Allí sepultan a Josué, en el monte de Efraín (2:9). Suele identificarse con Khirbet Tibnah.",
+   "refs": [
+    "Jueces 2:9"
+   ],
+   "tipo": "pin"
+  },
+  "jerico": {
+   "nombre": "Jericó, «la ciudad de las palmeras»",
+   "lat": 31.8711,
+   "lng": 35.4439,
+   "precision": "sitio",
+   "nota": "Eglón de Moab, con Amón y Amalec, «tomó la ciudad de las palmeras» (3:13). Deuteronomio 34:3 llama así a Jericó.",
+   "refs": [
+    "Jueces 1:16",
+    "Jueces 3:13"
+   ],
+   "tipo": "pin"
+  },
+  "vados": {
+   "nombre": "Vados del Jordán",
+   "lat": 32.0,
+   "lng": 35.545,
+   "precision": "aprox",
+   "nota": "Pasos para cruzar el río. Aod toma «los vados del Jordán a Moab» (3:28); Gedeón y Efraín cortan el paso a Madián (7:24); en el cap. 12 son el lugar de Shibolet. Zona aproximada: hubo varios vados.",
+   "refs": [
+    "Jueces 3:28",
+    "Jueces 7:24",
+    "Jueces 12:5",
+    "Jueces 12:6"
+   ],
+   "tipo": "pin"
+  },
+  "efrain": {
+   "nombre": "Monte de Efraín",
+   "lat": 32.07,
+   "lng": 35.2,
+   "precision": "aprox",
+   "nota": "La región montañosa del centro. Aod toca el cuerno ahí (3:27); Débora juzga ahí (4:5); Tola vive en Samir, en el monte de Efraín (10:1).",
+   "refs": [
+    "Jueces 3:27",
+    "Jueces 4:5",
+    "Jueces 10:1"
+   ],
+   "tipo": "region"
+  },
+  "ofra": {
+   "nombre": "Ofra de Abiezer",
+   "lat": 32.607,
+   "lng": 35.289,
+   "precision": "debatido",
+   "nota": "Allí el ángel encuentra a Gedeón sacudiendo el trigo en el lagar (6:11), y allí queda después el efod (8:27). La ubicación es incierta; Afula es una de las propuestas.",
+   "refs": [
+    "Jueces 6:11",
+    "Jueces 6:24",
+    "Jueces 8:27"
+   ],
+   "tipo": "pin"
+  },
+  "jezreel": {
+   "nombre": "Valle de Jezreel",
+   "lat": 32.6,
+   "lng": 35.25,
+   "precision": "aprox",
+   "nota": "Madián, Amalec y los del oriente «acamparon en el valle de Jezreel» (6:33).",
+   "refs": [
+    "Jueces 6:33"
+   ],
+   "tipo": "region"
+  },
+  "harod": {
+   "nombre": "Fuente de Harod",
+   "lat": 32.5603,
+   "lng": 35.3908,
+   "precision": "sitio",
+   "nota": "Gedeón acampa junto a la fuente de Harod; el campamento de Madián está al norte, junto al collado de More (7:1).",
+   "refs": [
+    "Jueces 7:1"
+   ],
+   "tipo": "pin"
+  },
+  "more": {
+   "nombre": "Collado de More",
+   "lat": 32.615,
+   "lng": 35.355,
+   "precision": "aprox",
+   "nota": "Al norte de Harod, en el valle, acampa Madián (7:1).",
+   "refs": [
+    "Jueces 7:1"
+   ],
+   "tipo": "pin"
+  },
+  "sucot": {
+   "nombre": "Sucot",
+   "lat": 32.196,
+   "lng": 35.623,
+   "precision": "debatido",
+   "nota": "Gedeón pide pan para su gente y los principales de Sucot se lo niegan (8:5-6, 14-16). Suele identificarse con Tell Deir Alla.",
+   "refs": [
+    "Jueces 8:5",
+    "Jueces 8:16"
+   ],
+   "tipo": "pin"
+  },
+  "peniel": {
+   "nombre": "Peniel",
+   "lat": 32.1833,
+   "lng": 35.7,
+   "precision": "debatido",
+   "nota": "También le niegan ayuda a Gedeón (8:8); él derriba su torre (8:17). Ubicación propuesta junto al Jaboc.",
+   "refs": [
+    "Jueces 8:8",
+    "Jueces 8:17"
+   ],
+   "tipo": "pin"
+  },
+  "siquem": {
+   "nombre": "Siquem",
+   "lat": 32.2135,
+   "lng": 35.2817,
+   "precision": "sitio",
+   "nota": "Ciudad del pacto de Josué 24. Allí vivía la concubina de Gedeón, madre de Abimelec (8:31), y allí lo hacen rey (9:6). Hoy Tell Balata, junto a Nablus.",
+   "refs": [
+    "Jueces 8:31",
+    "Jueces 9:1",
+    "Jueces 9:6"
+   ],
+   "tipo": "pin"
+  },
+  "gerizim": {
+   "nombre": "Monte Gerizim",
+   "lat": 32.2009,
+   "lng": 35.2733,
+   "precision": "sitio",
+   "nota": "Jotam sube a la cumbre del monte Gerizim y desde ahí grita su parábola (9:7).",
+   "refs": [
+    "Jueces 9:7"
+   ],
+   "tipo": "pin"
+  },
+  "tebes": {
+   "nombre": "Tebes",
+   "lat": 32.3214,
+   "lng": 35.3694,
+   "precision": "debatido",
+   "nota": "Abimelec la sitia; una mujer deja caer un pedazo de rueda de molino sobre su cabeza (9:50-53). Suele identificarse con Tubas.",
+   "refs": [
+    "Jueces 9:50",
+    "Jueces 9:53"
+   ],
+   "tipo": "pin"
+  },
+  "galaad": {
+   "nombre": "Galaad",
+   "lat": 32.4,
+   "lng": 35.78,
+   "precision": "aprox",
+   "nota": "Región al oriente del Jordán. Tierra de Jair (10:3-4) y de Jefté (11:1); allí acampa Israel contra Amón (10:17).",
+   "refs": [
+    "Jueces 10:4",
+    "Jueces 10:17",
+    "Jueces 11:1"
+   ],
+   "tipo": "region"
+  },
+  "mizpagalaad": {
+   "nombre": "Mizpa (de Galaad)",
+   "lat": 32.29,
+   "lng": 35.7,
+   "precision": "debatido",
+   "nota": "Israel acampa en Mizpa (10:17); Jefté habla sus palabras delante de Jehová en Mizpa (11:11), y allí vuelve a su casa (11:34). Ubicación incierta: pin aproximado. No es la Mizpa de Benjamín de los capítulos 20 y 21.",
+   "refs": [
+    "Jueces 10:17",
+    "Jueces 11:11",
+    "Jueces 11:34"
+   ],
+   "tipo": "pin"
+  },
+  "raba": {
+   "nombre": "Amón (Rabá, hoy Amán)",
+   "lat": 31.9497,
+   "lng": 35.9328,
+   "precision": "sitio",
+   "nota": "Capital de los amonitas, en la meseta al oriente. Los hijos de Amón oprimen a Galaad dieciocho años (10:8).",
+   "refs": [
+    "Jueces 10:8",
+    "Jueces 11:4"
+   ],
+   "tipo": "region"
+  },
+  "moab": {
+   "nombre": "Moab (Dibón)",
+   "lat": 31.4989,
+   "lng": 35.7856,
+   "precision": "aprox",
+   "nota": "Meseta al oriente del mar Muerto. Dibón, una de sus ciudades, es donde apareció la Estela de Mesa.",
+   "refs": [
+    "Jueces 3:12",
+    "Jueces 11:15",
+    "Jueces 11:17"
+   ],
+   "tipo": "region"
+  },
+  "belen": {
+   "nombre": "Belén",
+   "lat": 31.705,
+   "lng": 35.207,
+   "precision": "debatido",
+   "nota": "Ibzán «de Belén» juzga siete años (12:8). El texto no dice si es Belén de Judá o la Belén de Zabulón (Josué 19:15).",
+   "refs": [
+    "Jueces 12:8",
+    "Jueces 12:10"
+   ],
+   "tipo": "pin"
+  },
+  "zora": {
+   "nombre": "Zora",
+   "lat": 31.7751,
+   "lng": 34.9854,
+   "precision": "sitio",
+   "nota": "Pueblo de Manoa, de la tribu de Dan (13:2). Sansón es sepultado «entre Zora y Estaol» (16:31).",
+   "refs": [
+    "Jueces 13:2",
+    "Jueces 13:25",
+    "Jueces 16:31"
+   ],
+   "tipo": "pin"
+  },
+  "estaol": {
+   "nombre": "Estaol",
+   "lat": 31.7811,
+   "lng": 35.01,
+   "precision": "aprox",
+   "nota": "El Espíritu comienza a manifestarse en Sansón «en los campamentos de Dan, entre Zora y Estaol» (13:25). Ubicación antigua aproximada.",
+   "refs": [
+    "Jueces 13:25",
+    "Jueces 16:31"
+   ],
+   "tipo": "pin"
+  },
+  "timnat": {
+   "nombre": "Timnat",
+   "lat": 31.785,
+   "lng": 34.9111,
+   "precision": "sitio",
+   "nota": "Allí Sansón ve a la mujer filistea (14:1). Hoy suele identificarse con Tel Batash, en el valle de Sorec.",
+   "refs": [
+    "Jueces 14:1",
+    "Jueces 14:5",
+    "Jueces 15:6"
+   ],
+   "tipo": "pin"
+  },
+  "sorec": {
+   "nombre": "Valle de Sorec",
+   "lat": 31.752,
+   "lng": 34.955,
+   "precision": "aprox",
+   "nota": "«Se enamoró de una mujer en el valle de Sorec, la cual se llamaba Dalila» (16:4). Es el valle que baja de la sierra de Judá hacia la llanura filistea, entre Zora y Timnat.",
+   "refs": [
+    "Jueces 16:4"
+   ],
+   "tipo": "region"
+  },
+  "silo": {
+   "nombre": "Silo",
+   "lat": 32.0556,
+   "lng": 35.2897,
+   "precision": "sitio",
+   "nota": "«Todo el tiempo que la casa de Dios estuvo en Silo» (18:31). Allí los benjamitas arrebatan a las hijas que danzaban (21:19-21).",
+   "refs": [
+    "Jueces 18:31",
+    "Jueces 21:19"
+   ],
+   "tipo": "pin"
+  },
+  "dan": {
+   "nombre": "Lais / Dan",
+   "lat": 33.2486,
+   "lng": 35.6522,
+   "precision": "sitio",
+   "nota": "Los danitas toman Lais, una ciudad tranquila, y la llaman Dan (18:27-29). Hoy Tel Dan.",
+   "refs": [
+    "Jueces 18:7",
+    "Jueces 18:27",
+    "Jueces 18:29"
+   ],
+   "tipo": "pin"
+  },
+  "gabaa": {
+   "nombre": "Gabaa de Benjamín",
+   "lat": 31.823,
+   "lng": 35.231,
+   "precision": "debatido",
+   "nota": "Escenario del crimen del cap. 19 y de la guerra del 20. No es Gabaón. Suele identificarse con Tell el-Ful, al norte de Jerusalén.",
+   "refs": [
+    "Jueces 19:12",
+    "Jueces 19:14",
+    "Jueces 20:4"
+   ],
+   "tipo": "pin"
+  },
+  "mizpa": {
+   "nombre": "Mizpa (de Benjamín)",
+   "lat": 31.885,
+   "lng": 35.217,
+   "precision": "debatido",
+   "nota": "Israel se reúne «como un solo hombre» delante de Jehová en Mizpa (20:1). Suele identificarse con Tell en-Nasbeh.",
+   "refs": [
+    "Jueces 20:1",
+    "Jueces 21:1"
+   ],
+   "tipo": "pin"
+  }
+ },
+ "pueblos": {
+  "cananeos": {
+   "nombre": "Cananeos",
+   "img": "pueblo-cananeos",
+   "img_cap": "Marfil de Meguido (c. 1350–1150 a.C.): un rey de Canaán en su trono, con una lira delante. Objeto real, de la época.",
+   "img_credito": "Marfil de Meguido, Instituto Oriental (Chicago). Wikimedia Commons, dominio público.",
+   "quienes": "En la Biblia, los descendientes de Canaán, hijo de Cam (Génesis 10:15). El nombre se usa también, en sentido amplio, para todos los habitantes de la tierra antes de Israel.",
+   "donde": "Sobre todo en las ciudades de los valles y la costa: Meguido, Taanac, Bet-seán, Gezer, Hazor (1:27-33; 4:2).",
+   "se_sabe": "Vivían en ciudades-estado con un rey local cada una. Las cartas de Amarna (siglo XIV a.C.) muestran a reyes de Meguido, Hazor, Gezer y Jerusalén escribiendo al faraón de Egipto, que dominaba la región. Su religión incluía a Baal y a Asera, conocidos también por los textos de Ugarit.",
+   "refs": [
+    "Génesis 10:15",
+    "Jueces 1:1",
+    "Jueces 1:27",
+    "Jueces 1:29",
+    "Jueces 3:3",
+    "Jueces 3:5",
+    "Jueces 4:2"
+   ],
+   "en_jueces": true,
+   "debate": "",
+   "lat": 32.58,
+   "lng": 35.18,
+   "emoji": "🏛️",
+   "color": "#F8E6A0"
+  },
+  "heteos": {
+   "nombre": "Heteos",
+   "img": "pueblo-heteos",
+   "img_cap": "Santuario de Yazılıkaya, junto a Hattusa (Turquía), con relieves en la roca del siglo XIII a.C. Es el mundo hitita de Anatolia, no Canaán.",
+   "img_credito": "Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons.",
+   "quienes": "Los «hijos de Het» (Génesis 10:15). En Génesis, Abraham compra la cueva de Macpela a Efrón el heteo, en Hebrón (Génesis 23).",
+   "donde": "Dentro de Canaán aparecen mezclados con otros pueblos (3:5). En Jueces 1:26, el hombre de Luz se va «a la tierra de los heteos» y funda otra Luz, al parecer hacia el norte.",
+   "se_sabe": "Fuera de la Biblia se conoce un gran imperio hitita en Anatolia (capital Hattusa, siglos XVII–XII a.C.) y, después, reinos “neohititas” en el norte de Siria. Qué relación exacta tienen con los heteos que vivían en Canaán se discute.",
+   "refs": [
+    "Génesis 10:15",
+    "Génesis 23:10",
+    "Jueces 1:26",
+    "Jueces 3:5"
+   ],
+   "en_jueces": true,
+   "debate": "La conexión entre los heteos de Canaán y los hititas de Anatolia es discutida.",
+   "lat": null,
+   "lng": null,
+   "emoji": "🏹",
+   "color": "#D6EEF6"
+  },
+  "amorreos": {
+   "nombre": "Amorreos",
+   "img": "pueblo-amorreos",
+   "img_cap": "Estela de Hammurabi (siglo XVIII a.C.), rey de una dinastía de origen amorreo en Babilonia. Muestra el mundo amorreo de Mesopotamia, no a los amorreos de Canaán.",
+   "img_credito": "Mbzt, CC BY 3.0, Wikimedia Commons (Museo del Louvre).",
+   "quienes": "Uno de los pueblos de la tierra. En la Biblia el nombre a veces abarca a los habitantes de las montañas en general.",
+   "donde": "En las montañas al occidente y al oriente del Jordán. Acosan a Dan «hasta el monte» (1:34). Al oriente, Sehón era «rey de los amorreos» en Hesbón (11:19).",
+   "se_sabe": "Textos de Mesopotamia hablan de “Amurru”, gente de habla semítica del oeste. Hubo dinastías amorreas en Mari y Babilonia (la de Hammurabi). Cuánto se relacionan esos amorreos con los de la Biblia en Canaán es tema de estudio.",
+   "refs": [
+    "Jueces 1:34",
+    "Jueces 1:35",
+    "Jueces 3:5",
+    "Jueces 6:10",
+    "Jueces 10:8",
+    "Jueces 11:19",
+    "Jueces 11:21"
+   ],
+   "en_jueces": true,
+   "debate": "",
+   "lat": null,
+   "lng": null,
+   "emoji": "⛰️",
+   "color": "#F3E7B8"
+  },
+  "ferezeos": {
+   "nombre": "Ferezeos",
+   "img": null,
+   "img_cap": "",
+   "img_credito": "",
+   "quienes": "Uno de los pueblos que habitaban en la tierra desde los días de Abram (Génesis 13:7).",
+   "donde": "En la región montañosa central y de Judá; Judá los vence en Bezec junto con los cananeos (1:4-5).",
+   "se_sabe": "Muy poco. No hay inscripciones fuera de la Biblia que los nombren con seguridad. Algunos proponen que el nombre se relaciona con «aldeas sin muro» (hebreo perazí), pero es una hipótesis.",
+   "refs": [
+    "Génesis 13:7",
+    "Jueces 1:4",
+    "Jueces 1:5",
+    "Jueces 3:5"
+   ],
+   "en_jueces": true,
+   "debate": "El origen del nombre es hipotético.",
+   "lat": null,
+   "lng": null,
+   "emoji": "🌾",
+   "color": "#F7D5E3"
+  },
+  "heveos": {
+   "nombre": "Heveos",
+   "img": null,
+   "img_cap": "",
+   "img_credito": "",
+   "quienes": "Uno de los pueblos de Canaán (Génesis 10:17). Los gabaonitas que engañan a Josué eran heveos (Josué 9:7), y Hamor, padre de Siquem, era heveo (Génesis 34:2).",
+   "donde": "Según Jueces 3:3, en «el monte Líbano, desde el monte de Baal-hermón hasta llegar a Hamat»; también en Gabaón y Siquem.",
+   "se_sabe": "No aparecen con seguridad en textos fuera de la Biblia. Algunos estudiosos los relacionan con los hurritas, pero es una propuesta debatida.",
+   "refs": [
+    "Génesis 10:17",
+    "Génesis 34:2",
+    "Josué 9:7",
+    "Jueces 3:3",
+    "Jueces 3:5"
+   ],
+   "en_jueces": true,
+   "debate": "La relación con los hurritas es una hipótesis.",
+   "lat": null,
+   "lng": null,
+   "emoji": "🌲",
+   "color": "#D6EEF6"
+  },
+  "jebuseos": {
+   "nombre": "Jebuseos",
+   "img": "pueblo-jebuseos",
+   "img_cap": "Carta de Abdi-Heba, gobernante de Jerusalén, al faraón (siglo XIV a.C.), en escritura cuneiforme. No usa la palabra «jebuseo»: muestra que Jerusalén ya era una ciudad-estado antes de Israel.",
+   "img_credito": "Osama Shukir Muhammed Amin, CC BY-SA 4.0, Wikimedia Commons (Vorderasiatisches Museum, Berlín).",
+   "quienes": "Los habitantes de Jebús, «que es Jerusalén» (19:10). Aparecen en la lista de hijos de Canaán (Génesis 10:16).",
+   "donde": "Jerusalén y sus alrededores. Benjamín no los echó y siguieron viviendo allí «hasta hoy» (1:21); Judá tampoco pudo (Josué 15:63). David toma la fortaleza mucho después (2 Samuel 5:6-7).",
+   "se_sabe": "Fuera de la Biblia no se ha encontrado el nombre «jebuseo». Lo que sí hay son cartas de Amarna de Abdi-Heba, gobernante de Jerusalén (Urusalim), que muestran una ciudad pequeña pero importante en el siglo XIV a.C.",
+   "refs": [
+    "Génesis 10:16",
+    "Josué 15:63",
+    "Jueces 1:21",
+    "Jueces 3:5",
+    "Jueces 19:10",
+    "Jueces 19:11",
+    "2 Samuel 5:6"
+   ],
+   "en_jueces": true,
+   "debate": "",
+   "lat": 31.773,
+   "lng": 35.235,
+   "emoji": "🏰",
+   "color": "#F8E6A0"
+  },
+  "gergeseos": {
+   "nombre": "Gergeseos",
+   "img": null,
+   "img_cap": "",
+   "img_credito": "",
+   "quienes": "Uno de los pueblos de la lista de los hijos de Canaán (Génesis 10:16). Aparecen en las listas de los que Dios echaría (Josué 3:10).",
+   "donde": "La Biblia no da su ubicación precisa.",
+   "se_sabe": "Casi nada fuera de las listas bíblicas. Ojo: en Jueces no aparecen por nombre; la lista de Jueces 3:5 tiene seis pueblos y no incluye a los gergeseos. Josué 3:10 y 24:11 sí los incluyen.",
+   "refs": [
+    "Génesis 10:16",
+    "Génesis 15:21",
+    "Josué 3:10",
+    "Josué 24:11"
+   ],
+   "en_jueces": false,
+   "debate": "Ubicación desconocida.",
+   "lat": null,
+   "lng": null,
+   "emoji": "❔",
+   "color": "#F3E7B8"
+  },
+  "gesureos": {
+   "nombre": "Gesureos (Gesur)",
+   "img": null,
+   "img_cap": "",
+   "img_credito": "",
+   "quienes": "Si lo que recordabas eran los «gesureos»: es otro pueblo, distinto de los gergeseos. Gesur era un pequeño reino; Maaca, madre de Absalón, era hija de Talmai, rey de Gesur (2 Samuel 3:3).",
+   "donde": "La Biblia menciona gesureos al norte, junto a Galaad, Basán y el Hermón (Josué 13:11, 13), y también gesuritas en el sur, cerca de los filisteos y de Shur (Josué 13:2; 1 Samuel 27:8).",
+   "se_sabe": "Israel no los echó: «Gesur y Maaca habitaron entre los israelitas hasta hoy» (Josué 13:13). Los arqueólogos asocian el reino del norte con la zona al oriente del mar de Galilea (por ejemplo, Betsaida), pero esa identificación es una propuesta. No aparecen en Jueces.",
+   "refs": [
+    "Josué 13:2",
+    "Josué 13:11",
+    "Josué 13:13",
+    "1 Samuel 27:8",
+    "2 Samuel 3:3",
+    "2 Samuel 13:37"
+   ],
+   "en_jueces": false,
+   "debate": "Hay dos grupos con nombre parecido (norte y sur); la ubicación del reino se propone por arqueología.",
+   "lat": 32.85,
+   "lng": 35.68,
+   "emoji": "🗝️",
+   "color": "#D6EEF6"
+  },
+  "filisteos": {
+   "nombre": "Filisteos",
+   "img": "pueblo-filisteos",
+   "img_cap": "Dibujo del relieve del templo de Ramsés III en Medinet Habu (Egipto, siglo XII a.C.): un soldado egipcio lleva a prisioneros de los “Pueblos del Mar”, entre ellos peleset, nombre que suele relacionarse con los filisteos.",
+   "img_credito": "Dibujo de Oltau, CC BY-SA 4.0, Wikimedia Commons.",
+   "quienes": "Un pueblo que, según la Biblia, vino de Caftor (Amós 9:7; Jeremías 47:4). Tenían cinco ciudades con sus príncipes: Gaza, Asdod, Ascalón, Gat y Ecrón (Josué 13:3).",
+   "donde": "La llanura de la costa del sur, entre Gaza y Ecrón. Desde ahí presionaban sobre Dan y Judá (13:1; 15:11).",
+   "se_sabe": "Se asentaron en esa costa hacia el siglo XII a.C. Los textos egipcios de Ramsés III hablan de los “Pueblos del Mar”, entre ellos los peleset. En Asdod, Ascalón y Ecrón se ha hallado cerámica de estilo egeo. Caftor suele identificarse con Creta, aunque no es seguro. Más adelante, 1 Samuel 13:19-20 dice que controlaban el trabajo del herrero en Israel.",
+   "refs": [
+    "Josué 13:3",
+    "Jueces 3:3",
+    "Jueces 3:31",
+    "Jueces 10:6",
+    "Jueces 10:7",
+    "Jueces 13:1",
+    "Jueces 14:4",
+    "Jueces 15:11",
+    "Jueces 16:23",
+    "Amós 9:7"
+   ],
+   "en_jueces": true,
+   "debate": "",
+   "lat": 31.6,
+   "lng": 34.6,
+   "emoji": "⚓",
+   "color": "#F7D5E3"
+  },
+  "madianitas": {
+   "nombre": "Madianitas",
+   "img": null,
+   "img_cap": "",
+   "img_credito": "",
+   "quienes": "Descendientes de Madián, hijo de Abraham y Cetura (Génesis 25:2). Moisés vivió en Madián y se casó con la hija del sacerdote de Madián (Éxodo 2:15-21).",
+   "donde": "La tierra de Madián suele ubicarse al noroeste de Arabia, al oriente del golfo de Áqaba. En Jueces llegan desde el oriente con sus camellos (6:3-5).",
+   "se_sabe": "Eran grupos móviles con ganado y camellos: «ellos y sus camellos eran innumerables» (6:5). Jueces 8:24 dice que traían zarcillos de oro «porque eran ismaelitas», es decir, el texto usa los dos nombres para el mismo grupo.",
+   "refs": [
+    "Génesis 25:2",
+    "Éxodo 2:15",
+    "Jueces 6:1",
+    "Jueces 6:3",
+    "Jueces 6:5",
+    "Jueces 7:12",
+    "Jueces 8:24",
+    "Jueces 8:28"
+   ],
+   "en_jueces": true,
+   "debate": "",
+   "lat": null,
+   "lng": null,
+   "emoji": "🐪",
+   "color": "#F8E6A0"
+  },
+  "amalecitas": {
+   "nombre": "Amalecitas",
+   "img": null,
+   "img_cap": "",
+   "img_credito": "",
+   "quienes": "Descendientes de Amalec, nieto de Esaú (Génesis 36:12). Atacaron a Israel en el desierto (Éxodo 17:8).",
+   "donde": "Grupos del Néguev y del sur, de vida móvil (1 Samuel 27:8). En Jueces se unen a otros opresores: a Moab (3:13) y a Madián (6:3; 7:12).",
+   "se_sabe": "No se conocen inscripciones ni objetos que se les puedan atribuir con seguridad; lo que sabemos viene de la Biblia.",
+   "refs": [
+    "Génesis 36:12",
+    "Éxodo 17:8",
+    "Jueces 3:13",
+    "Jueces 6:3",
+    "Jueces 6:33",
+    "Jueces 7:12",
+    "Jueces 10:12"
+   ],
+   "en_jueces": true,
+   "debate": "",
+   "lat": null,
+   "lng": null,
+   "emoji": "🏜️",
+   "color": "#F3E7B8"
+  },
+  "amonitas": {
+   "nombre": "Amonitas",
+   "img": "pueblo-amonitas",
+   "img_cap": "Estatua de un rey amonita divinizado, Museo de Jordania. Es de la Edad del Hierro, varios siglos después de Jueces.",
+   "img_credito": "Makeandtoss, CC0, Wikimedia Commons.",
+   "quienes": "Descendientes de Ben-ammi, hijo de Lot (Génesis 19:38).",
+   "donde": "La meseta al oriente del Jordán; su capital era Rabá, hoy Amán (Jordania). Oprimen a Galaad dieciocho años y cruzan el Jordán contra Judá, Benjamín y Efraín (10:8-9).",
+   "se_sabe": "Fue un reino de la Edad del Hierro. Se conservan inscripciones en lengua amonita y estatuas de piedra halladas en Amán. Jefté discute con su rey por el territorio entre el Arnón y el Jaboc (11:12-27).",
+   "refs": [
+    "Génesis 19:38",
+    "Jueces 3:13",
+    "Jueces 10:6",
+    "Jueces 10:7",
+    "Jueces 10:9",
+    "Jueces 11:4",
+    "Jueces 11:32"
+   ],
+   "en_jueces": true,
+   "debate": "",
+   "lat": 31.95,
+   "lng": 35.93,
+   "emoji": "👑",
+   "color": "#D6EEF6"
+  },
+  "moabitas": {
+   "nombre": "Moabitas",
+   "img": "pueblo-moabitas",
+   "img_cap": "Estela de Mesa, rey de Moab (c. 840 a.C.), hallada en Dibón; Museo del Louvre. Menciona a Omri, rey de Israel, y a Quemos, el dios de Moab. Es posterior a Jueces.",
+   "img_credito": "Wikimedia Commons, dominio público.",
+   "quienes": "Descendientes de Moab, hijo de Lot (Génesis 19:37). Rut era moabita (Rut 1:4).",
+   "donde": "La meseta al oriente del mar Muerto. Eglón, rey de Moab, cruza y toma Jericó (3:12-14).",
+   "se_sabe": "La Estela de Mesa es una de las inscripciones más importantes para la historia de Israel: un rey moabita cuenta su versión de la guerra contra Israel. Su dios principal era Quemos (Jueces 11:24).",
+   "refs": [
+    "Génesis 19:37",
+    "Jueces 3:12",
+    "Jueces 3:14",
+    "Jueces 3:30",
+    "Jueces 10:6",
+    "Jueces 11:15",
+    "Rut 1:4"
+   ],
+   "en_jueces": true,
+   "debate": "",
+   "lat": 31.5,
+   "lng": 35.78,
+   "emoji": "🪨",
+   "color": "#F7D5E3"
+  },
+  "sidonios": {
+   "nombre": "Sidonios",
+   "img": "pueblo-sidonios",
+   "img_cap": "Sarcófago de Eshmunazar II, rey de Sidón (siglo V a.C.), con inscripción fenicia; Museo del Louvre. Es muy posterior a Jueces.",
+   "img_credito": "Eric Chan, CC BY 2.0, Wikimedia Commons.",
+   "quienes": "Los habitantes de Sidón, ciudad que en Génesis 10:15 aparece como primogénito de Canaán. A veces «sidonios» designa a los fenicios en general.",
+   "donde": "La costa del norte, hoy Líbano. Aser no echó a los de Sidón (1:31).",
+   "se_sabe": "Sidón fue una gran ciudad fenicia de comercio por mar. Israel sirvió también a «los dioses de Sidón» (10:6), y los sidonios aparecen entre los que oprimieron a Israel (10:12). En el cap. 18, Lais vivía tranquila «conforme a la costumbre de los de Sidón» (18:7).",
+   "refs": [
+    "Génesis 10:15",
+    "Jueces 1:31",
+    "Jueces 3:3",
+    "Jueces 10:6",
+    "Jueces 10:12",
+    "Jueces 18:7",
+    "Jueces 18:28"
+   ],
+   "en_jueces": true,
+   "debate": "",
+   "lat": 33.56,
+   "lng": 35.37,
+   "emoji": "⛵",
+   "color": "#F3E7B8"
+  }
+ },
+ "jueces": [
+  {
+   "id": "josue",
+   "nombre": "Muerte de Josué",
+   "tipo": "nota",
+   "cap": 1,
+   "caps": "1–2",
+   "opresor": "",
+   "opresion": "",
+   "paz": "",
+   "origen": "",
+   "refs": [
+    "Jueces 1:1",
+    "Jueces 2:8",
+    "Jueces 2:10"
+   ],
+   "nota": "El libro empieza «después de la muerte de Josué» (1:1). Se levanta «otra generación que no conocía a Jehová» (2:10)."
+  },
+  {
+   "id": "otoniel",
+   "nombre": "Otoniel",
+   "tipo": "juez",
+   "cap": 3,
+   "caps": "3:7-11",
+   "opresor": "Cusan-risataim, rey de Mesopotamia",
+   "opresion": "8 años",
+   "paz": "40 años de reposo",
+   "origen": "Judá: hijo de Cenaz, hermano menor de Caleb",
+   "refs": [
+    "Jueces 3:8",
+    "Jueces 3:9",
+    "Jueces 3:11"
+   ],
+   "nota": "«El Espíritu de Jehová vino sobre él» (3:10). El primer juez es el modelo del ciclo completo."
+  },
+  {
+   "id": "aod",
+   "nombre": "Aod",
+   "tipo": "juez",
+   "cap": 3,
+   "caps": "3:12-30",
+   "opresor": "Eglón, rey de Moab, con Amón y Amalec",
+   "opresion": "18 años",
+   "paz": "80 años de reposo",
+   "origen": "Benjamín; era zurdo",
+   "refs": [
+    "Jueces 3:13",
+    "Jueces 3:14",
+    "Jueces 3:15",
+    "Jueces 3:30"
+   ],
+   "nota": "Lleva el «presente» a Eglón y lo mata; luego toma los vados del Jordán (3:28)."
+  },
+  {
+   "id": "samgar",
+   "nombre": "Samgar",
+   "tipo": "juez",
+   "cap": 3,
+   "caps": "3:31",
+   "opresor": "Filisteos",
+   "opresion": "El texto no da años",
+   "paz": "",
+   "origen": "Hijo de Anat",
+   "refs": [
+    "Jueces 3:31",
+    "Jueces 5:6"
+   ],
+   "nota": "Mata a seiscientos filisteos con una aguijada de bueyes. Un solo versículo."
+  },
+  {
+   "id": "debora",
+   "nombre": "Débora y Barac",
+   "tipo": "juez",
+   "cap": 4,
+   "caps": "4–5",
+   "opresor": "Jabín, rey de Canaán en Hazor; Sísara, su capitán",
+   "opresion": "20 años",
+   "paz": "40 años de reposo",
+   "origen": "Débora, profetisa, en el monte de Efraín; Barac, de Cedes de Neftalí",
+   "refs": [
+    "Jueces 4:2",
+    "Jueces 4:3",
+    "Jueces 4:4",
+    "Jueces 4:6",
+    "Jueces 5:31"
+   ],
+   "nota": "Novecientos carros herrados (4:3). Jael cierra la historia (4:21)."
+  },
+  {
+   "id": "gedeon",
+   "nombre": "Gedeón",
+   "tipo": "juez",
+   "cap": 6,
+   "caps": "6–8",
+   "opresor": "Madián, con Amalec y los hijos del oriente",
+   "opresion": "7 años",
+   "paz": "40 años de reposo",
+   "origen": "Manasés, familia de Abiezer, en Ofra",
+   "refs": [
+    "Jueces 6:1",
+    "Jueces 6:3",
+    "Jueces 6:11",
+    "Jueces 6:15",
+    "Jueces 8:28"
+   ],
+   "nota": "Los trescientos (7:7). Después, el efod que fue tropezadero (8:27)."
+  },
+  {
+   "id": "abimelec",
+   "nombre": "Abimelec",
+   "tipo": "mal",
+   "cap": 9,
+   "caps": "9",
+   "opresor": "No es un opresor extranjero: es violencia interna",
+   "opresion": "",
+   "paz": "Domina 3 años",
+   "origen": "Hijo de Gedeón y de su concubina de Siquem",
+   "refs": [
+    "Jueces 8:31",
+    "Jueces 9:22",
+    "Jueces 9:56"
+   ],
+   "nota": "El texto no dice que Jehová lo levantara. Mata a sus setenta hermanos (9:5)."
+  },
+  {
+   "id": "tola",
+   "nombre": "Tola",
+   "tipo": "juez",
+   "cap": 10,
+   "caps": "10:1-2",
+   "opresor": "El texto no nombra opresor",
+   "opresion": "",
+   "paz": "Juzga 23 años",
+   "origen": "Isacar; vivía en Samir, en el monte de Efraín",
+   "refs": [
+    "Jueces 10:1",
+    "Jueces 10:2"
+   ],
+   "nota": "«Se levantó para librar a Israel» (10:1). No se narra ninguna batalla."
+  },
+  {
+   "id": "jair",
+   "nombre": "Jair",
+   "tipo": "juez",
+   "cap": 10,
+   "caps": "10:3-5",
+   "opresor": "El texto no nombra opresor",
+   "opresion": "",
+   "paz": "Juzga 22 años",
+   "origen": "Galaadita",
+   "refs": [
+    "Jueces 10:3",
+    "Jueces 10:4"
+   ],
+   "nota": "Treinta hijos que cabalgaban sobre treinta asnos y tenían treinta ciudades (10:4)."
+  },
+  {
+   "id": "jefte",
+   "nombre": "Jefté",
+   "tipo": "juez",
+   "cap": 11,
+   "caps": "10:6–12:7",
+   "opresor": "Los hijos de Amón (y también se nombra a los filisteos, 10:7)",
+   "opresion": "18 años",
+   "paz": "Juzga 6 años",
+   "origen": "Galaadita, hijo de una ramera",
+   "refs": [
+    "Jueces 10:7",
+    "Jueces 10:8",
+    "Jueces 11:1",
+    "Jueces 12:7"
+   ],
+   "nota": "El voto (11:30-31) y, después, Shibolet en los vados (12:6)."
+  },
+  {
+   "id": "ibzan",
+   "nombre": "Ibzán",
+   "tipo": "juez",
+   "cap": 12,
+   "caps": "12:8-10",
+   "opresor": "",
+   "opresion": "",
+   "paz": "Juzga 7 años",
+   "origen": "De Belén",
+   "refs": [
+    "Jueces 12:8",
+    "Jueces 12:9"
+   ],
+   "nota": "Treinta hijos y treinta hijas."
+  },
+  {
+   "id": "elon",
+   "nombre": "Elón",
+   "tipo": "juez",
+   "cap": 12,
+   "caps": "12:11-12",
+   "opresor": "",
+   "opresion": "",
+   "paz": "Juzga 10 años",
+   "origen": "Zabulonita",
+   "refs": [
+    "Jueces 12:11"
+   ],
+   "nota": "Sepultado en Ajalón, en Zabulón."
+  },
+  {
+   "id": "abdon",
+   "nombre": "Abdón",
+   "tipo": "juez",
+   "cap": 12,
+   "caps": "12:13-15",
+   "opresor": "",
+   "opresion": "",
+   "paz": "Juzga 8 años",
+   "origen": "Piratonita, de Efraín",
+   "refs": [
+    "Jueces 12:13",
+    "Jueces 12:14"
+   ],
+   "nota": "Cuarenta hijos y treinta nietos sobre setenta asnos."
+  },
+  {
+   "id": "sanson",
+   "nombre": "Sansón",
+   "tipo": "juez",
+   "cap": 13,
+   "caps": "13–16",
+   "opresor": "Filisteos",
+   "opresion": "40 años",
+   "paz": "Juzga 20 años «en los días de los filisteos»",
+   "origen": "Dan; hijo de Manoa, de Zora",
+   "refs": [
+    "Jueces 13:1",
+    "Jueces 13:2",
+    "Jueces 13:5",
+    "Jueces 15:20",
+    "Jueces 16:31"
+   ],
+   "nota": "«Él comenzará a salvar a Israel de mano de los filisteos» (13:5): comienza, no termina."
+  },
+  {
+   "id": "epilogo",
+   "nombre": "Epílogo: sin rey",
+   "tipo": "mal",
+   "cap": 17,
+   "caps": "17–21",
+   "opresor": "Sin opresor ni juez: el problema está dentro",
+   "opresion": "",
+   "paz": "",
+   "origen": "",
+   "refs": [
+    "Jueces 17:6",
+    "Jueces 21:25"
+   ],
+   "nota": "«En estos días no había rey en Israel; cada uno hacía lo que bien le parecía» (21:25; casi igual en 17:6, «En aquellos días…»). Estos capítulos pueden no ser posteriores a Sansón: Finees, nieto de Aarón, aparece en 20:28."
+  }
+ ],
+ "capitulos": {
+  "jueces-1": {
+   "juez": "josue",
+   "lugares": [
+    "bezec",
+    "jebus",
+    "hebron",
+    "gaza",
+    "ascalon",
+    "ecron",
+    "betel",
+    "gezer",
+    "meguido",
+    "taanac",
+    "betsean"
+   ],
+   "pueblos": [
+    "cananeos",
+    "ferezeos",
+    "jebuseos",
+    "heteos",
+    "amorreos",
+    "sidonios"
+   ],
+   "notitas": [
+    {
+     "pregunta": "¿Por qué no echaron a todos los cananeos?",
+     "observacion": "El capítulo repite una y otra vez «Tampoco… arrojó» (1:27-33), y de Benjamín dice que no arrojó al jebuseo (1:21). Sobre Judá dice que Jehová estaba con él, pero que no pudo con los de los llanos, que tenían carros herrados.",
+     "refs": [
+      "Jueces 1:19",
+      "Jueces 1:21",
+      "Jueces 1:27",
+      "Jueces 1:28"
+     ],
+     "cita": {
+      "ref": "Jueces 1:19",
+      "texto": "Y Jehová estaba con Judá, quien arrojó a los de las montañas; mas no pudo arrojar a los que habitaban en los llanos, los cuales tenían carros herrados."
+     },
+     "contexto": "Las ciudades cananeas de los valles (Meguido, Bet-seán, Gezer) tenían murallas y carros de guerra, que funcionan bien en terreno llano. Israel se asentó sobre todo en las montañas.",
+     "interpretacion": "El capítulo 2 da la lectura del propio libro: el problema no era solo militar. El ángel les dice que no oyeron su voz (2:1-3). Y en 1:28, cuando Israel ya era fuerte, puso al cananeo a tributo en vez de echarlo.",
+     "aplicacion": "¿Hay algo que dejaste «a tributo» en tu vida, porque te convenía, en lugar de entregárselo a Dios?",
+     "color": "rosa"
+    },
+    {
+     "pregunta": "¿Qué pasó con Adoni-bezec y los pulgares?",
+     "observacion": "Le cortan los pulgares de manos y pies, y él mismo reconoce que eso hizo a setenta reyes.",
+     "refs": [
+      "Jueces 1:6",
+      "Jueces 1:7"
+     ],
+     "cita": {
+      "ref": "Jueces 1:7",
+      "texto": "Setenta reyes, cortados los pulgares de sus manos y de sus pies, recogían las migajas debajo de mi mesa; como yo hice, así me ha pagado Dios."
+     },
+     "contexto": "Sin pulgares es muy difícil empuñar un arma o correr bien; muchos comentaristas lo leen como una forma de dejar inútil al enemigo para la guerra. El texto no explica el porqué.",
+     "interpretacion": "Es un rey cananeo quien pone la frase teológica: Dios paga. El narrador no la corrige.",
+     "aplicacion": "Dios ve cómo tratamos a otros, aunque tengamos poder sobre ellos.",
+     "color": "azul"
+    }
+   ]
+  },
+  "jueces-2": {
+   "juez": "josue",
+   "lugares": [
+    "gilgal",
+    "timnatsera",
+    "efrain"
+   ],
+   "pueblos": [],
+   "notitas": [
+    {
+     "pregunta": "¿Qué es “el ciclo” de Jueces?",
+     "observacion": "En 2:11-19 el narrador explica cómo se repite la historia: Israel hace lo malo, Jehová lo entrega a sus enemigos, el pueblo sufre y gime, Jehová levanta un juez y lo libra; muerto el juez, vuelven atrás y se corrompen más que sus padres.",
+     "refs": [
+      "Jueces 2:11",
+      "Jueces 2:14",
+      "Jueces 2:16",
+      "Jueces 2:18",
+      "Jueces 2:19"
+     ],
+     "cita": {
+      "ref": "Jueces 2:16",
+      "texto": "Y Jehová levantó jueces que los librasen de mano de los que les despojaban;"
+     },
+     "interpretacion": "Es la clave de lectura de todo el libro. No es un círculo plano: es una espiral hacia abajo («más que sus padres», 2:19).",
+     "doctrina": "Dios es justo al disciplinar y misericordioso al librar: «Jehová era movido a misericordia por sus gemidos» (2:18).",
+     "aplicacion": "¿En qué área de tu vida reconoces un ciclo que se repite? Nómbralo delante de Dios.",
+     "color": "ama"
+    },
+    {
+     "pregunta": "¿Quiénes eran Baal y Astarot?",
+     "observacion": "«Y dejaron a Jehová, y adoraron a Baal y a Astarot» (2:13).",
+     "refs": [
+      "Jueces 2:11",
+      "Jueces 2:13"
+     ],
+     "contexto": "Baal era un dios cananeo de la tormenta y la lluvia, bien conocido por los textos de Ugarit (siglos XIV–XIII a.C.). Astarot es el plural de Astoret (Astarté), una diosa relacionada con la fertilidad y la guerra.",
+     "interpretacion": "En una tierra que vivía de la lluvia y la cosecha, servir a los dioses de la lluvia parecía lo práctico. La tentación no era rara, era cotidiana.",
+     "aplicacion": "¿A qué «Baal» le atribuyes tu provisión: tu trabajo, tu dinero, tus contactos?",
+     "color": "rosa"
+    }
+   ]
+  },
+  "jueces-3": {
+   "juez": "otoniel",
+   "lugares": [
+    "jerico",
+    "gilgal",
+    "vados",
+    "efrain",
+    "moab"
+   ],
+   "pueblos": [
+    "filisteos",
+    "cananeos",
+    "sidonios",
+    "heveos",
+    "heteos",
+    "amorreos",
+    "ferezeos",
+    "jebuseos",
+    "moabitas",
+    "amonitas",
+    "amalecitas"
+   ],
+   "notitas": [
+    {
+     "pregunta": "¿Por qué Dios dejó pueblos en la tierra?",
+     "observacion": "El texto da dos razones: para que las nuevas generaciones conocieran la guerra (3:2) y para probar a Israel, si obedecería los mandamientos (3:4). Luego nombra a los pueblos (3:3, 5).",
+     "refs": [
+      "Jueces 3:1",
+      "Jueces 3:2",
+      "Jueces 3:3",
+      "Jueces 3:4",
+      "Jueces 3:5"
+     ],
+     "cita": {
+      "ref": "Jueces 3:4",
+      "texto": "Y fueron para probar con ellos a Israel, para saber si obedecerían a los mandamientos de Jehová, que él había dado a sus padres por mano de Moisés."
+     },
+     "interpretacion": "Lo que quedó sin conquistar se convirtió en una prueba. Y 3:6 muestra cómo la perdieron: se casaron con ellos y sirvieron a sus dioses.",
+     "aplicacion": "Lo que Dios permite que siga en tu camino también puede ser escuela de obediencia.",
+     "color": "azul"
+    },
+    {
+     "pregunta": "¿Quién era Eglón y qué era «la ciudad de las palmeras»?",
+     "observacion": "Eglón, rey de Moab, se une a Amón y Amalec, hiere a Israel y toma «la ciudad de las palmeras» (3:13). Israel le sirve dieciocho años (3:14).",
+     "refs": [
+      "Jueces 3:12",
+      "Jueces 3:13",
+      "Jueces 3:14",
+      "Deuteronomio 34:3"
+     ],
+     "contexto": "Deuteronomio 34:3 llama a Jericó «ciudad de las palmeras». Moab estaba al oriente del mar Muerto; desde Jericó se controlaba la entrada a las montañas de Benjamín.",
+     "interpretacion": "El enemigo se instala justo en el lugar de la primera victoria de Josué.",
+     "aplicacion": "Lo que Dios ya te dio también hay que cuidarlo con fidelidad.",
+     "color": "ama"
+    }
+   ]
+  },
+  "jueces-4": {
+   "juez": "debora",
+   "lugares": [
+    "hazor",
+    "rama",
+    "betel",
+    "cedes",
+    "tabor",
+    "cison"
+   ],
+   "pueblos": [
+    "cananeos"
+   ],
+   "notitas": [
+    {
+     "pregunta": "¿Por qué eran tan temibles los carros de Sísara?",
+     "observacion": "Jabín tenía «novecientos carros herrados» y oprimió a Israel veinte años (4:3).",
+     "refs": [
+      "Jueces 4:2",
+      "Jueces 4:3",
+      "Jueces 4:13",
+      "Jueces 4:15"
+     ],
+     "contexto": "Los carros eran el arma más poderosa de la época en terreno llano, como el valle de Jezreel. Israel peleaba a pie, desde las montañas.",
+     "interpretacion": "El texto atribuye la victoria a Jehová: «Jehová quebrantó a Sísara, a todos sus carros» (4:15). El cántico agrega que el torrente de Cisón los arrastró (5:21); muchos lectores piensan en una lluvia que convirtió el valle en lodo, pero eso es una deducción.",
+     "aplicacion": "¿Cuál es el “carro herrado” que hoy te parece imposible? Jehová sale delante (4:14).",
+     "color": "rosa"
+    },
+    {
+     "pregunta": "¿Cómo era el liderazgo de Débora?",
+     "observacion": "«Gobernaba en aquel tiempo a Israel una mujer, Débora, profetisa» (4:4). Juzgaba bajo una palmera entre Ramá y Bet-el, y los hijos de Israel subían a ella a juicio (4:5).",
+     "refs": [
+      "Jueces 4:4",
+      "Jueces 4:5",
+      "Jueces 4:6",
+      "Jueces 4:9"
+     ],
+     "interpretacion": "Débora no toma el ejército: llama a Barac con la palabra de Jehová (4:6). El texto honra su papel sin presentarlo como problema.",
+     "aplicacion": "Dios usa a quien Él llama. ¿Estás atenta a lo que Él dice por medio de otros?",
+     "color": "azul"
+    }
+   ]
+  },
+  "jueces-5": {
+   "juez": "debora",
+   "lugares": [
+    "taanac",
+    "meguido",
+    "cison",
+    "tabor"
+   ],
+   "pueblos": [
+    "cananeos"
+   ],
+   "notitas": [
+    {
+     "pregunta": "¿Qué tribus fueron a la batalla y cuáles no?",
+     "observacion": "El cántico alaba a Efraín, Benjamín, Maquir, Zabulón, Isacar y Neftalí (5:14-15, 18). Reprocha a Rubén, que se quedó «entre los rediles» (5:16), y a Galaad, Dan y Aser (5:17).",
+     "refs": [
+      "Jueces 5:14",
+      "Jueces 5:15",
+      "Jueces 5:16",
+      "Jueces 5:17",
+      "Jueces 5:18"
+     ],
+     "contexto": "No había rey ni ejército nacional. Cada tribu decidía si respondía al llamado.",
+     "interpretacion": "El cántico nombra tanto a los que se ofrecieron «voluntariamente» (5:2, 9) como a los que se quedaron cómodos.",
+     "aplicacion": "¿Dónde te está llamando Dios a ofrecerte, en lugar de quedarte «entre los rediles»?",
+     "color": "ama"
+    },
+    {
+     "pregunta": "¿De verdad «pelearon las estrellas»?",
+     "observacion": "«Desde los cielos pelearon las estrellas; desde sus órbitas pelearon contra Sísara» (5:20).",
+     "refs": [
+      "Jueces 5:20",
+      "Jueces 5:21"
+     ],
+     "cita": {
+      "ref": "Jueces 5:21",
+      "texto": "Los barrió el torrente de Cisón, El antiguo torrente, el torrente de Cisón."
+     },
+     "interpretacion": "Es lenguaje poético de un cántico: dice que la creación entera estuvo del lado de Dios. No es una explicación astronómica.",
+     "aplicacion": "Cuando Dios pelea por ti, hasta lo que no controlas está en Sus manos.",
+     "color": "rosa"
+    }
+   ]
+  },
+  "jueces-6": {
+   "juez": "gedeon",
+   "lugares": [
+    "ofra",
+    "jezreel",
+    "gaza"
+   ],
+   "pueblos": [
+    "madianitas",
+    "amalecitas",
+    "amorreos"
+   ],
+   "notitas": [
+    {
+     "pregunta": "¿Por qué eran tan temibles los madianitas?",
+     "observacion": "Subían cada temporada con amalecitas e hijos del oriente, acampaban y destruían la cosecha «hasta llegar a Gaza» (6:3-4). Venían con sus ganados y tiendas «en grande multitud como langostas» (6:5).",
+     "refs": [
+      "Jueces 6:2",
+      "Jueces 6:3",
+      "Jueces 6:4",
+      "Jueces 6:5"
+     ],
+     "contexto": "Los camellos les daban mucho alcance y rapidez. Al llegar en tiempo de cosecha, dejaban a Israel sin comida: por eso se escondían en cuevas (6:2).",
+     "interpretacion": "El texto empieza por la causa: «hicieron lo malo ante los ojos de Jehová» (6:1). Luego Dios envía primero un profeta (6:8-10) y después un libertador.",
+     "aplicacion": "Antes de pedir que se vaya el problema, escucha qué te está diciendo Dios en medio de él.",
+     "color": "azul"
+    },
+    {
+     "pregunta": "¿Por qué Gedeón sacudía el trigo en un lagar?",
+     "observacion": "Gedeón estaba «sacudiendo el trigo en el lagar, para esconderlo de los madianitas» (6:11).",
+     "refs": [
+      "Jueces 6:11",
+      "Jueces 6:12"
+     ],
+     "contexto": "Normalmente el trigo se trillaba en una era abierta, donde el viento se llevaba la paja. El lagar era un hueco para pisar uvas: un lugar escondido, pero incómodo para trillar.",
+     "interpretacion": "El ángel saluda a un hombre escondido con «Jehová está contigo, varón esforzado y valiente» (6:12). Dios lo llama por lo que Él hará en él.",
+     "aplicacion": "Dios no te ve solo como estás hoy, escondida o con miedo.",
+     "color": "ama"
+    }
+   ]
+  },
+  "jueces-7": {
+   "juez": "gedeon",
+   "lugares": [
+    "harod",
+    "more",
+    "jezreel",
+    "vados"
+   ],
+   "pueblos": [
+    "madianitas",
+    "amalecitas"
+   ],
+   "notitas": [
+    {
+     "pregunta": "¿Por qué Dios redujo el ejército a trescientos?",
+     "observacion": "Jehová dice que el pueblo es mucho, para que Israel no se alabe a sí mismo (7:2). Primero se van los medrosos (7:3) y después quedan los trescientos (7:7).",
+     "refs": [
+      "Jueces 7:2",
+      "Jueces 7:3",
+      "Jueces 7:7"
+     ],
+     "cita": {
+      "ref": "Jueces 7:2",
+      "texto": "El pueblo que está contigo es mucho para que yo entregue a los madianitas en su mano, no sea que se alabe Israel contra mí, diciendo: Mi mano me ha salvado."
+     },
+     "interpretacion": "La razón es teológica, no militar: que nadie diga «mi mano me ha salvado».",
+     "doctrina": "La salvación es obra de Dios, para Su gloria.",
+     "aplicacion": "¿Dónde estás contando tus recursos en lugar de confiar en Dios?",
+     "color": "rosa"
+    },
+    {
+     "pregunta": "¿Qué significa la forma de beber el agua?",
+     "observacion": "Los que lamieron el agua llevándola a la boca con la mano fueron trescientos; el resto se arrodilló para beber (7:6). Con los trescientos, Jehová salvaría (7:7).",
+     "refs": [
+      "Jueces 7:5",
+      "Jueces 7:6",
+      "Jueces 7:7"
+     ],
+     "interpretacion": "Se dice mucho que los trescientos eran “más alertas”, pero el texto no lo dice. Solo dice que Jehová usó esa prueba para escoger un grupo pequeño.",
+     "aplicacion": "Cuidado con añadirle al texto lo que no dice, aunque suene bonito.",
+     "color": "azul"
+    }
+   ]
+  },
+  "jueces-8": {
+   "juez": "gedeon",
+   "lugares": [
+    "sucot",
+    "peniel",
+    "ofra",
+    "siquem",
+    "vados"
+   ],
+   "pueblos": [
+    "madianitas"
+   ],
+   "notitas": [
+    {
+     "pregunta": "¿Qué era el efod de Gedeón?",
+     "observacion": "Gedeón pide los zarcillos de oro del botín, hace con ellos un efod y lo pone en Ofra; Israel se prostituye tras ese efod (8:24-27).",
+     "refs": [
+      "Jueces 8:24",
+      "Jueces 8:26",
+      "Jueces 8:27",
+      "Éxodo 28:6"
+     ],
+     "cita": {
+      "ref": "Jueces 8:27",
+      "texto": "y fue tropezadero a Gedeón y a su casa."
+     },
+     "contexto": "En la Ley, el efod es parte de la vestidura del sumo sacerdote (Éxodo 28:6). Fuera del lugar y del uso que Dios estableció, se volvió objeto de culto.",
+     "interpretacion": "Gedeón acaba de decir «Jehová señoreará sobre vosotros» (8:23), y aun así crea un centro religioso propio.",
+     "aplicacion": "Después de una victoria, cuida que lo que te recuerda a Dios no ocupe el lugar de Dios.",
+     "color": "ama"
+    },
+    {
+     "pregunta": "¿Por qué Gedeón castigó a Sucot y Peniel?",
+     "observacion": "Le negaron pan a su gente cansada mientras perseguía a los reyes de Madián (8:5-8). Al volver, castigó a los de Sucot con espinos y abrojos, y derribó la torre de Peniel (8:16-17).",
+     "refs": [
+      "Jueces 8:5",
+      "Jueces 8:6",
+      "Jueces 8:8",
+      "Jueces 8:16",
+      "Jueces 8:17"
+     ],
+     "contexto": "Las dos ciudades estaban al oriente del Jordán, cerca de la ruta de los madianitas. Ayudar a Gedeón antes de su victoria era arriesgado.",
+     "interpretacion": "El texto relata la venganza sin aprobarla; el Gedeón de este capítulo es más duro que el del capítulo 6.",
+     "aplicacion": "El éxito puede endurecer el corazón. Pídele a Dios mansedumbre.",
+     "color": "rosa"
+    }
+   ]
+  },
+  "jueces-9": {
+   "juez": "abimelec",
+   "lugares": [
+    "siquem",
+    "gerizim",
+    "tebes"
+   ],
+   "pueblos": [],
+   "notitas": [
+    {
+     "pregunta": "¿Qué quiere decir la parábola de Jotam?",
+     "observacion": "El olivo, la higuera y la vid no quieren dejar su fruto para reinar sobre los árboles; la zarza sí acepta (9:8-15).",
+     "refs": [
+      "Jueces 9:7",
+      "Jueces 9:8",
+      "Jueces 9:14",
+      "Jueces 9:15"
+     ],
+     "cita": {
+      "ref": "Jueces 9:15",
+      "texto": "Si en verdad me elegís por rey sobre vosotros, venid, abrigaos bajo de mi sombra; y si no, salga fuego de la zarza y devore a los cedros del Líbano."
+     },
+     "interpretacion": "La zarza no da sombra ni fruto, pero sí puede prender fuego. Así sería Abimelec para Siquem: el fuego salió de él y también de ellos (9:20).",
+     "aplicacion": "No elijas a alguien solo porque es «de los tuyos» (9:2-3).",
+     "color": "azul"
+    },
+    {
+     "pregunta": "¿Qué era Baal-berit?",
+     "observacion": "Los de Siquem le dan a Abimelec setenta siclos de plata «del templo de Baal-berit» (9:4). Después de Gedeón, Israel lo había puesto por dios (8:33).",
+     "refs": [
+      "Jueces 8:33",
+      "Jueces 9:4",
+      "Josué 24:25"
+     ],
+     "contexto": "El nombre significa “Baal del pacto”. Siquem era justamente la ciudad donde Josué hizo pacto con el pueblo (Josué 24:25).",
+     "interpretacion": "Es una ironía amarga: en la ciudad del pacto con Jehová, financian a un asesino con la plata del “Baal del pacto”.",
+     "aplicacion": "¿Con quién estás haciendo «pacto» en lo cotidiano?",
+     "color": "ama"
+    }
+   ]
+  },
+  "jueces-10": {
+   "juez": "jefte",
+   "lugares": [
+    "efrain",
+    "galaad",
+    "mizpagalaad",
+    "raba"
+   ],
+   "pueblos": [
+    "filisteos",
+    "amonitas",
+    "sidonios",
+    "moabitas",
+    "amorreos",
+    "amalecitas"
+   ],
+   "notitas": [
+    {
+     "pregunta": "¿Por qué gobernaban los filisteos (y los amonitas)?",
+     "observacion": "Israel sirvió a los baales y a los dioses de Siria, Sidón, Moab, Amón y los filisteos (10:6). Entonces Jehová los entregó «en mano de los filisteos, y en mano de los hijos de Amón» (10:7).",
+     "refs": [
+      "Jueces 10:6",
+      "Jueces 10:7",
+      "Jueces 10:8",
+      "Jueces 13:1"
+     ],
+     "cita": {
+      "ref": "Jueces 10:7",
+      "texto": "Y se encendió la ira de Jehová contra Israel, y los entregó en mano de los filisteos, y en mano de los hijos de Amón;"
+     },
+     "contexto": "Los filisteos dominaban la costa del sur y presionaban a Dan y Judá; los amonitas, desde el oriente, presionaban a Galaad. Eran frentes distintos al mismo tiempo.",
+     "interpretacion": "Israel terminó dominado por los mismos pueblos cuyos dioses servía.",
+     "doctrina": "El pecado esclaviza; Dios usa la disciplina para llamar a Su pueblo de vuelta (10:15-16).",
+     "aplicacion": "Lo que adoras termina gobernándote.",
+     "color": "rosa"
+    },
+    {
+     "pregunta": "¿Quiénes fueron Tola y Jair?",
+     "observacion": "Tola, de Isacar, juzgó veintitrés años; Jair, galaadita, veintidós (10:1-5). El texto no narra batallas.",
+     "refs": [
+      "Jueces 10:1",
+      "Jueces 10:2",
+      "Jueces 10:3",
+      "Jueces 10:4"
+     ],
+     "interpretacion": "Se les suele llamar “jueces menores” porque su historia es breve, no porque sean menos importantes.",
+     "aplicacion": "La fidelidad en temporadas tranquilas también cuenta delante de Dios.",
+     "color": "azul"
+    }
+   ]
+  },
+  "jueces-11": {
+   "juez": "jefte",
+   "lugares": [
+    "galaad",
+    "mizpagalaad",
+    "raba",
+    "moab"
+   ],
+   "pueblos": [
+    "amonitas",
+    "moabitas",
+    "amorreos"
+   ],
+   "notitas": [
+    {
+     "pregunta": "¿Qué son los «trescientos años» de Jefté?",
+     "observacion": "Jefté le responde al rey de Amón que Israel ha habitado Hesbón y sus aldeas «por trescientos años» (11:26).",
+     "refs": [
+      "Jueces 11:26"
+     ],
+     "contexto": "Este dato se usa en el debate sobre la cronología de los jueces y del éxodo. Puede ser una cifra redonda en un discurso diplomático; los estudiosos no se ponen de acuerdo.",
+     "interpretacion": "El argumento de Jefté es histórico y teológico: «Jehová, que es el juez, juzgue hoy» (11:27).",
+     "aplicacion": "Antes de pelear, Jefté intenta hablar. ¿Buscas la paz primero?",
+     "color": "ama"
+    },
+    {
+     "pregunta": "¿Jefté sacrificó a su hija?",
+     "observacion": "Jefté promete ofrecer en holocausto «cualquiera que saliere de las puertas de mi casa» (11:31). Sale su hija (11:34). Al final, «hizo de ella conforme al voto que había hecho» (11:39).",
+     "refs": [
+      "Jueces 11:30",
+      "Jueces 11:31",
+      "Jueces 11:34",
+      "Jueces 11:39",
+      "Deuteronomio 12:31",
+      "Deuteronomio 18:10"
+     ],
+     "interpretacion": "Hay dos lecturas. Muchos entienden un sacrificio literal. Otros, por el énfasis en que ella «lloró su virginidad» (11:37-39), proponen una consagración perpetua. El texto no lo aclara del todo. La Ley sí prohíbe sacrificar hijos (Deuteronomio 12:31; 18:10).",
+     "doctrina": "Dios no necesita que negociemos con Él: el Espíritu de Jehová ya había venido sobre Jefté antes del voto (11:29).",
+     "aplicacion": "Cuidado con las promesas apresuradas a Dios.",
+     "color": "rosa"
+    }
+   ]
+  },
+  "jueces-12": {
+   "juez": "jefte",
+   "lugares": [
+    "vados",
+    "galaad",
+    "belen"
+   ],
+   "pueblos": [
+    "amonitas"
+   ],
+   "notitas": [
+    {
+     "pregunta": "¿Qué era «Shibolet»?",
+     "observacion": "Los galaaditas toman los vados del Jordán. A quien dice que no es efrateo le piden decir «Shibolet»; si dice «Sibolet», lo matan (12:5-6).",
+     "refs": [
+      "Jueces 12:5",
+      "Jueces 12:6"
+     ],
+     "cita": {
+      "ref": "Jueces 12:6",
+      "texto": "entonces le decían: Ahora, pues, di Shibolet. Y él decía Sibolet; porque no podía pronunciarlo correctamente."
+     },
+     "contexto": "Era una diferencia de pronunciación entre regiones, como un acento. Una sola sílaba bastaba para saber de dónde era alguien.",
+     "interpretacion": "Después de vencer a Amón, Israel se destruye a sí mismo: mueren cuarenta y dos mil de Efraín (12:6).",
+     "aplicacion": "¿Usas “shibolets” para separarte de hermanos por cosas que no son esenciales?",
+     "color": "azul"
+    },
+    {
+     "pregunta": "¿Quiénes fueron Ibzán, Elón y Abdón?",
+     "observacion": "Ibzán de Belén juzgó siete años; Elón zabulonita, diez; Abdón piratonita, ocho (12:8-15).",
+     "refs": [
+      "Jueces 12:8",
+      "Jueces 12:9",
+      "Jueces 12:11",
+      "Jueces 12:14"
+     ],
+     "interpretacion": "El texto se fija en sus muchos hijos y asnos: señales de riqueza y posición. No narra liberaciones.",
+     "aplicacion": "¿Qué dirá de ti el resumen de tu vida?",
+     "color": "ama"
+    }
+   ]
+  },
+  "jueces-13": {
+   "juez": "sanson",
+   "lugares": [
+    "zora",
+    "estaol"
+   ],
+   "pueblos": [
+    "filisteos"
+   ],
+   "notitas": [
+    {
+     "pregunta": "¿Por qué gobernaban los filisteos?",
+     "observacion": "La razón que da el texto: Israel volvió a hacer lo malo y Jehová lo entregó a los filisteos por cuarenta años (13:1). Ya en 10:6-7, Israel servía a los dioses de los filisteos.",
+     "refs": [
+      "Jueces 13:1",
+      "Jueces 10:6",
+      "Jueces 10:7",
+      "Jueces 14:4",
+      "Jueces 15:11"
+     ],
+     "cita": {
+      "ref": "Jueces 13:1",
+      "texto": "Los hijos de Israel volvieron a hacer lo malo ante los ojos de Jehová; y Jehová los entregó en mano de los filisteos por cuarenta años."
+     },
+     "contexto": "Los filisteos se asentaron en la costa del sur hacia el siglo XII a.C. Tenían cinco ciudades fuertes con sus príncipes (Josué 13:3) y ventaja militar. Más adelante, 1 Samuel 13:19-20 cuenta que no dejaban que hubiera herreros en Israel.",
+     "interpretacion": "Esta vez el texto no dice que Israel clamara. Aun así, Dios toma la iniciativa con el anuncio del nacimiento de Sansón.",
+     "doctrina": "Dios gobierna la historia: usa aun a los opresores para disciplinar, y Él mismo prepara la liberación.",
+     "aplicacion": "Cuando ya ni siquiera clamas, Dios puede estar preparando algo.",
+     "color": "rosa"
+    },
+    {
+     "pregunta": "¿Qué era un nazareo?",
+     "observacion": "El ángel manda que Sansón no beba vino ni sidra, no coma cosa inmunda y no pase navaja sobre su cabeza, porque será nazareo de Dios desde su nacimiento (13:4-5, 7, 14).",
+     "refs": [
+      "Jueces 13:4",
+      "Jueces 13:5",
+      "Jueces 13:7",
+      "Números 6:5"
+     ],
+     "cita": {
+      "ref": "Números 6:5",
+      "texto": "Todo el tiempo del voto de su nazareato no pasará navaja sobre su cabeza;"
+     },
+     "contexto": "En Números 6 el nazareato es un voto temporal y voluntario de consagración. El de Sansón es distinto: Dios lo decide antes de que nazca y es para toda la vida.",
+     "interpretacion": "El cabello largo sería la señal visible de su consagración.",
+     "aplicacion": "Antes de que hicieras algo, Dios ya te había apartado para Él.",
+     "color": "azul"
+    }
+   ]
+  },
+  "jueces-14": {
+   "juez": "sanson",
+   "lugares": [
+    "timnat",
+    "zora",
+    "ascalon",
+    "sorec"
+   ],
+   "pueblos": [
+    "filisteos"
+   ],
+   "notitas": [
+    {
+     "pregunta": "¿Por qué Sansón quería casarse con una filistea?",
+     "observacion": "Sus padres se oponen (14:3). El narrador explica algo que ellos no sabían: esto venía de Jehová, que buscaba ocasión contra los filisteos (14:4).",
+     "refs": [
+      "Jueces 14:2",
+      "Jueces 14:3",
+      "Jueces 14:4"
+     ],
+     "cita": {
+      "ref": "Jueces 14:4",
+      "texto": "Mas su padre y su madre no sabían que esto venía de Jehová, porque él buscaba ocasión contra los filisteos; pues en aquel tiempo los filisteos dominaban sobre Israel."
+     },
+     "interpretacion": "Que Dios use la situación no significa que apruebe el deseo de Sansón. Dios obra aun a través de decisiones torcidas.",
+     "doctrina": "La soberanía de Dios no anula la responsabilidad humana.",
+     "aplicacion": "Dios puede escribir derecho con renglones torcidos, pero eso no es permiso para torcerlos.",
+     "color": "ama"
+    },
+    {
+     "pregunta": "¿Qué era el enigma del león?",
+     "observacion": "Sansón había encontrado un panal de miel en el cuerpo del león que mató (14:8-9). De ahí sale su enigma (14:14).",
+     "refs": [
+      "Jueces 14:8",
+      "Jueces 14:9",
+      "Jueces 14:14"
+     ],
+     "cita": {
+      "ref": "Jueces 14:14",
+      "texto": "Del devorador salió comida, Y del fuerte salió dulzura."
+     },
+     "contexto": "Al tocar un cadáver y comer de él, Sansón actúa contra lo que se esperaba de un nazareo (Números 6:6), y no se lo cuenta a sus padres (14:9).",
+     "interpretacion": "El enigma revela lo que Sansón escondía.",
+     "aplicacion": "Lo que escondemos tarde o temprano sale a la luz.",
+     "color": "rosa"
+    }
+   ]
+  },
+  "jueces-15": {
+   "juez": "sanson",
+   "lugares": [
+    "timnat",
+    "zora"
+   ],
+   "pueblos": [
+    "filisteos"
+   ],
+   "notitas": [
+    {
+     "pregunta": "¿Por qué los de Judá entregaron a Sansón?",
+     "observacion": "Tres mil hombres de Judá van a la peña de Etam a reclamarle: «¿No sabes tú que los filisteos dominan sobre nosotros?» (15:11). Lo atan y lo entregan (15:12-13).",
+     "refs": [
+      "Jueces 15:11",
+      "Jueces 15:12",
+      "Jueces 15:13"
+     ],
+     "cita": {
+      "ref": "Jueces 15:11",
+      "texto": "¿No sabes tú que los filisteos dominan sobre nosotros? ¿Por qué nos has hecho esto?"
+     },
+     "interpretacion": "Judá ya se había acomodado a la opresión. No quieren un libertador, quieren tranquilidad.",
+     "aplicacion": "¿Te has acostumbrado a algo que Dios quiere romper?",
+     "color": "azul"
+    },
+    {
+     "pregunta": "¿Dónde quedan Lehi y la peña de Etam?",
+     "observacion": "El texto nombra la peña de Etam (15:8, 11), Lehi (15:9, 14), Ramat-lehi (15:17) y la fuente En-hacore (15:19).",
+     "refs": [
+      "Jueces 15:8",
+      "Jueces 15:9",
+      "Jueces 15:17",
+      "Jueces 15:19"
+     ],
+     "contexto": "No se sabe con certeza dónde estaban. Por eso no aparecen en el mapa: sería inventar. Lehi significa «quijada».",
+     "interpretacion": "En-hacore quiere decir “la fuente del que clama” (15:19): Sansón clama a Dios por primera vez.",
+     "aplicacion": "Hasta el más fuerte necesita pedir agua.",
+     "color": "ama"
+    }
+   ]
+  },
+  "jueces-16": {
+   "juez": "sanson",
+   "lugares": [
+    "gaza",
+    "hebron",
+    "sorec",
+    "zora",
+    "estaol"
+   ],
+   "pueblos": [
+    "filisteos"
+   ],
+   "notitas": [
+    {
+     "pregunta": "¿Qué eran los «mil cien siclos de plata»?",
+     "observacion": "Cada uno de los príncipes de los filisteos le promete a Dalila mil cien siclos de plata (16:5).",
+     "refs": [
+      "Jueces 16:5",
+      "Josué 13:3",
+      "Jueces 17:2",
+      "Jueces 17:10"
+     ],
+     "contexto": "El siclo era una medida de peso, no una moneda acuñada. Para comparar: en el capítulo siguiente, Micaía le ofrece a un levita diez siclos de plata por año (17:10). Si los príncipes eran cinco (Josué 13:3), la oferta sería enorme, pero el texto no dice cuántos fueron.",
+     "interpretacion": "Por dinero se entrega a un hombre; y la misma cifra, mil cien siclos, aparece en 17:2 con los ídolos de Micaía.",
+     "aplicacion": "¿Qué precio tiene tu lealtad?",
+     "color": "ama"
+    },
+    {
+     "pregunta": "¿Por qué lo pusieron a moler en la cárcel?",
+     "observacion": "Le sacan los ojos, lo llevan a Gaza y lo atan con cadenas «para que moliese en la cárcel» (16:21).",
+     "refs": [
+      "Jueces 16:21",
+      "Éxodo 11:5"
+     ],
+     "cita": {
+      "ref": "Jueces 16:21",
+      "texto": "Mas los filisteos le echaron mano, y le sacaron los ojos, y le llevaron a Gaza; y le ataron con cadenas para que moliese en la cárcel."
+     },
+     "contexto": "Moler grano en un molino de mano era trabajo de esclavos y de siervas (Éxodo 11:5 habla de «la sierva que está tras el molino»).",
+     "interpretacion": "El campeón queda humillado. Pero 16:22 dice: «el cabello de su cabeza comenzó a crecer».",
+     "aplicacion": "Aun en la consecuencia del pecado, Dios no ha terminado contigo.",
+     "color": "rosa"
+    },
+    {
+     "pregunta": "¿Quién era Dagón?",
+     "observacion": "Los príncipes se reúnen para ofrecer sacrificio a «Dagón su dios» y le atribuyen la entrega de Sansón (16:23-24).",
+     "refs": [
+      "Jueces 16:23",
+      "Jueces 16:24",
+      "1 Samuel 5:2"
+     ],
+     "contexto": "Dagón era un dios que los filisteos adoraban; también tenía templo en Asdod (1 Samuel 5:2). Ya era conocido antes en Siria. La vieja idea de que era un “dios pez” es dudosa; muchos lo relacionan con el grano.",
+     "interpretacion": "La fiesta celebra que Dagón venció. El final del capítulo muestra quién es Dios.",
+     "aplicacion": "Lo que el mundo celebra como derrota de Dios no es el final de la historia.",
+     "color": "azul"
+    }
+   ]
+  },
+  "jueces-17": {
+   "juez": "epilogo",
+   "lugares": [
+    "efrain",
+    "belen"
+   ],
+   "pueblos": []
+  },
+  "jueces-18": {
+   "juez": "epilogo",
+   "lugares": [
+    "zora",
+    "estaol",
+    "dan",
+    "silo",
+    "efrain"
+   ],
+   "pueblos": [
+    "sidonios"
+   ]
+  },
+  "jueces-19": {
+   "juez": "epilogo",
+   "lugares": [
+    "belen",
+    "jebus",
+    "gabaa",
+    "efrain"
+   ],
+   "pueblos": [
+    "jebuseos"
+   ]
+  },
+  "jueces-20": {
+   "juez": "epilogo",
+   "lugares": [
+    "mizpa",
+    "gabaa",
+    "betel"
+   ],
+   "pueblos": []
+  },
+  "jueces-21": {
+   "juez": "epilogo",
+   "lugares": [
+    "mizpa",
+    "betel",
+    "silo"
+   ],
+   "pueblos": []
+  }
+ }
+}
