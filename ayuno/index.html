@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guía de ayuno: cómo ayunar según Jesús y los ayunos en Hechos</title>
+<meta name="description" content="Guía de estudio sobre el ayuno: Mateo 6:16-18, pasos prácticos y los ayunos en el libro de los Hechos (RVR1960).">
+<meta name="theme-color" content="#f6f8f0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --ink:#2f3324; --mut:#6b6f5b;
+  --matcha:#8a9a5b; --matcha-d:#5f7040; --matcha-s:#eef2e3; --matcha-m:#dde5c8;
+  --pink:#d98aa0; --pink-d:#a8526a; --pink-s:#fbeff2; --pink-m:#f4dbe2;
+  --line:#ece9e0; --cream:#fbfaf6;
+  --serif:"Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --sans:"Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px 60px}
+a{color:var(--pink-d)}
+
+/* Hero */
+.hero{position:relative;margin:0 -18px 22px;padding:46px 24px 34px;text-align:center;
+  background:linear-gradient(160deg,var(--matcha-s) 0%,#ffffff 55%,var(--pink-s) 100%);
+  border-bottom:1px solid var(--line);overflow:hidden}
+.hero .eyebrow{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--matcha-d);font-weight:700}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:2.35rem;line-height:1.1;margin:.35em 0 .25em;color:#2b3020}
+.hero h1 em{font-style:italic;color:var(--pink-d)}
+.hero p{margin:.2em auto 0;max-width:30em;color:var(--mut)}
+.hero .ver{display:inline-block;margin-top:14px;padding:5px 14px;border-radius:999px;background:#fff;border:1px solid var(--matcha-m);font-size:.85rem;color:var(--matcha-d);font-weight:600}
+.deco{position:absolute;font-size:2.2rem;opacity:.55;pointer-events:none}
+.deco.l{left:10px;top:12px;transform:rotate(-20deg)}
+.deco.r{right:10px;bottom:10px;transform:rotate(15deg)}
+
+/* Nav */
+.toc{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:0 0 auto;text-decoration:none;font-size:.9rem;font-weight:600;color:var(--matcha-d);background:var(--matcha-s);border:1px solid var(--matcha-m);padding:7px 14px;border-radius:999px}
+
+section{margin:34px 0 0;scroll-margin-top:12px}
+h2{font-family:var(--serif);font-size:1.95rem;font-weight:600;line-height:1.15;margin:0 0 6px;color:#2b3020;display:flex;align-items:center;gap:10px}
+h2 .n{flex:0 0 auto;width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:.95rem;font-weight:700;background:var(--pink-s);color:var(--pink-d);border:1px solid var(--pink-m)}
+.lead{color:var(--mut);margin:0 0 14px}
+h3{font-family:var(--serif);font-size:1.4rem;margin:18px 0 6px}
+
+/* Scripture block */
+.scr{position:relative;margin:14px 0;padding:20px 18px 16px;border-radius:18px;background:var(--cream);border:1px solid var(--line);border-left:5px solid var(--matcha)}
+.scr.pink{border-left-color:var(--pink)}
+.scr .ref{font-family:var(--sans);font-weight:700;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--matcha-d);margin-bottom:8px}
+.scr.pink .ref{color:var(--pink-d)}
+.scr .v{font-family:var(--serif);font-size:1.28rem;line-height:1.45;margin:0 0 .45em}
+.scr .v:last-child{margin-bottom:0}
+.vn{font-family:var(--sans);font-size:.7rem;font-weight:700;vertical-align:super;color:var(--pink-d);margin-right:3px}
+.scr .src{margin-top:10px;font-size:.78rem;color:var(--mut)}
+
+/* Point cards */
+.points{display:grid;gap:12px;margin:14px 0}
+.point{display:flex;gap:12px;padding:14px;border-radius:16px;background:#fff;border:1px solid var(--line);box-shadow:0 2px 10px rgba(90,100,60,.05)}
+.point .ic{flex:0 0 auto;width:42px;height:42px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.35rem;background:var(--matcha-s)}
+.point:nth-child(even) .ic{background:var(--pink-s)}
+.point h4{margin:0 0 2px;font-size:1.05rem}
+.point p{margin:0;color:#44493a}
+.quote{font-family:var(--serif);font-style:italic}
+
+/* Steps */
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:14px 0;display:grid;gap:10px}
+ol.steps li{counter-increment:s;position:relative;padding:14px 14px 14px 60px;border-radius:16px;background:var(--matcha-s);border:1px solid var(--matcha-m)}
+ol.steps li:nth-child(even){background:var(--pink-s);border-color:var(--pink-m)}
+ol.steps li::before{content:counter(s);position:absolute;left:14px;top:14px;width:34px;height:34px;border-radius:50%;background:#fff;color:var(--matcha-d);font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+ol.steps li:nth-child(even)::before{color:var(--pink-d)}
+ol.steps li strong{display:block}
+.health{margin:14px 0;padding:16px;border-radius:16px;background:#fff;border:1.5px dashed var(--pink);display:flex;gap:12px}
+.health .ic{font-size:1.5rem}
+.health h4{margin:0 0 4px;color:var(--pink-d)}
+.health p{margin:0}
+
+/* Collapsible cards */
+details.card{margin:12px 0;border-radius:18px;background:#fff;border:1px solid var(--line);box-shadow:0 2px 10px rgba(90,100,60,.05);overflow:hidden}
+details.card>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:14px 16px;-webkit-tap-highlight-color:transparent}
+details.card>summary::-webkit-details-marker{display:none}
+.tag{flex:0 0 auto;min-width:58px;text-align:center;padding:6px 8px;border-radius:12px;background:var(--matcha-s);color:var(--matcha-d);font-weight:700;font-size:.85rem;border:1px solid var(--matcha-m)}
+details.pink .tag{background:var(--pink-s);color:var(--pink-d);border-color:var(--pink-m)}
+summary .t{flex:1;font-family:var(--serif);font-size:1.3rem;line-height:1.2;font-weight:600}
+summary .chev{flex:0 0 auto;transition:transform .25s;color:var(--mut);font-size:1.1rem}
+details[open]>summary .chev{transform:rotate(180deg)}
+details .body{padding:0 16px 16px}
+.exp{margin:10px 0 0;padding:12px 14px;border-radius:14px;background:var(--matcha-s)}
+details.pink .exp{background:var(--pink-s)}
+.note{margin:10px 0 0;padding:12px 14px;border-radius:14px;background:#fff8ee;border:1px solid #f0e0c6;font-size:.95rem}
+.note strong{color:#8a6420}
+
+/* Reflection */
+.refl{margin:10px 0;width:100%;text-align:left;background:#fff;border:1px solid var(--pink-m);border-radius:16px;padding:0;font:inherit;color:inherit;cursor:pointer;overflow:hidden;-webkit-tap-highlight-color:transparent}
+.refl .q{display:flex;gap:10px;align-items:center;padding:14px 16px;font-weight:600}
+.refl .q .b{margin-left:auto;flex:0 0 auto;font-size:.8rem;font-weight:700;color:var(--pink-d);background:var(--pink-s);padding:4px 10px;border-radius:999px}
+.refl .a{display:none;padding:0 16px 14px;color:#44493a}
+.refl.open .a{display:block}
+.refl.open{border-color:var(--pink)}
+
+/* Checklist & form */
+.check{list-style:none;padding:0;margin:14px 0;display:grid;gap:10px}
+.check li label{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:16px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.check input{appearance:none;-webkit-appearance:none;flex:0 0 auto;width:26px;height:26px;margin:2px 0 0;border-radius:8px;border:2px solid var(--matcha);background:#fff;display:grid;place-content:center;cursor:pointer}
+.check input::before{content:"✓";font-weight:800;color:#fff;transform:scale(0);transition:transform .15s}
+.check input:checked{background:var(--matcha);border-color:var(--matcha)}
+.check input:checked::before{transform:scale(1)}
+.check li.done label{background:var(--matcha-s)}
+.check li.done .lbl strong{text-decoration:line-through;text-decoration-color:var(--matcha)}
+.lbl small{display:block;color:var(--mut);font-size:.9rem}
+
+.plan{padding:18px 16px;border-radius:20px;background:linear-gradient(160deg,var(--pink-s),#fff 60%,var(--matcha-s));border:1px solid var(--pink-m)}
+.plan label{display:block;font-weight:700;margin:12px 0 4px;font-size:.95rem}
+.plan input,.plan textarea,.plan select{width:100%;font:inherit;font-size:16px;color:var(--ink);padding:11px 12px;border-radius:12px;border:1px solid #e2dcd2;background:#fff}
+.plan textarea{min-height:84px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.chips button{font:inherit;font-size:.9rem;padding:7px 12px;border-radius:999px;border:1px solid var(--matcha-m);background:#fff;color:var(--matcha-d);cursor:pointer}
+.chips button.on{background:var(--matcha);color:#fff;border-color:var(--matcha)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.saved{font-size:.82rem;color:var(--mut);margin-top:10px;min-height:1.2em}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.btn{font:inherit;font-weight:700;padding:10px 18px;border-radius:999px;border:none;cursor:pointer}
+.btn.pri{background:var(--pink-d);color:#fff}
+.btn.sec{background:#fff;color:var(--mut);border:1px solid var(--line)}
+
+.pattern{display:grid;gap:10px;margin:14px 0}
+.pattern .p{display:flex;gap:12px;align-items:center;padding:14px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.pattern .p .ic{font-size:1.6rem}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);text-align:center;color:var(--mut);font-size:.85rem}
+@media (min-width:640px){
+  .hero h1{font-size:2.9rem}
+  .points{grid-template-columns:1fr 1fr}
+}
+@media print{
+  .toc,.btns,.chips{display:none}
+  details.card .body{display:block!important}
+  details.card{break-inside:avoid}
+  .refl .a{display:block}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <span class="deco l">🍵</span><span class="deco r">🌸</span>
+  <div class="eyebrow">Guía de estudio</div>
+  <h1>Guía de ayuno<br><em>cómo ayunar según Jesús</em><br>y los ayunos en Hechos</h1>
+  <p>Las instrucciones de Jesús en Mateo 6 y los ayunos que aparecen en el libro de los Hechos.</p>
+  <span class="ver">Textos: Reina-Valera 1960</span>
+</header>
+
+<nav class="toc" aria-label="Contenido">
+  <a href="#jesus">1 · Mateo 6:16-18</a>
+  <a href="#pasos">2 · Pasos prácticos</a>
+  <a href="#hechos">3 · Ayunos en Hechos</a>
+  <a href="#patron">4 · El patrón</a>
+  <a href="#reflexion">5 · Reflexión</a>
+  <a href="#plan">6 · Mi plan de ayuno</a>
+</nav>
+
+<!-- 1 -->
+<section id="jesus">
+  <h2><span class="n">1</span>Cómo ayunar: Mateo 6:16-18</h2>
+  <div class="scr">
+    <div class="ref">Mateo 6:16-18 · Jesús y el ayuno</div>
+    <p class="v"><span class="vn">16</span>Cuando ayunéis, no seáis austeros, como los hipócritas; porque ellos demudan sus rostros para mostrar a los hombres que ayunan; de cierto os digo que ya tienen su recompensa.</p>
+    <p class="v"><span class="vn">17</span>Pero tú, cuando ayunes, unge tu cabeza y lava tu rostro,</p>
+    <p class="v"><span class="vn">18</span>para no mostrar a los hombres que ayunas, sino a tu Padre que está en secreto; y tu Padre que ve en lo secreto te recompensará en público.</p>
+    <div class="src">Reina-Valera 1960 (RVR1960)</div>
+  </div>
+
+  <h3>Las instrucciones de Jesús</h3>
+  <div class="points">
+    <div class="point"><div class="ic">🗓️</div><div><h4>«Cuando ayunéis»</h4><p>Jesús no dice «si ayunáis», sino <span class="quote">«Cuando ayunéis»</span>. Da por hecho que sus discípulos van a ayunar. No enseña si el ayuno se debe hacer, sino cómo.</p></div></div>
+    <div class="point"><div class="ic">💗</div><div><h4>El motivo es Dios, no que te vean</h4><p>Lo que Jesús corrige es la motivación. Los hipócritas <span class="quote">«demudan sus rostros para mostrar a los hombres que ayunan»</span>. El ayuno es para el Padre, no para que otros lo noten.</p></div></div>
+    <div class="point"><div class="ic">🪞</div><div><h4>«Unge tu cabeza y lava tu rostro»</h4><p>Arréglate como siempre, como en un día normal. No pongas cara de sufrimiento ni lo andes anunciando: <span class="quote">«para no mostrar a los hombres que ayunas, sino a tu Padre que está en secreto»</span>.</p></div></div>
+    <div class="point"><div class="ic">🎭</div><div><h4>Los hipócritas ya tienen su recompensa</h4><p>Si ayunas para que te admiren, la admiración de la gente es toda tu recompensa: <span class="quote">«de cierto os digo que ya tienen su recompensa»</span>.</p></div></div>
+    <div class="point"><div class="ic">🤍</div><div><h4>El Padre que ve en lo secreto recompensa</h4><p>Lo que haces en secreto no se pierde. <span class="quote">«Tu Padre que ve en lo secreto te recompensará en público.»</span></p></div></div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section id="pasos">
+  <h2><span class="n">2</span>Pasos prácticos para ayunar</h2>
+  <p class="lead">Cuatro pasos sencillos para poner en práctica Mateo 6:16-18.</p>
+  <ol class="steps">
+    <li><strong>Define tu propósito y tu duración antes de empezar.</strong>Decide por qué vas a ayunar y por cuánto tiempo, antes de que llegue el día.</li>
+    <li><strong>Cambia la hora de comer por oración y la Palabra.</strong>El tiempo que no usas en comer, dedícalo a orar y a leer la Palabra de Dios.</li>
+    <li><strong>Empieza con algo corto.</strong>Por ejemplo, saltarte una comida o hacer un ayuno parcial.</li>
+    <li><strong>Hazlo en privado.</strong>No lo publiques ni lo anuncies; que sea entre tú y tu Padre, que está en secreto.</li>
+  </ol>
+  <div class="health">
+    <div class="ic">🌿</div>
+    <div><h4>Cuida tu salud</h4><p>Si tomas algún medicamento a diario o tienes el estómago sensible, evita los ayunos largos o sin tomar agua. Si quieres hacer un ayuno de varios días, consulta antes a tu médico.</p></div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section id="hechos">
+  <h2><span class="n">3</span>Ayunos en el libro de los Hechos</h2>
+  <p class="lead">Toca cada pasaje para leer el texto completo y su explicación.</p>
+
+  <details class="card">
+    <summary><span class="tag">9:9</span><span class="t">Saulo: tres días sin comer ni beber</span><span class="chev">▾</span></summary>
+    <div class="body">
+      <div class="scr"><div class="ref">Hechos 9:9</div>
+        <p class="v"><span class="vn">9</span>donde estuvo tres días sin ver, y no comió ni bebió.</p>
+        <div class="src">Reina-Valera 1960 (RVR1960)</div></div>
+      <div class="exp">Después de encontrarse con Jesús camino a Damasco, Saulo estuvo tres días sin ver, y sin comer ni beber, hasta que llegó Ananías.</div>
+    </div>
+  </details>
+
+  <details class="card pink">
+    <summary><span class="tag">10:30</span><span class="t">Cornelio, en ayunas y orando</span><span class="chev">▾</span></summary>
+    <div class="body">
+      <div class="scr pink"><div class="ref">Hechos 10:30</div>
+        <p class="v"><span class="vn">30</span>Entonces Cornelio dijo: Hace cuatro días que a esta hora yo estaba en ayunas; y a la hora novena, mientras oraba en mi casa, vi que se puso delante de mí un varón con vestido resplandeciente,</p>
+        <div class="src">Reina-Valera 1960 (RVR1960)</div></div>
+      <div class="exp">Cornelio le cuenta a Pedro que cuatro días antes estaba en ayunas y orando en su casa, cuando vio delante de él a un varón con vestido resplandeciente. Aquí el ayuno va junto con la oración.</div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary><span class="tag">13:2-3</span><span class="t">Antioquía: el envío de Bernabé y Saulo</span><span class="chev">▾</span></summary>
+    <div class="body">
+      <div class="scr"><div class="ref">Hechos 13:2-3</div>
+        <p class="v"><span class="vn">2</span>Ministrando estos al Señor, y ayunando, dijo el Espíritu Santo: Apartadme a Bernabé y a Saulo para la obra a que los he llamado.</p>
+        <p class="v"><span class="vn">3</span>Entonces, habiendo ayunado y orado, les impusieron las manos y los despidieron.</p>
+        <div class="src">Reina-Valera 1960 (RVR1960)</div></div>
+      <div class="exp">En Antioquía, mientras ministraban al Señor y ayunaban, el Espíritu Santo pidió apartar a Bernabé y a Saulo. Habiendo ayunado y orado, les impusieron las manos y los enviaron.</div>
+    </div>
+  </details>
+
+  <details class="card pink">
+    <summary><span class="tag">14:23</span><span class="t">Constituyeron ancianos con oración y ayunos</span><span class="chev">▾</span></summary>
+    <div class="body">
+      <div class="scr pink"><div class="ref">Hechos 14:23</div>
+        <p class="v"><span class="vn">23</span>Y constituyeron ancianos en cada iglesia, y habiendo orado con ayunos, los encomendaron al Señor en quien habían creído.</p>
+        <div class="src">Reina-Valera 1960 (RVR1960)</div></div>
+      <div class="exp">Pablo y Bernabé constituyeron ancianos en cada iglesia, oraron con ayunos y los encomendaron al Señor.</div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary><span class="tag">23:12-14, 21</span><span class="t">Un juramento de no comer ni beber</span><span class="chev">▾</span></summary>
+    <div class="body">
+      <div class="scr"><div class="ref">Hechos 23:12-14</div>
+        <p class="v"><span class="vn">12</span>Venido el día, algunos de los judíos tramaron un complot y se juramentaron bajo maldición, diciendo que no comerían ni beberían hasta que hubiesen dado muerte a Pablo.</p>
+        <p class="v"><span class="vn">13</span>Eran más de cuarenta los que habían hecho esta conjuración,</p>
+        <p class="v"><span class="vn">14</span>los cuales fueron a los principales sacerdotes y a los ancianos y dijeron: Nosotros nos hemos juramentado bajo maldición, a no gustar nada hasta que hayamos dado muerte a Pablo.</p>
+        <div class="src">Reina-Valera 1960 (RVR1960)</div></div>
+      <div class="scr"><div class="ref">Hechos 23:21</div>
+        <p class="v"><span class="vn">21</span>Pero tú no les creas; porque más de cuarenta hombres de ellos le acechan, los cuales se han juramentado bajo maldición, a no comer ni beber hasta que le hayan dado muerte; y ahora están listos esperando tu promesa.</p>
+        <div class="src">Reina-Valera 1960 (RVR1960)</div></div>
+      <div class="exp">Es un ayuno negativo: más de cuarenta judíos se juramentaron bajo maldición a no comer ni beber hasta matar a Pablo. No es un ayuno para buscar a Dios, sino un voto para hacer el mal.</div>
+      <div class="note"><strong>Observa el texto:</strong> en estos versículos la RVR1960 no usa la palabra «ayuno». Habla de hombres que <span class="quote">«se juramentaron bajo maldición»</span> a <span class="quote">«no comer ni beber»</span> o <span class="quote">«a no gustar nada»</span>.</div>
+    </div>
+  </details>
+
+  <details class="card pink">
+    <summary><span class="tag">27:9</span><span class="t">«El ayuno» como marca de tiempo</span><span class="chev">▾</span></summary>
+    <div class="body">
+      <div class="scr pink"><div class="ref">Hechos 27:9</div>
+        <p class="v"><span class="vn">9</span>Y habiendo pasado mucho tiempo, y siendo ya peligrosa la navegación, por haber pasado ya el ayuno, Pablo les amonestaba,</p>
+        <div class="src">Reina-Valera 1960 (RVR1960)</div></div>
+      <div class="exp">«El ayuno» aquí se refiere al Día de la Expiación (Yom Kipur). Lucas lo usa para marcar la fecha: después de ese día, la navegación ya era peligrosa.</div>
+      <div class="note"><strong>Observa el texto:</strong> el versículo dice <span class="quote">«por haber pasado ya el ayuno»</span>, pero no nombra el Día de la Expiación. Esa identificación es una explicación común de a qué ayuno se refiere.</div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary><span class="tag">27:21, 33-35</span><span class="t">Catorce días sin comer en la tormenta</span><span class="chev">▾</span></summary>
+    <div class="body">
+      <div class="scr"><div class="ref">Hechos 27:21</div>
+        <p class="v"><span class="vn">21</span>Entonces Pablo, como hacía ya mucho que no comíamos, puesto en pie en medio de ellos, dijo: Habría sido por cierto conveniente, oh varones, haberme oído, y no zarpar de Creta tan solo para recibir este perjuicio y pérdida.</p>
+        <div class="src">Reina-Valera 1960 (RVR1960)</div></div>
+      <div class="scr"><div class="ref">Hechos 27:33-35</div>
+        <p class="v"><span class="vn">33</span>Cuando comenzó a amanecer, Pablo exhortaba a todos que comiesen, diciendo: Este es el decimocuarto día que veláis y permanecéis en ayunas, sin comer nada.</p>
+        <p class="v"><span class="vn">34</span>Por tanto, os ruego que comáis por vuestra salud; pues ni aun un cabello de la cabeza de ninguno de vosotros perecerá.</p>
+        <p class="v"><span class="vn">35</span>Y habiendo dicho esto, tomó el pan y dio gracias a Dios en presencia de todos, y partiéndolo, comenzó a comer.</p>
+        <div class="src">Reina-Valera 1960 (RVR1960)</div></div>
+      <div class="exp">En la tormenta, los del barco llevaban catorce días sin comer. Pablo los anima a comer por su salud y, antes de comer, toma el pan y da gracias a Dios.</div>
+      <div class="note"><strong>Observa el texto:</strong> el versículo 21 dice <span class="quote">«hacía ya mucho que no comíamos»</span>, sin dar el número de días. Los catorce días aparecen en el versículo 33: <span class="quote">«Este es el decimocuarto día que veláis y permanecéis en ayunas»</span>. Dar gracias a Dios está en el versículo 35.</div>
+    </div>
+  </details>
+</section>
+
+<!-- 4 -->
+<section id="patron">
+  <h2><span class="n">4</span>El patrón en Hechos</h2>
+  <p class="lead">En la iglesia de Hechos, el ayuno va con la oración y con las decisiones importantes.</p>
+  <div class="pattern">
+    <div class="p"><span class="ic">🙏</span><div><strong>Ayuno con oración.</strong> Cornelio estaba <span class="quote">«en ayunas»</span> y orando (10:30); en Antioquía, <span class="quote">«habiendo ayunado y orado»</span> (13:3); los ancianos fueron encomendados <span class="quote">«habiendo orado con ayunos»</span> (14:23).</div></div>
+    <div class="p"><span class="ic">🧭</span><div><strong>Buscar la dirección de Dios.</strong> Mientras ayunaban, <span class="quote">«dijo el Espíritu Santo»</span> (13:2).</div></div>
+    <div class="p"><span class="ic">⛵</span><div><strong>Enviar misioneros.</strong> Bernabé y Saulo fueron apartados para la obra (13:2-3).</div></div>
+    <div class="p"><span class="ic">⛪</span><div><strong>Nombrar líderes.</strong> Constituyeron ancianos en cada iglesia (14:23).</div></div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section id="reflexion">
+  <h2><span class="n">5</span>Preguntas para reflexionar</h2>
+  <p class="lead">Toca cada pregunta para ver una pista que te ayude a meditar.</p>
+  <div id="refls">
+    <button class="refl" type="button"><span class="q"><span>💭</span><span>¿Para quién ayuno: para que Dios me vea o para que me vean los demás?</span><span class="b">Ver pista</span></span><span class="a">Piensa en Mateo 6:18: <span class="quote">«sino a tu Padre que está en secreto»</span>. Revisa tu motivación antes de empezar.</span></button>
+    <button class="refl" type="button"><span class="q"><span>💭</span><span>¿Qué propósito le voy a dar a mi próximo ayuno?</span><span class="b">Ver pista</span></span><span class="a">En Hechos, el ayuno acompaña decisiones importantes: buscar la dirección de Dios, enviar misioneros y nombrar líderes. ¿Qué necesitas poner delante de Dios?</span></button>
+    <button class="refl" type="button"><span class="q"><span>💭</span><span>¿Cómo voy a llenar de oración y de la Palabra el tiempo que no voy a comer?</span><span class="b">Ver pista</span></span><span class="a">Decide de antemano qué vas a orar y qué pasaje vas a leer en la hora de la comida.</span></button>
+    <button class="refl" type="button"><span class="q"><span>💭</span><span>¿Mi rostro y mi actitud anuncian que estoy ayunando?</span><span class="b">Ver pista</span></span><span class="a">Jesús dice: <span class="quote">«unge tu cabeza y lava tu rostro»</span> (Mateo 6:17). Que tu día se vea normal.</span></button>
+    <button class="refl" type="button"><span class="q"><span>💭</span><span>¿Qué tipo de ayuno puedo sostener cuidando mi salud?</span><span class="b">Ver pista</span></span><span class="a">Empieza con algo corto, como saltarte una comida o un ayuno parcial, y consulta a tu médico antes de un ayuno de varios días.</span></button>
+  </div>
+</section>
+
+<!-- 6 -->
+<section id="plan">
+  <h2><span class="n">6</span>Planea tu ayuno</h2>
+  <p class="lead">Marca lo que ya decidiste y escribe tu plan. Se guarda en este teléfono.</p>
+
+  <ul class="check" id="check">
+    <li><label><input type="checkbox" data-k="proposito"><span class="lbl"><strong>Propósito</strong><small>¿Por qué voy a ayunar?</small></span></label></li>
+    <li><label><input type="checkbox" data-k="duracion"><span class="lbl"><strong>Duración</strong><small>¿Cuánto tiempo va a durar?</small></span></label></li>
+    <li><label><input type="checkbox" data-k="tipo"><span class="lbl"><strong>Tipo</strong><small>¿Una comida, parcial o completo?</small></span></label></li>
+    <li><label><input type="checkbox" data-k="motivo"><span class="lbl"><strong>Motivo de oración</strong><small>¿Por qué o por quién voy a orar?</small></span></label></li>
+  </ul>
+
+  <div class="plan">
+    <h3 style="margin-top:0">🍵 Mi plan de ayuno 🌸</h3>
+    <label for="p-prop">Propósito</label>
+    <textarea id="p-prop" data-f="proposito" placeholder="Voy a ayunar para…"></textarea>
+
+    <div class="row">
+      <div><label for="p-ini">Fecha de inicio</label><input type="date" id="p-ini" data-f="inicio"></div>
+      <div><label for="p-dur">Duración</label><input type="text" id="p-dur" data-f="duracion" placeholder="Ej. una comida"></div>
+    </div>
+
+    <label>Tipo de ayuno</label>
+    <div class="chips" id="tipos">
+      <button type="button" data-t="Una comida">Una comida</button>
+      <button type="button" data-t="Parcial">Parcial</button>
+      <button type="button" data-t="Un día">Un día</button>
+      <button type="button" data-t="Otro">Otro</button>
+    </div>
+
+    <label for="p-ora">Motivo de oración</label>
+    <textarea id="p-ora" data-f="oracion" placeholder="Durante el ayuno voy a orar por…"></textarea>
+
+    <label for="p-lec">Pasaje para leer</label>
+    <input type="text" id="p-lec" data-f="lectura" placeholder="Ej. Mateo 6:16-18">
+
+    <label for="p-not">Notas</label>
+    <textarea id="p-not" data-f="notas" placeholder="Lo que Dios me enseñe…"></textarea>
+
+    <div class="saved" id="saved"></div>
+    <div class="btns">
+      <button class="btn sec" type="button" id="clear">Borrar mi plan</button>
+    </div>
+  </div>
+</section>
+
+<footer>Guía de ayuno · Textos bíblicos: Reina-Valera 1960 (RVR1960)</footer>
+</div>
+
+<script>
+(function(){
+  var KEY='guia-ayuno-v1';
+  function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return {}}}
+  function save(d){try{localStorage.setItem(KEY,JSON.stringify(d));return true}catch(e){return false}}
+  var data=load(); data.check=data.check||{}; data.plan=data.plan||{};
+  var saved=document.getElementById('saved');
+  function stamp(){var d=new Date();saved.textContent='Guardado en este teléfono · '+d.toLocaleTimeString('es-MX',{hour:'2-digit',minute:'2-digit'});}
+
+  // reflection
+  document.querySelectorAll('.refl').forEach(function(b){
+    b.addEventListener('click',function(){
+      var o=b.classList.toggle('open');
+      b.querySelector('.b').textContent=o?'Ocultar':'Ver pista';
+    });
+  });
+
+  // checklist
+  document.querySelectorAll('#check input').forEach(function(c){
+    var k=c.dataset.k;
+    c.checked=!!data.check[k];
+    c.closest('li').classList.toggle('done',c.checked);
+    c.addEventListener('change',function(){
+      data.check[k]=c.checked; c.closest('li').classList.toggle('done',c.checked); save(data); stamp();
+    });
+  });
+
+  // plan fields
+  document.querySelectorAll('[data-f]').forEach(function(el){
+    var f=el.dataset.f;
+    if(data.plan[f]!=null) el.value=data.plan[f];
+    el.addEventListener('input',function(){data.plan[f]=el.value;save(data);stamp();});
+  });
+
+  // type chips
+  var chips=document.querySelectorAll('#tipos button');
+  function paint(){chips.forEach(function(b){b.classList.toggle('on',b.dataset.t===data.plan.tipo);});}
+  chips.forEach(function(b){
+    b.addEventListener('click',function(){
+      data.plan.tipo=(data.plan.tipo===b.dataset.t)?'':b.dataset.t; save(data); paint(); stamp();
+    });
+  });
+  paint();
+
+  document.getElementById('clear').addEventListener('click',function(){
+    if(!confirm('¿Borrar tu plan de ayuno y la lista?')) return;
+    data={check:{},plan:{}}; save(data);
+    document.querySelectorAll('[data-f]').forEach(function(el){el.value='';});
+    document.querySelectorAll('#check input').forEach(function(c){c.checked=false;c.closest('li').classList.remove('done');});
+    paint(); saved.textContent='Plan borrado.';
+  });
+})();
+<\/script>
+</body>
+</html>
