@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es-MX" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Libreta de ayuno</title>
+<meta name="description" content="Libreta interactiva de ayuno: planea, lleva tu diario, estudia los ayunos de Hechos y Mateo 6:16-18, y registra tus ayunos.">
+<meta name="theme-color" content="#5a6140">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--fs:19px;--r:16px;--ease:cubic-bezier(.2,.8,.2,1);--script:"Great Vibes",cursive;--serif:"Cormorant Garamond","Iowan Old Style",Georgia,serif;--sans:"Source Sans 3",system-ui,sans-serif;
+--bg:#5a6140;--stripe:#4a512f;--card:#f5f0e3;--card2:#eee7d6;--tx:#2c311c;--onbg:#f3ecd8;--mut:#5a6048;--ac:#b56c84;--ac2:#3d4428;--ok:#3f6a38;--bad:#a34b55;--line:rgba(44,49,28,.16);--shadow:0 6px 18px rgba(30,34,16,.28);--acin:#f7f1e4;--ink:#2f351c;--bow:#c97d9d}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--onbg);font-family:var(--sans);font-size:var(--fs);line-height:1.5}
+body,#app{background-color:var(--bg);background-image:repeating-linear-gradient(90deg,var(--stripe) 0 11px,var(--bg) 11px 22px)}
+#app{height:100dvh;display:flex;flex-direction:column;max-width:780px;margin:0 auto;position:relative;box-shadow:0 0 40px rgba(0,0,0,.25)}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;touch-action:manipulation}
+textarea,input,select{font:inherit;color:var(--tx)}
+#top{display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top) + 10px) 14px 8px 36px;position:relative;z-index:8;background:linear-gradient(180deg,rgba(0,0,0,.12),transparent)}
+#top .brand{flex:1;min-width:0}
+#top .brand b{display:block;font-family:var(--script);font-weight:400;font-size:1.6rem;color:var(--onbg);line-height:1.1}
+#top .brand small{display:block;color:var(--onbg);opacity:.85;font-family:var(--serif);font-weight:600;font-style:italic;font-size:.8rem}
+.ibtn{width:44px;height:44px;border-radius:14px;background:var(--card);color:var(--ink);box-shadow:var(--shadow);display:grid;place-items:center;font-size:1.15rem}
+#prog{height:4px;background:rgba(243,236,216,.22);margin:0 14px 0 36px;border-radius:4px;overflow:hidden;position:relative;z-index:8}
+#prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--bow),#e8b8c8);transition:width .5s var(--ease)}
+#rings{position:absolute;left:0;top:0;bottom:0;width:30px;z-index:25;pointer-events:none;display:flex;flex-direction:column;justify-content:space-evenly;align-items:center;padding:70px 0 100px}
+#rings i{display:block;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#efe9dc,#9a947e 55%,#4a4638);box-shadow:2px 2px 3px rgba(0,0,0,.35),inset -1px -1px 2px rgba(0,0,0,.3);border:1px solid rgba(0,0,0,.2)}
+#view{flex:1;overflow-y:auto;overflow-x:hidden;padding:14px 16px 28px 38px;-webkit-overflow-scrolling:touch;position:relative;z-index:3}
+#tabs{display:flex;background:var(--card);border-top:1px solid var(--line);padding:6px 6px calc(env(safe-area-inset-bottom) + 6px);gap:2px;position:relative;z-index:8;color:var(--tx)}
+#tabs button{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 1px;border-radius:12px;color:var(--mut);font-size:.64rem;font-weight:700;line-height:1.15;text-align:center}
+#tabs button span{font-size:1.3rem;line-height:1.2}
+#tabs button.on{color:var(--acin);background:var(--ac)}
+
+.page{animation:in .35s var(--ease);position:relative}
+@keyframes in{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
+h1{font-family:var(--serif);font-weight:600;font-size:1.85rem;line-height:1.15;margin:.3rem 0 .4rem;color:var(--onbg)}
+h2{font-family:var(--serif);font-weight:600;font-size:1.3rem;margin:1.2rem 0 .5rem;color:var(--tx)}
+h3{font-family:var(--serif);font-weight:600;font-size:1.15rem;margin:.2rem 0 .4rem;color:var(--tx)}
+.lead{color:var(--onbg);opacity:.9;margin:0 0 10px;font-family:var(--serif);font-style:italic;font-size:1.05rem}
+.chip{display:inline-block;padding:4px 12px;border-radius:3px 14px 3px 14px;background:var(--card);color:var(--ac2);font-family:var(--serif);font-size:.8rem;font-weight:700;font-style:italic}
+.card{background:var(--card);color:var(--tx);border-radius:var(--r);padding:16px;margin:14px 0;box-shadow:var(--shadow);border:1px solid rgba(44,49,28,.1)}
+.card h2,.card h3{color:var(--tx)}
+.sub-h{color:var(--mut);font-size:.82rem;font-weight:700;margin:-2px 0 8px}
+.card .sub-h{color:var(--mut)}
+
+/* cover */
+.cover{text-align:center;padding-top:6px;position:relative}
+.label-script{position:relative;display:inline-block;max-width:100%;margin:12px auto 6px;padding:22px 30px 18px;color:var(--ink)}
+.label-script svg.label-bg{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.label-script span{position:relative;z-index:1;display:block;font-family:var(--script);font-size:clamp(2.4rem,11vw,3.4rem);line-height:1.15;font-weight:400;color:var(--ink)}
+.cover-sub{font-family:var(--serif);font-weight:500;font-size:clamp(1.3rem,5.5vw,1.8rem);color:var(--onbg);margin:.2rem 0 .8rem;line-height:1.2}
+.cover-bow{width:86px;height:70px;margin:2px auto 6px;display:block}
+.deco-star{position:absolute;z-index:2;pointer-events:none}
+.namein{max-width:320px;margin:6px auto 0;text-align:center;font-family:var(--serif);font-size:1.2rem}
+.stat{display:flex;gap:10px;margin:14px 0}.stat div{flex:1;background:var(--card);color:var(--tx);border-radius:14px;padding:12px 6px;text-align:center;box-shadow:var(--shadow)}.stat b{display:block;font-family:var(--serif);font-size:1.6rem;color:var(--ac)}.stat small{color:var(--mut);font-weight:700;font-size:.7rem;text-transform:uppercase}
+.toc a,.toc button{display:flex;gap:10px;align-items:center;width:100%;text-align:left;padding:12px;border-radius:12px;background:var(--card2);margin:6px 0;text-decoration:none;color:var(--tx);font-weight:700}
+.toc small{margin-left:auto;color:var(--mut);font-weight:700}
+
+/* scripture */
+.vcard{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--ac);border-radius:16px;padding:14px 16px;margin:10px 0;box-shadow:var(--shadow);color:var(--tx);text-align:left}
+.vcard small.ref{display:block;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--ac);font-size:.72rem;margin-bottom:6px;font-family:var(--sans);font-style:normal}
+.vcard p{margin:0 0 .35em;font-family:var(--serif);font-size:1.14em;line-height:1.6}
+.vcard p:last-of-type{margin-bottom:0}
+.vn{font-family:var(--sans);font-size:.66rem;font-weight:800;vertical-align:super;color:var(--ac);margin-right:3px}
+.vcard .src{display:block;margin-top:8px;font-size:.72rem;color:var(--mut)}
+.note{margin:10px 0;padding:10px 14px;border-radius:12px;background:#fbf3e3;border:1px solid #ecdcbd;font-size:.92rem;color:var(--tx)}
+.q{font-family:var(--serif);font-style:italic}
+
+/* fields */
+.fld{margin:12px 0}
+.fld label,.lbl{display:block;font-weight:800;margin:0 0 4px;color:var(--tx);font-size:.9rem}
+.fld label small{font-weight:600;color:var(--mut)}
+textarea,input[type=text],input[type=date]{width:100%;border-radius:14px;border:1.5px solid var(--line);background:#fffdf7;padding:11px 12px;color:var(--tx);font-size:16px}
+textarea{min-height:92px;resize:vertical;line-height:1.45}
+textarea.sm{min-height:68px}
+textarea:focus,input:focus,select:focus{outline:2px solid var(--ac);outline-offset:1px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{padding:9px 14px;border-radius:99px;background:var(--card2);border:1.5px solid var(--line);font-weight:700;font-size:.9rem;color:var(--tx)}
+.chips button.on{background:var(--ac);border-color:var(--ac);color:var(--acin)}
+.commit{margin:14px 0 4px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:14px;background:var(--ac);color:var(--acin);font-weight:800;min-height:46px;font-family:var(--sans);text-decoration:none}
+.btn.sec{background:var(--card2);color:var(--tx)}
+.btn.ghost{background:transparent;border:1.5px solid var(--onbg);color:var(--onbg)}
+.card .btn.ghost{border-color:var(--line);color:var(--tx)}
+.btn.sm{padding:8px 12px;min-height:38px;font-size:.85rem;border-radius:11px}
+.btn.full{width:100%}
+.btn.danger{background:transparent;border:1.5px solid var(--bad);color:var(--bad)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.navbar{display:flex;gap:10px;align-items:center;margin-top:18px}
+.navbar .btn{flex:1}
+.navbar .pos{flex:none;font-weight:800;color:var(--onbg);font-size:.85rem;opacity:.85}
+
+/* day nav */
+.days{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.days button{flex:none;min-width:58px;padding:8px 10px;border-radius:14px;background:var(--card);border:1.5px solid transparent;color:var(--tx);font-weight:800;text-align:center;box-shadow:var(--shadow)}
+.days button small{display:block;font-weight:600;color:var(--mut);font-size:.7rem}
+.days button.on{background:var(--ac);color:var(--acin)}
+.days button.on small{color:var(--acin)}
+.days button.add{background:transparent;border:1.5px dashed var(--onbg);color:var(--onbg);box-shadow:none}
+
+/* study */
+details.pas{background:var(--card);color:var(--tx);border-radius:var(--r);margin:12px 0;box-shadow:var(--shadow);border:1px solid rgba(44,49,28,.1);overflow:hidden}
+details.pas>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:14px 16px}
+details.pas>summary::-webkit-details-marker{display:none}
+.tag{flex:none;min-width:64px;text-align:center;padding:6px 8px;border-radius:12px;background:var(--card2);color:var(--ac2);font-weight:800;font-size:.82rem;border:1px solid var(--line)}
+summary .t{flex:1;font-family:var(--serif);font-size:1.25rem;line-height:1.2;font-weight:600}
+summary .chev{transition:transform .25s;color:var(--mut)}
+details[open]>summary .chev{transform:rotate(180deg)}
+details.pas .body{padding:0 16px 16px}
+.step{margin:12px 0;padding:12px;border-radius:14px;background:var(--card2);border:1px solid var(--line)}
+.step .sh{display:flex;align-items:center;gap:8px;font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ac)}
+.step .sh .k{width:26px;height:26px;border-radius:50%;background:var(--ac);color:var(--acin);display:grid;place-items:center;font-size:.8rem}
+.step p.qq{margin:8px 0;font-family:var(--serif);font-size:1.12rem;line-height:1.4;font-weight:600}
+.hintbtn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-weight:700;font-size:.82rem;color:var(--ac2);margin:2px 0 8px}
+.hintbox{display:none;margin:0 0 8px;padding:10px 12px;border-radius:12px;background:#fbf3e3;border:1px dashed #d9b98a;font-size:.92rem}
+.hintbox.on{display:block}
+
+/* wb */
+.wb{border-radius:14px;padding:12px;margin:10px 0;background:var(--card2);border-left:5px solid var(--ac)}
+.wb.no{border-left-color:var(--bad)}
+.wb.si{border-left-color:var(--ok)}
+.wb .wh{font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ac)}
+.wb.no .wh{color:var(--bad)}.wb.si .wh{color:var(--ok)}
+
+/* registro */
+.reg{position:relative;padding-top:8px}
+.reg .del{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:10px;background:var(--card2);color:var(--bad);font-weight:800}
+.reg .num{display:inline-block;padding:2px 10px;border-radius:99px;background:var(--ac);color:var(--acin);font-weight:800;font-size:.78rem}
+.ora{display:flex;gap:10px;align-items:flex-start;background:var(--card2);border-radius:14px;padding:10px;margin:8px 0}
+.ora .ck{flex:none;width:30px;height:30px;border-radius:9px;border:2px solid var(--ac);display:grid;place-items:center;color:var(--acin);font-weight:900;margin-top:4px}
+.ora.on .ck{background:var(--ac)}
+.ora .b{flex:1;min-width:0}
+.ora input,.ora textarea{background:#fffdf7;min-height:0}
+.ora textarea{min-height:56px;margin-top:6px}
+.ora .x{flex:none;color:var(--bad);font-weight:800;padding:6px}
+
+.minota{margin:16px 0;padding:14px 16px;border-radius:16px;background:linear-gradient(180deg,rgba(201,125,157,.18),var(--card));border:1.5px dashed var(--ac);color:var(--tx)}
+.minota small{display:block;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ac);font-size:.7rem;margin-bottom:4px}
+.minota p{margin:0;line-height:1.5;font-family:var(--serif);font-size:1.08em}
+
+.sheetbg{position:fixed;inset:0;background:rgba(24,28,12,.62);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:var(--bg);background-image:repeating-linear-gradient(90deg,var(--stripe) 0 11px,var(--bg) 11px 22px);width:100%;max-width:780px;max-height:86dvh;overflow:auto;border-radius:24px 24px 0 0;padding:18px 18px calc(env(safe-area-inset-bottom) + 22px);color:var(--onbg)}
+.sheet h2{margin-top:.2rem;color:var(--onbg)}
+#toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#f5f0e3;padding:10px 16px;border-radius:99px;font-weight:700;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;max-width:90%;text-align:center}
+#toast.on{opacity:1;transform:translateX(-50%)}
+.saved{font-size:.8rem;color:var(--onbg);opacity:.85;text-align:center;margin-top:10px;font-style:italic;font-family:var(--serif)}
+#printroot{display:none}
+@media (min-width:700px){:root{--fs:20px}}
+
+/* PRINT */
+@media print{
+  @page{margin:1.3cm}
+  html,body{height:auto;background:#fff!important;color:#000;font-size:11.5pt}
+  #app,#sheet,#toast{display:none!important}
+  #printroot{display:block!important;color:#222}
+  #printroot .pc{border:1px solid #c9c2ad;border-radius:10px;padding:10px 12px;margin:8px 0;break-inside:avoid;background:#fbf8ef}
+  #printroot h1{font-family:var(--script);color:#2f351c;font-size:34pt;text-align:center;margin:0}
+  #printroot h2{font-family:var(--serif);color:#2f351c;font-size:20pt;border-bottom:2px solid #b56c84;padding-bottom:3px;margin:18px 0 8px;break-after:avoid}
+  #printroot h3{font-family:var(--serif);font-size:14pt;margin:8px 0 4px;break-after:avoid}
+  #printroot .ref{font-weight:800;color:#b56c84;font-size:9pt;text-transform:uppercase;letter-spacing:.06em}
+  #printroot .vt{font-family:var(--serif);font-size:12.5pt;line-height:1.5}
+  #printroot .fl{font-weight:800;font-size:9.5pt;color:#5a6048;margin-top:6px}
+  #printroot .fv{white-space:pre-wrap;min-height:1.4em;border-bottom:1px solid #d8d1bd;padding:2px 0 4px;font-family:var(--serif);font-size:12pt}
+  #printroot .fv.empty{min-height:2.6em}
+  #printroot .pvin{margin:4px 0 6px}
+  #printroot .ln{border-bottom:1px solid #d8d1bd;height:1.5em}
+  #printroot .diary .fv.empty{min-height:1.8em}
+  #printroot .diary{break-inside:avoid}
+  #printroot table{width:100%;border-collapse:collapse;margin:6px 0}
+  #printroot th,#printroot td{border:1px solid #c9c2ad;padding:5px 6px;vertical-align:top;font-size:10pt;text-align:left}
+  #printroot th{background:#eee7d6}
+  #printroot .pbreak{break-before:page}
+  #printroot .center{text-align:center}
+  #printroot .small{font-size:9pt;color:#555}
+}
+</style>
+<style id="pagesize"></style>
+</head>
+<body>
+<div id="app">
+  <div id="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <header id="top"></header>
+  <div id="prog"><i></i></div>
+  <main id="view"></main>
+  <nav id="tabs"></nav>
+</div>
+<div id="sheet"></div>
+<div id="toast"></div>
+<div id="printroot"></div>
+
+<script>
+(function(){
+'use strict';
+var KEY='libreta-ayuno-v1';
+var $=function(s,e){return (e||document).querySelector(s)};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){return {}}}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(D));stamp()}catch(e){}}
+var D=load();
+D.nombre=D.nombre||'';
+D.antes=D.antes||{};
+D.diario=D.diario||[];
+while(D.diario.length<7)D.diario.push({});
+D.estudio=D.estudio||{};
+D.wb=D.wb||{};
+D.reg=D.reg||[];
+D.ora=D.ora||[];
+D.cierre=D.cierre||{};
+D.ui=D.ui||{};
+var S={page:D.ui.page||0,day:0,fs:D.ui.fs||19,psize:D.ui.psize||'letter'};
+
+var GUIA='https://elybrom.github.io/guias/ayuno/';
+
+/* ---------- Textos RVR1960 (verificados) ---------- */
+var V={
+ mt:[['16','Cuando ayunéis, no seáis austeros, como los hipócritas; porque ellos demudan sus rostros para mostrar a los hombres que ayunan; de cierto os digo que ya tienen su recompensa.'],
+     ['17','Pero tú, cuando ayunes, unge tu cabeza y lava tu rostro,'],
+     ['18','para no mostrar a los hombres que ayunas, sino a tu Padre que está en secreto; y tu Padre que ve en lo secreto te recompensará en público.']]
+};
+var PAS=[
+ {id:'h9',tag:'9:9',t:'Saulo: tres días sin comer ni beber',blocks:[['Hechos 9:9',[['9','donde estuvo tres días sin ver, y no comió ni bebió.']]]],
+  obs:'¿Cuántos días estuvo Saulo sin ver, y qué más dice el texto que no hizo?',
+  obsh:'Fíjate en las dos partes unidas por «y»: «tres días sin ver» y «no comió ni bebió».',
+  int:'¿Qué nos muestra este pasaje del estado de Saulo después de encontrarse con Jesús camino a Damasco?',
+  inth:'Piensa en lo que significa quedarse sin ver y sin comer ni beber al mismo tiempo.',
+  apl:'¿Hay algo que Dios me está mostrando y que merece que lo busque con ayuno?'},
+ {id:'h10',tag:'10:30',t:'Cornelio, en ayunas y orando',blocks:[['Hechos 10:30',[['30','Entonces Cornelio dijo: Hace cuatro días que a esta hora yo estaba en ayunas; y a la hora novena, mientras oraba en mi casa, vi que se puso delante de mí un varón con vestido resplandeciente,']]]],
+  obs:'¿Qué estaba haciendo Cornelio, a qué hora, y a quién vio?',
+  obsh:'Busca las palabras «en ayunas», «la hora novena», «oraba en mi casa» y «un varón con vestido resplandeciente».',
+  int:'¿Cómo se relacionan en este versículo el ayuno y la oración?',
+  inth:'Cornelio dice que estaba «en ayunas» y, a la hora novena, «oraba en mi casa».',
+  apl:'¿Cómo puedo unir mi ayuno con la oración, como Cornelio?'},
+ {id:'h13',tag:'13:2-3',t:'Antioquía: el envío de Bernabé y Saulo',blocks:[['Hechos 13:2-3',[['2','Ministrando estos al Señor, y ayunando, dijo el Espíritu Santo: Apartadme a Bernabé y a Saulo para la obra a que los he llamado.'],['3','Entonces, habiendo ayunado y orado, les impusieron las manos y los despidieron.']]]],
+  obs:'¿Qué hacían ellos cuando habló el Espíritu Santo, qué dijo, y qué hicieron después?',
+  obsh:'En el v. 2: «Ministrando… y ayunando». En el v. 3: «habiendo ayunado y orado, les impusieron las manos y los despidieron».',
+  int:'¿Qué papel tuvo el ayuno en la decisión de enviar a Bernabé y a Saulo?',
+  inth:'Observa que el ayuno aparece antes de la palabra del Espíritu y otra vez antes de enviarlos.',
+  apl:'¿Qué decisión importante tengo delante, para buscar la dirección de Dios con ayuno y oración?'},
+ {id:'h14',tag:'14:23',t:'Constituyeron ancianos con oración y ayunos',blocks:[['Hechos 14:23',[['23','Y constituyeron ancianos en cada iglesia, y habiendo orado con ayunos, los encomendaron al Señor en quien habían creído.']]]],
+  obs:'¿Qué constituyeron, cómo oraron y a quién los encomendaron?',
+  obsh:'«constituyeron ancianos en cada iglesia», «habiendo orado con ayunos», «los encomendaron al Señor».',
+  int:'¿Por qué crees que acompañaron el nombramiento de ancianos con oración y ayunos?',
+  inth:'Fíjate en que los encomiendan «al Señor en quien habían creído».',
+  apl:'¿Por qué líderes o por qué iglesia puedo orar con ayuno?'},
+ {id:'h23',tag:'23:12-14, 21',t:'Un juramento de no comer ni beber',blocks:[['Hechos 23:12-14',[['12','Venido el día, algunos de los judíos tramaron un complot y se juramentaron bajo maldición, diciendo que no comerían ni beberían hasta que hubiesen dado muerte a Pablo.'],['13','Eran más de cuarenta los que habían hecho esta conjuración,'],['14','los cuales fueron a los principales sacerdotes y a los ancianos y dijeron: Nosotros nos hemos juramentado bajo maldición, a no gustar nada hasta que hayamos dado muerte a Pablo.']]],['Hechos 23:21',[['21','Pero tú no les creas; porque más de cuarenta hombres de ellos le acechan, los cuales se han juramentado bajo maldición, a no comer ni beber hasta que le hayan dado muerte; y ahora están listos esperando tu promesa.']]]],
+  note:'En estos versículos la RVR1960 no usa la palabra «ayuno». Habla de hombres que «se juramentaron bajo maldición» a «no comer ni beber» o «a no gustar nada».',
+  obs:'¿Cuántos eran, qué juraron y con qué propósito?',
+  obsh:'«Eran más de cuarenta», «se juramentaron bajo maldición», «hasta que hubiesen dado muerte a Pablo».',
+  int:'¿En qué se diferencia este juramento de los ayunos de los pasajes anteriores?',
+  inth:'Compara su propósito con el de Antioquía (13:2-3), donde ayunaban ministrando al Señor.',
+  apl:'¿Cómo cuido que mi ayuno sea para buscar a Dios y no para mis propios planes?'},
+ {id:'h27a',tag:'27:9',t:'«El ayuno» como marca de tiempo',blocks:[['Hechos 27:9',[['9','Y habiendo pasado mucho tiempo, y siendo ya peligrosa la navegación, por haber pasado ya el ayuno, Pablo les amonestaba,']]]],
+  note:'El versículo dice «por haber pasado ya el ayuno», pero no nombra el Día de la Expiación (Yom Kipur), que es como se suele identificar ese ayuno.',
+  obs:'¿Para qué usa Lucas la frase «el ayuno» en este versículo?',
+  obsh:'Lee las frases de tiempo: «habiendo pasado mucho tiempo», «siendo ya peligrosa la navegación».',
+  int:'¿Qué nos dice que un ayuno conocido sirviera para marcar la fecha?',
+  inth:'Piensa en que sus lectores sabían a qué ayuno se refería Lucas.',
+  apl:'¿Qué lugar tiene el ayuno en el calendario de mi vida con Dios?'},
+ {id:'h27b',tag:'27:21, 33-35',t:'Catorce días sin comer en la tormenta',blocks:[['Hechos 27:21',[['21','Entonces Pablo, como hacía ya mucho que no comíamos, puesto en pie en medio de ellos, dijo: Habría sido por cierto conveniente, oh varones, haberme oído, y no zarpar de Creta tan solo para recibir este perjuicio y pérdida.']]],['Hechos 27:33-35',[['33','Cuando comenzó a amanecer, Pablo exhortaba a todos que comiesen, diciendo: Este es el decimocuarto día que veláis y permanecéis en ayunas, sin comer nada.'],['34','Por tanto, os ruego que comáis por vuestra salud; pues ni aun un cabello de la cabeza de ninguno de vosotros perecerá.'],['35','Y habiendo dicho esto, tomó el pan y dio gracias a Dios en presencia de todos, y partiéndolo, comenzó a comer.']]]],
+  note:'El v. 21 dice «hacía ya mucho que no comíamos», sin dar el número de días. Los catorce días aparecen en el v. 33, y dar gracias a Dios, en el v. 35. Aquí no comer fue por la tormenta, no un ayuno escogido para buscar a Dios.',
+  obs:'¿Cuántos días llevaban sin comer y qué les pide Pablo?',
+  obsh:'V. 33: «el decimocuarto día… en ayunas». V. 34: «os ruego que comáis por vuestra salud».',
+  int:'¿Qué muestra Pablo al animarlos a comer y dar gracias a Dios por el pan?',
+  inth:'Fíjate en la razón que da: «por vuestra salud».',
+  apl:'¿Cómo cuido mi cuerpo mientras ayuno, y cómo doy gracias a Dios al comer?'}
+];
+
+var TIPOS=['Una comida','Parcial','Estilo Daniel','Total con agua'];
+var TABS=[['portada','🕊️','Portada'],['antes','🌱','Antes'],['diario','📓','Diario'],['estudio','📖','Estudio'],['mateo','✝️','Mateo 6'],['registro','📋','Registro'],['cierre','🌸','Cierre']];
+
+/* ---------- helpers ---------- */
+function toast(t){var e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove('on')},2200)}
+function stamp(){var e=$('#saved');if(!e)return;var d=new Date();e.textContent='Guardado en este dispositivo · '+d.toLocaleTimeString('es-MX',{hour:'2-digit',minute:'2-digit'})}
+function getPath(p){var a=p.split('.'),o=D;for(var i=0;i<a.length;i++){if(o==null)return '';o=o[a[i]]}return o==null?'':o}
+function setPath(p,v){var a=p.split('.'),o=D;for(var i=0;i<a.length-1;i++){if(o[a[i]]==null)o[a[i]]={};o=o[a[i]]}o[a[a.length-1]]=v}
+function field(label,path,ph,opts){opts=opts||{};var v=getPath(path);
+  if(opts.type==='date')return '<div class="fld"><label>'+label+'</label><input type="date" data-b="'+path+'" value="'+esc(v)+'"></div>';
+  if(opts.input)return '<div class="fld"><label>'+label+'</label><input type="text" data-b="'+path+'" value="'+esc(v)+'" placeholder="'+esc(ph||'')+'"></div>';
+  return '<div class="fld"><label>'+label+'</label><textarea class="'+(opts.sm?'sm':'')+'" data-b="'+path+'" placeholder="'+esc(ph||'Escribe aquí…')+'">'+esc(v)+'</textarea></div>'}
+function chips(path,list){var v=getPath(path);return '<div class="chips" data-chips="'+path+'">'+list.map(function(t){return '<button type="button" data-a="chip" data-p="'+path+'" data-v="'+esc(t)+'" class="'+(v===t?'on':'')+'">'+esc(t)+'</button>'}).join('')+'</div>'}
+function versos(blocks){return blocks.map(function(b){return '<div class="vcard"><small class="ref">'+esc(b[0])+'</small>'+b[1].map(function(v){return '<p><span class="vn">'+v[0]+'</span>'+esc(v[1])+'</p>'}).join('')+'<span class="src">Reina-Valera 1960 (RVR1960)</span></div>'}).join('')}
+function fmtDate(s){if(!s)return '';var p=s.split('-');if(p.length!==3)return s;return p[2]+'/'+p[1]+'/'+p[0]}
+
+/* ---------- chrome ---------- */
+function renderChrome(){
+  var t=TABS[S.page];
+  $('#top').innerHTML='<div class="brand"><small>'+esc(t[2])+' · hoja '+(S.page+1)+' de '+TABS.length+'</small><b>Libreta de ayuno</b></div><button class="ibtn" data-a="index" aria-label="Contenido">☰</button><button class="ibtn" data-a="tools" aria-label="Herramientas">⋯</button>';
+  $('#tabs').innerHTML=TABS.map(function(t,i){return '<button data-a="goto" data-i="'+i+'" class="'+(S.page===i?'on':'')+'"><span>'+t[1]+'</span>'+t[2]+'</button>'}).join('');
+  $('#prog i').style.width=Math.round((S.page+1)/TABS.length*100)+'%';
+  document.documentElement.style.setProperty('--fs',S.fs+'px');
+}
+function navBar(){var i=S.page,n=TABS.length-1;return '<div class="navbar"><button class="btn sec" data-a="prev" '+(i<=0?'disabled style="opacity:.4"':'')+'>‹ Anterior</button><span class="pos">'+(i+1)+'/'+(n+1)+'</span><button class="btn" data-a="next" '+(i>=n?'disabled style="opacity:.4"':'')+'>Siguiente ›</button></div><p class="saved" id="saved">Todo lo que escribes se guarda solo en este dispositivo.</p>'}
+
+/* ---------- pages ---------- */
+var BOW='<svg class="cover-bow" viewBox="0 0 120 90" aria-hidden="true"><path fill="#c97d9d" d="M60 42c8-2 14-1 22 6 10 9 8 22-2 24-8 2-16-6-20-16 0 8-1 18 0 26h-1c1-8 0-18 0-26-4 10-12 18-20 16-10-2-12-15-2-24 8-7 14-8 23-6z"/><ellipse cx="60" cy="44" rx="9" ry="8" fill="#d89ab0"/><path fill="#b56c84" d="M54 48c-14 10-28 8-34 2-7-6-4-18 8-22 10-4 20 2 26 12z"/><path fill="#b56c84" d="M66 48c14 10 28 8 34 2 7-6 4-18-8-22-10-4-20 2-26 12z"/><path fill="#e8b8c8" d="M51 40c-8-8-8-18-2-22 6-4 14 0 18 10 1 8-4 14-8 16-4-2-7-2-8-4z"/><path fill="#e8b8c8" d="M69 40c8-8 8-18 2-22-6-4-14 0-18 10-1 8 4 14 8 16 4-2 7-2 8-4z"/></svg>';
+var STAR='<polygon points="20,2 24,15 38,15 27,23 31,36 20,28 9,36 13,23 2,15 16,15"/>';
+function pPortada(){
+  var dias=D.diario.filter(function(d){return filled(d)}).length;
+  var h='<div class="page cover">';
+  h+='<svg class="deco-star" style="top:8px;right:8px;width:46px;height:46px" viewBox="0 0 40 40" aria-hidden="true"><polygon points="20,2 24,15 38,15 27,23 31,36 20,28 9,36 13,23 2,15 16,15" fill="#3d4428"/></svg>';
+  h+='<svg class="deco-star" style="top:110px;left:-6px;width:36px;height:36px" viewBox="0 0 40 40" aria-hidden="true"><polygon points="20,2 24,15 38,15 27,23 31,36 20,28 9,36 13,23 2,15 16,15" fill="#f0c4ce"/></svg>';
+  h+='<div class="label-script"><svg class="label-bg" viewBox="0 0 400 110" preserveAspectRatio="none" aria-hidden="true"><path fill="#f5f0e3" d="M20,20 Q20,6 34,6 Q48,6 48,20 Q48,6 62,6 Q76,6 76,20 Q76,6 90,6 Q104,6 104,20 Q104,6 118,6 Q132,6 132,20 Q132,6 146,6 Q160,6 160,20 Q160,6 174,6 Q188,6 188,20 Q188,6 202,6 Q216,6 216,20 Q216,6 230,6 Q244,6 244,20 Q244,6 258,6 Q272,6 272,20 Q272,6 286,6 Q300,6 300,20 Q300,6 314,6 Q328,6 328,20 Q328,6 342,6 Q356,6 356,20 Q356,6 370,6 Q384,6 384,20 L384,90 Q384,104 370,104 Q356,104 356,90 Q356,104 342,104 Q328,104 328,90 Q328,104 314,104 Q300,104 300,90 Q300,104 286,104 Q272,104 272,90 Q272,104 258,104 Q244,104 244,90 Q244,104 230,104 Q216,104 216,90 Q216,104 202,104 Q188,104 188,90 Q188,104 174,104 Q160,104 160,90 Q160,104 146,104 Q132,104 132,90 Q132,104 118,104 Q104,104 104,90 Q104,104 90,104 Q76,104 76,90 Q76,104 62,104 Q48,104 48,90 Q48,104 34,104 Q20,104 20,90 Z"/></svg><span>Libreta de ayuno</span></div>';
+  h+=BOW;
+  h+='<div class="cover-sub">Cómo ayunar según Jesús</div>';
+  h+=versos([['Mateo 6:17-18',V.mt.slice(1)]]);
+  h+='<div class="card" style="text-align:left"><label class="lbl">Esta libreta es de:</label><input type="text" class="namein" style="text-align:center" data-b="nombre" value="'+esc(D.nombre)+'" placeholder="Escribe tu nombre"></div>';
+  h+='<div class="stat"><div><b>'+dias+'</b><small>días de diario</small></div><div><b>'+D.reg.length+'</b><small>ayunos registrados</small></div><div><b>'+D.ora.filter(function(o){return o.ok}).length+'</b><small>oraciones contestadas</small></div></div>';
+  h+='<div class="card" style="text-align:left"><h3>Cómo usarla</h3><p style="margin:.3em 0">Pasa de hoja con las pestañas de abajo, con <b>Siguiente ›</b> o desde el <b>contenido ☰</b>. Escribe en los espacios: se guarda solo en este teléfono. Desde <b>⋯</b> puedes imprimir o exportar tu libreta.</p>';
+  h+='<div class="toc">'+TABS.map(function(t,i){return '<button data-a="goto" data-i="'+i+'"><span>'+t[1]+'</span><span>'+esc(t[2])+'</span></button>'}).join('')+'</div>';
+  h+='<a class="btn sec full" href="'+GUIA+'" style="margin-top:6px">🍵 Ver la Guía de ayuno</a></div>';
+  return h+'</div>'+navBar();
+}
+function filled(o){if(!o)return false;return Object.keys(o).some(function(k){return k!=='n'&&String(o[k]||'').trim()!==''})}
+
+function pAntes(){
+  var a='antes.';
+  var h='<div class="page"><h1>🌱 Antes de ayunar</h1><p class="lead">Decide antes de empezar por qué vas a ayunar y por cuánto tiempo.</p><div class="card">';
+  h+=field('Propósito <small>· ¿por qué voy a ayunar?</small>',a+'proposito','Voy a ayunar para…');
+  h+=field('Motivo de oración <small>· ¿por qué o por quién voy a orar?</small>',a+'oracion','Durante el ayuno voy a orar por…');
+  h+='<div class="fld"><label>Tipo de ayuno</label>'+chips(a+'tipo',TIPOS)+'</div>';
+  h+=field('Duración',a+'duracion','Ej. una comida, un día, tres días',{input:true});
+  h+='<div class="grid2">'+field('Fecha de inicio',a+'inicio','',{type:'date'})+field('Fecha de fin',a+'fin','',{type:'date'})+'</div>';
+  h+=field('Pasaje para meditar',a+'pasaje','Ej. Mateo 6:16-18',{input:true});
+  h+='<div class="commit minota"><small>🤍 Mi compromiso</small><textarea data-b="'+a+'compromiso" placeholder="Me comprometo delante de Dios a…">'+esc(getPath(a+'compromiso'))+'</textarea></div>';
+  h+='</div>';
+  h+='<div class="minota"><small>🌿 Cuida tu salud</small><p>Si tomas algún medicamento a diario o tienes el estómago sensible, evita los ayunos largos o sin tomar agua. Si quieres hacer un ayuno de varios días, consulta antes a tu médico.</p></div>';
+  return h+'</div>'+navBar();
+}
+
+var DFIELDS=[['siento','💗 Cómo me siento'],['lei','📖 Lo que leí'],['hablo','🗣️ Lo que Dios me habló'],['ore','🙏 Por quién oré'],['versiculo','📜 Versículo del día'],['gratitud','🌼 Gratitud']];
+function pDiario(){
+  if(S.day>=D.diario.length)S.day=D.diario.length-1;
+  var d=D.diario[S.day]||{};
+  var h='<div class="page"><h1>📓 Diario de ayuno</h1><p class="lead">Un espacio para cada día de tu ayuno.</p>';
+  h+='<div class="days">'+D.diario.map(function(x,i){return '<button data-a="day" data-i="'+i+'" class="'+(i===S.day?'on':'')+'">Día '+(i+1)+(filled(x)?'<small>✓</small>':'<small>&nbsp;</small>')+'</button>'}).join('')+'<button class="days add" data-a="day-add" style="border:1.5px dashed var(--onbg);background:transparent;color:var(--onbg)">＋ Día</button></div>';
+  h+='<div class="card"><div class="grid2">'+field('Fecha','diario.'+S.day+'.fecha','',{type:'date'})+field('Día #','diario.'+S.day+'.n',String(S.day+1),{input:true})+'</div>';
+  DFIELDS.forEach(function(f){h+=field(f[1],'diario.'+S.day+'.'+f[0],'',{sm:true})});
+  if(D.diario.length>7&&S.day===D.diario.length-1)h+='<button class="btn sm danger" data-a="day-del">Quitar este día</button>';
+  h+='</div>';
+  return h+'</div>'+navBar();
+}
+
+function step(id,k,title,q,hint,path){
+  var hk=id+'-'+k, open=!!(D.ui.hints&&D.ui.hints[hk]);
+  return '<div class="step"><div class="sh"><span class="k">'+k+'</span>'+title+'</div><p class="qq">'+esc(q)+'</p>'+(hint?'<button class="hintbtn" data-a="hint" data-h="'+hk+'">💡 '+(open?'Ocultar pista':'Ver pista')+'</button><div class="hintbox'+(open?' on':'')+'" data-hint="'+hk+'">'+esc(hint)+'</div>':'')+'<textarea class="sm" data-b="'+path+'" placeholder="Mi respuesta…">'+esc(getPath(path))+'</textarea></div>';
+}
+function pEstudio(){
+  var h='<div class="page"><h1>📖 Estudio: los ayunos en Hechos</h1><p class="lead">Método inductivo: observa, interpreta y aplica. Toca cada pasaje para abrirlo y «Ver pista» si necesitas ayuda.</p>';
+  h+='<div class="row" style="margin-bottom:6px"><button class="btn sm ghost" data-a="open-all">Abrir todos</button><button class="btn sm ghost" data-a="close-all">Cerrar todos</button></div>';
+  PAS.forEach(function(p){
+    var op=D.ui.open&&D.ui.open[p.id];
+    h+='<details class="pas" data-pid="'+p.id+'" '+(op?'open':'')+'><summary><span class="tag">'+esc(p.tag)+'</span><span class="t">'+esc(p.t)+'</span><span class="chev">▾</span></summary><div class="body">';
+    h+=versos(p.blocks);
+    if(p.note)h+='<div class="note"><b>Observa el texto:</b> '+esc(p.note)+'</div>';
+    h+=step(p.id,'1','Observación · ¿qué dice el texto?',p.obs,p.obsh,'estudio.'+p.id+'.obs');
+    h+=step(p.id,'2','Interpretación · ¿qué significa?',p.int,p.inth,'estudio.'+p.id+'.int');
+    h+=step(p.id,'3','Aplicación · ¿qué voy a hacer?',p.apl,'','estudio.'+p.id+'.apl');
+    h+='</div></details>';
+  });
+  h+='<a class="btn ghost full" href="'+GUIA+'">🍵 Repasa la explicación en la Guía de ayuno</a>';
+  return h+'</div>'+navBar();
+}
+
+function pMateo(){
+  var h='<div class="page"><h1>✝️ Mateo 6:16-18</h1><p class="lead">Cuaderno de trabajo: lo que Jesús dice que no hagamos, lo que sí hagamos y su promesa.</p>';
+  h+=versos([['Mateo 6:16-18 · Jesús y el ayuno',V.mt]]);
+  h+='<div class="card">';
+  h+='<div class="wb no"><div class="wh">🚫 Lo que Jesús dice que NO hagamos</div>'+step('mt','1','','¿Qué hacen los hipócritas cuando ayunan, y qué dice Jesús de su recompensa?','V. 16: «no seáis austeros, como los hipócritas; porque ellos demudan sus rostros para mostrar a los hombres que ayunan».','wb.no')+'</div>';
+  h+='<div class="wb si"><div class="wh">✅ Lo que Jesús dice que SÍ hagamos</div>'+step('mt','2','','¿Qué le pide Jesús a «tú» cuando ayunes, y para qué?','V. 17-18: «unge tu cabeza y lava tu rostro, para no mostrar a los hombres que ayunas, sino a tu Padre que está en secreto».','wb.si')+'</div>';
+  h+='<div class="wb"><div class="wh">🎁 La promesa</div>'+step('mt','3','','¿Quién ve el ayuno hecho en secreto y qué promete?','V. 18: «tu Padre que ve en lo secreto te recompensará en público».','wb.promesa')+'</div>';
+  h+='<div class="wb" style="border-left-color:var(--bow)"><div class="wh">🌸 Mi aplicación</div><textarea data-b="wb.aplicacion" placeholder="Lo que voy a aplicar de Mateo 6:16-18…">'+esc(getPath('wb.aplicacion'))+'</textarea></div>';
+  h+='</div>';
+  return h+'</div>'+navBar();
+}
+
+function pRegistro(){
+  var h='<div class="page"><h1>📋 Registro de ayunos</h1><p class="lead">Anota cada ayuno que hagas y cómo respondió Dios.</p>';
+  if(!D.reg.length)h+='<div class="card"><p class="sub-h" style="margin:0">Todavía no hay ayunos registrados. Toca «＋ Agregar ayuno».</p></div>';
+  D.reg.forEach(function(r,i){
+    var b='reg.'+i+'.';
+    h+='<div class="card reg"><button class="del" data-a="reg-del" data-i="'+i+'" aria-label="Borrar este ayuno">✕</button><span class="num">Ayuno '+(i+1)+'</span>';
+    h+='<div class="grid2">'+field('Fecha',b+'fecha','',{type:'date'})+field('Duración',b+'duracion','Ej. un día',{input:true})+'</div>';
+    h+='<div class="fld"><label>Tipo</label>'+chips(b+'tipo',TIPOS)+'</div>';
+    h+=field('Propósito',b+'proposito','',{sm:true});
+    h+=field('Respuesta de Dios',b+'respuesta','',{sm:true});
+    h+='</div>';
+  });
+  h+='<button class="btn full" data-a="reg-add">＋ Agregar ayuno</button>';
+  h+='<h1 style="margin-top:26px;font-size:1.6rem">🙌 Oraciones contestadas</h1>';
+  h+='<div class="card">';
+  if(!D.ora.length)h+='<p class="sub-h">Anota las oraciones que hiciste en ayuno y marca las que Dios contestó.</p>';
+  D.ora.forEach(function(o,i){
+    h+='<div class="ora'+(o.ok?' on':'')+'"><button class="ck" data-a="ora-ok" data-i="'+i+'" aria-label="Marcar como contestada">'+(o.ok?'✓':'')+'</button><div class="b"><input type="text" data-b="ora.'+i+'.t" value="'+esc(o.t)+'" placeholder="Oración…"><div class="grid2" style="margin-top:6px"><div><div class="sub-h" style="margin:0 0 2px">Fecha de la oración</div><input type="date" data-b="ora.'+i+'.f" value="'+esc(o.f)+'" aria-label="Fecha de la oración"></div><div><div class="sub-h" style="margin:0 0 2px">Fecha contestada</div><input type="date" data-b="ora.'+i+'.fc" value="'+esc(o.fc)+'" aria-label="Fecha contestada"></div></div><textarea data-b="ora.'+i+'.c" placeholder="¿Cómo la contestó Dios?">'+esc(o.c)+'</textarea></div><button class="x" data-a="ora-del" data-i="'+i+'" aria-label="Borrar">✕</button></div>';
+  });
+  h+='<button class="btn sec full" data-a="ora-add">＋ Agregar oración</button></div>';
+  return h+'</div>'+navBar();
+}
+
+function pCierre(){
+  var h='<div class="page"><h1>🌸 Cierre</h1><p class="lead">Mira hacia atrás y da gracias.</p>';
+  h+='<div class="card">'+field('💡 Lo que aprendí sobre el ayuno','cierre.aprendi','')+field('🤍 Lo que Dios hizo en mí','cierre.hizo','')+field('🌱 Cómo voy a seguir practicando el ayuno','cierre.seguir','')+'</div>';
+  h+='<div class="card"><h3>🥣 Cómo romper el ayuno con cuidado</h3><ul style="margin:.3em 0;padding-left:1.2em"><li>Empieza con comida ligera y en porciones pequeñas.</li><li>Hidrátate bien.</li><li>Ve poco a poco antes de volver a tus comidas normales, sobre todo después de un ayuno largo.</li></ul></div>';
+  h+='<div class="minota"><small>🌿 Cuida tu salud</small><p>Si tomas algún medicamento a diario, consulta a tu médico antes de hacer ayunos largos.</p></div>';
+  h+='<div class="card"><h3>Tu libreta</h3><div class="row"><button class="btn" data-a="print">🖨️ Imprimir / PDF</button><button class="btn sec" data-a="export">⬇️ Exportar respaldo</button><label class="btn sec" style="cursor:pointer">⬆️ Restaurar<input type="file" id="imp" accept="application/json" hidden></label></div><div class="row" style="margin-top:10px"><button class="btn danger sm" data-a="clear">🗑️ Borrar todo</button></div></div>';
+  return h+'</div>'+navBar();
+}
+
+var VIEWS=[pPortada,pAntes,pDiario,pEstudio,pMateo,pRegistro,pCierre];
+function render(keep){var v=$('#view'),y=v.scrollTop;v.innerHTML=VIEWS[S.page]();if(keep)v.scrollTop=y;else v.scrollTop=0;renderChrome()}
+function go(i){if(i<0||i>=TABS.length)return;S.page=i;D.ui.page=i;persist();render()}
+
+/* ---------- sheets ---------- */
+function openSheet(h){$('#sheet').innerHTML='<div class="sheetbg" data-a="sheet-bg"><div class="sheet" role="dialog">'+h+'</div></div>'}
+function closeSheet(){$('#sheet').innerHTML=''}
+function sheetIndex(){openSheet('<h2>Contenido</h2><div class="toc">'+TABS.map(function(t,i){return '<button data-a="goto" data-i="'+i+'" style="'+(S.page===i?'outline:2px solid var(--ac)':'')+'"><span>'+t[1]+'</span><span>'+esc(t[2])+'</span><small>'+(i+1)+'</small></button>'}).join('')+'<a href="'+GUIA+'"><span>🍵</span><span>Guía de ayuno</span></a></div><button class="btn full" style="margin-top:10px" data-a="sheet-close">Cerrar</button>')}
+function sheetTools(){
+  openSheet('<h2>Herramientas</h2><div class="row"><button class="btn" data-a="print">🖨️ Imprimir / PDF</button><button class="btn sec" data-a="export">⬇️ Exportar respaldo</button><label class="btn sec" style="cursor:pointer">⬆️ Restaurar<input type="file" id="imp" accept="application/json" hidden></label></div>'+
+  '<h3 style="margin-top:16px;color:var(--onbg)">Tamaño al imprimir</h3><div class="chips"><button data-a="psize" data-v="letter" class="'+(S.psize==='letter'?'on':'')+'">Carta</button><button data-a="psize" data-v="oficio" class="'+(S.psize==='oficio'?'on':'')+'">Oficio</button></div>'+
+  '<h3 style="margin-top:16px;color:var(--onbg)">Tamaño del texto</h3><div class="row"><button class="btn sec" data-a="fs" data-d="-1">A −</button><b style="min-width:54px;text-align:center">'+S.fs+' px</b><button class="btn sec" data-a="fs" data-d="1">A +</button></div>'+
+  '<div style="margin-top:18px"><button class="btn danger sm" data-a="clear">🗑️ Borrar todo</button></div><button class="btn full" style="margin-top:14px" data-a="sheet-close">Listo</button>');
+}
+
+/* ---------- print ---------- */
+function pf(label,val){val=val==null?'':String(val);return '<div class="fl">'+esc(label)+'</div><div class="fv'+(val.trim()?'':' empty')+'">'+esc(val)+'</div>'}
+function pfs(label,val){val=val==null?'':String(val);var lines=val.trim()?'':'<div class="ln"></div><div class="ln"></div>';return '<div class="fl">'+esc(label)+'</div><div class="fv">'+esc(val)+'</div>'+lines}
+function pv(blocks){return blocks.map(function(b){return '<div class="pc"><div class="ref">'+esc(b[0])+' · RVR1960</div><div class="vt">'+b[1].map(function(v){return '<span class="vn">'+v[0]+'</span>'+esc(v[1])}).join(' ')+'</div></div>'}).join('')}
+function buildPrint(){
+  var a=D.antes,h='';
+  h+='<div class="center"><div class="small">Mi libreta</div><h1>Libreta de ayuno</h1>'+(D.nombre?'<div class="vt">'+esc(D.nombre)+'</div>':'')+'</div>';
+  h+=pv([['Mateo 6:17-18',V.mt.slice(1)]]);
+  h+='<h2>🌱 Antes de ayunar</h2><div class="pc">'+pf('Propósito',a.proposito)+pf('Motivo de oración',a.oracion)+pf('Tipo de ayuno',a.tipo)+pf('Duración',a.duracion)+'<div class="fl">Fechas</div><div class="fv">'+esc([fmtDate(a.inicio),fmtDate(a.fin)].filter(Boolean).join(' – '))+'</div>'+pf('Pasaje para meditar',a.pasaje)+pf('Mi compromiso',a.compromiso)+'</div>';
+  h+='<h2 class="pbreak">📓 Diario de ayuno</h2>';
+  D.diario.forEach(function(d,i){h+='<div class="pc diary"><h3>Día '+esc(d.n||String(i+1))+(d.fecha?' · '+esc(fmtDate(d.fecha)):'')+'</h3>';DFIELDS.forEach(function(f){h+=pf(f[1].replace(/^\S+\s/,''),d[f[0]])});h+='</div>'});
+  h+='<h2 class="pbreak">📖 Estudio: los ayunos en Hechos</h2>';
+  PAS.forEach(function(p){var e=D.estudio[p.id]||{};h+='<div class="pc"><h3>'+esc(p.tag)+' · '+esc(p.t)+'</h3>'+pv(p.blocks).replace(/class="pc"/g,'')+(p.note?'<div class="small"><b>Observa el texto:</b> '+esc(p.note)+'</div>':'')+pfs('1 · Observación: '+p.obs,e.obs)+pfs('2 · Interpretación: '+p.int,e.int)+pfs('3 · Aplicación: '+p.apl,e.apl)+'</div>'});
+  var w=D.wb;
+  h+='<h2 class="pbreak">✝️ Mateo 6:16-18</h2>'+pv([['Mateo 6:16-18 · Jesús y el ayuno',V.mt]])+'<div class="pc">'+pf('🚫 Lo que Jesús dice que NO hagamos',w.no)+pf('✅ Lo que Jesús dice que SÍ hagamos',w.si)+pf('🎁 La promesa',w.promesa)+pf('🌸 Mi aplicación',w.aplicacion)+'</div>';
+  h+='<h2 class="pbreak">📋 Registro de ayunos</h2><table><tr><th>#</th><th>Fecha</th><th>Tipo</th><th>Duración</th><th>Propósito</th><th>Respuesta de Dios</th></tr>';
+  var regs=D.reg.length?D.reg:[{},{},{}];
+  regs.forEach(function(r,i){h+='<tr><td>'+(i+1)+'</td><td>'+esc(fmtDate(r.fecha))+'</td><td>'+esc(r.tipo)+'</td><td>'+esc(r.duracion)+'</td><td>'+esc(r.proposito)+'</td><td>'+esc(r.respuesta)+'</td></tr>'});
+  h+='</table><h3>🙌 Oraciones contestadas</h3><table><tr><th>✓</th><th>Oración</th><th>Fecha</th><th>Contestada</th><th>¿Cómo la contestó Dios?</th></tr>';
+  var oras=D.ora.length?D.ora:[{},{},{}];
+  oras.forEach(function(o){h+='<tr><td>'+(o.ok?'✓':'')+'</td><td>'+esc(o.t)+'</td><td>'+esc(fmtDate(o.f))+'</td><td>'+esc(fmtDate(o.fc))+'</td><td>'+esc(o.c)+'</td></tr>'});
+  h+='</table>';
+  var c=D.cierre;
+  h+='<h2 class="pbreak">🌸 Cierre</h2><div class="pc">'+pf('💡 Lo que aprendí sobre el ayuno',c.aprendi)+pf('🤍 Lo que Dios hizo en mí',c.hizo)+pf('🌱 Cómo voy a seguir practicando el ayuno',c.seguir)+'</div>';
+  h+='<div class="pc"><h3>🥣 Cómo romper el ayuno con cuidado</h3><div>Empieza con comida ligera y en porciones pequeñas. Hidrátate bien. Ve poco a poco antes de volver a tus comidas normales, sobre todo después de un ayuno largo.</div></div>';
+  h+='<div class="pc"><h3>🌿 Cuida tu salud</h3><div>Si tomas algún medicamento a diario, consulta a tu médico antes de hacer ayunos largos.</div></div>';
+  h+='<p class="small center">Libreta de ayuno · Textos bíblicos: Reina-Valera 1960 (RVR1960)</p>';
+  $('#printroot').innerHTML=h;
+  $('#pagesize').textContent='@media print{@page{size:'+(S.psize==='oficio'?'216mm 330mm':'letter')+';margin:1.3cm}}';
+}
+window.addEventListener('beforeprint',buildPrint);
+
+function download(name,text,type){var b=new Blob([text],{type:type});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500)}
+
+/* ---------- events ---------- */
+document.addEventListener('input',function(e){
+  var t=e.target;if(!t.dataset||!t.dataset.b)return;
+  setPath(t.dataset.b,t.value);persist();
+});
+document.addEventListener('change',function(e){
+  if(e.target.id==='imp'){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var o=JSON.parse(r.result);if(!o||typeof o!=='object')throw 0;localStorage.setItem(KEY,JSON.stringify(o));toast('Respaldo restaurado');setTimeout(function(){location.reload()},700)}catch(x){toast('Archivo no válido')}};r.readAsText(f);return}
+  var t=e.target;if(t.dataset&&t.dataset.b){setPath(t.dataset.b,t.value);persist()}
+});
+document.addEventListener('toggle',function(e){
+  var d=e.target;if(d.matches&&d.matches('details.pas')){D.ui.open=D.ui.open||{};D.ui.open[d.dataset.pid]=d.open;persist()}
+},true);
+
+document.addEventListener('click',function(e){
+  var b=e.target.closest('[data-a]');if(!b)return;
+  var a=b.dataset.a;
+  if(a==='sheet-bg'&&e.target!==b)return;
+  switch(a){
+    case 'goto':closeSheet();go(+b.dataset.i);break;
+    case 'next':go(S.page+1);break;
+    case 'prev':go(S.page-1);break;
+    case 'index':sheetIndex();break;
+    case 'tools':sheetTools();break;
+    case 'sheet-bg':case 'sheet-close':closeSheet();break;
+    case 'chip':{var p=b.dataset.p,v=b.dataset.v;setPath(p,getPath(p)===v?'':v);persist();
+      document.querySelectorAll('[data-chips="'+p+'"] button').forEach(function(x){x.classList.toggle('on',x.dataset.v===getPath(p))});break}
+    case 'day':S.day=+b.dataset.i;render(true);break;
+    case 'day-add':D.diario.push({});S.day=D.diario.length-1;persist();render(true);toast('Día '+D.diario.length+' agregado');break;
+    case 'day-del':if(D.diario.length>7&&confirm('¿Quitar el día '+D.diario.length+'?')){D.diario.pop();S.day=D.diario.length-1;persist();render(true)}break;
+    case 'hint':{var hk=b.dataset.h;D.ui.hints=D.ui.hints||{};D.ui.hints[hk]=!D.ui.hints[hk];persist();var hb=document.querySelector('[data-hint="'+hk+'"]');hb.classList.toggle('on',D.ui.hints[hk]);b.textContent='💡 '+(D.ui.hints[hk]?'Ocultar pista':'Ver pista');break}
+    case 'open-all':case 'close-all':{var on=a==='open-all';D.ui.open=D.ui.open||{};document.querySelectorAll('details.pas').forEach(function(d){d.open=on;D.ui.open[d.dataset.pid]=on});persist();break}
+    case 'reg-add':D.reg.push({});persist();render(true);break;
+    case 'reg-del':if(confirm('¿Borrar este ayuno del registro?')){D.reg.splice(+b.dataset.i,1);persist();render(true)}break;
+    case 'ora-add':D.ora.push({ok:false});persist();render(true);break;
+    case 'ora-ok':{var o=D.ora[+b.dataset.i];o.ok=!o.ok;persist();b.parentNode.classList.toggle('on',o.ok);b.textContent=o.ok?'✓':'';break}
+    case 'ora-del':if(confirm('¿Borrar esta oración?')){D.ora.splice(+b.dataset.i,1);persist();render(true)}break;
+    case 'fs':S.fs=Math.max(15,Math.min(26,S.fs+(+b.dataset.d)));D.ui.fs=S.fs;persist();renderChrome();sheetTools();break;
+    case 'psize':S.psize=b.dataset.v;D.ui.psize=S.psize;persist();sheetTools();break;
+    case 'print':closeSheet();buildPrint();setTimeout(function(){window.print()},150);break;
+    case 'export':download('respaldo-libreta-de-ayuno.json',JSON.stringify(D,null,1),'application/json');toast('Respaldo descargado');break;
+    case 'clear':if(confirm('¿Borrar todo lo que escribiste en la libreta? Esto no se puede deshacer. Si quieres, exporta un respaldo antes.')){localStorage.removeItem(KEY);location.reload()}break;
+  }
+});
+
+render();
+})();
+</script>
+</body>
+</html>
