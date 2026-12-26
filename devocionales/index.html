@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3QgZmlsbD0iIzVDM0EyMSIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOCIvPjxwYXRoIGZpbGw9IiNGOEU2QTAiIGQ9Ik04IDdoMTZ2MThIOHoiLz48cGF0aCBmaWxsPSIjNUMzQTIxIiBkPSJNMTUuNSA3aDF2MThoLTF6Ii8+PHBhdGggZmlsbD0iI0U4QTBCRiIgZD0iTTEwIDEyaDV2MS41aC01ek0xMCAxNmg1djEuNWgtNXoiLz48L3N2Zz4=">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
 <style>
 /* Devocionales v2 — collage Pinterest + modo presentación */
 :root{
@@ -25,9 +25,9 @@
   --shadow-soft:0 6px 16px rgba(42,24,16,.1);
   --navh:74px;
   --fd:"Fraunces",Palatino,Georgia,serif;
-  --fb:"Cormorant Garamond",Palatino,Georgia,serif;
+  --fb:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --fh:Caveat,"Segoe Script",cursive;
-  --fu:Outfit,system-ui,sans-serif;
+  --fu:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --img:url("img/papel.webp");
   --lino:url("img/lino.webp");
 }
@@ -680,6 +680,78 @@ code{font-family:Outfit,ui-monospace,monospace;font-size:.85em;background:var(--
 
 .pb-card,.sticky{animation:fadein .5s both}.pb-card:nth-child(2),.sticky:nth-child(2){animation-delay:.08s}.pb-card:nth-child(3),.sticky:nth-child(3){animation-delay:.16s}.pb-card:nth-child(4){animation-delay:.24s}
 
+
+/* ——— v4: tipografía limpia y tarjetas cálidas (móvil) ——— */
+:root{--ink:#2C211B;--espresso:#3B261D}
+html,body{font-family:var(--fb);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
+.hero-title,.ch-title{color:var(--espresso)}
+.hero-sub{font-family:var(--fd);font-style:italic}
+.verse blockquote{font-family:var(--fd);font-style:italic;font-weight:500;line-height:1.5}
+.kicker,.slide .sk,.slide .paper-card .kicker{font-family:var(--fu);font-weight:700;letter-spacing:.14em}
+
+/* lectura: párrafos en sans humanista */
+.layer p,.pb-detail p,.era p,.jcard p.jn,.slide .pb-mini small,.nota-pop .leaflet-popup-content{
+  font-family:var(--fb);font-weight:400;line-height:1.65;color:var(--ink)}
+.layer p,.pb-detail p,.era p,.jcard p.jn{font-size:1rem}
+.slide .pb-mini small{font-size:.9rem}
+.layer blockquote{font-family:var(--fd);font-style:italic;line-height:1.5}
+
+/* presentación: fondo cálido, menos lodoso */
+.slide .scrim{background:linear-gradient(180deg,rgba(40,26,17,.42) 0%,rgba(46,29,19,.62) 38%,rgba(30,19,12,.92) 100%)}
+.slide:has(.paper-card) .scrim,.slide:has(.sticky) .scrim,.slide:has(.pb-mini) .scrim{
+  background:linear-gradient(180deg,rgba(246,232,214,.30) 0%,rgba(214,184,156,.34) 40%,rgba(120,84,58,.46) 100%)}
+.slide[style]{background-color:#6b4a33}
+
+/* tarjeta de papel */
+.slide .paper-card{
+  background-color:#FFFDF9;
+  background-image:linear-gradient(180deg,#FFFDF9 0%,#FAF5EE 100%),var(--img);
+  background-blend-mode:normal,multiply;
+  color:var(--ink);
+  border:1px solid rgba(196,160,120,.45);
+  border-radius:20px;
+  padding:30px 22px 24px;
+  box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 2px 4px rgba(59,38,29,.08),0 18px 38px rgba(59,38,29,.26),0 36px 70px rgba(59,38,29,.18);
+  margin-top:10px;
+}
+.slide .paper-card::before{
+  content:"";position:absolute;top:-12px;left:50%;width:104px;height:26px;
+  transform:translateX(-50%) rotate(-2.5deg);
+  background:linear-gradient(180deg,rgba(247,213,227,.92),rgba(232,160,191,.78));
+  border-left:2px dashed rgba(255,255,255,.55);border-right:2px dashed rgba(255,255,255,.55);
+  box-shadow:0 2px 5px rgba(59,38,29,.16);
+  pointer-events:none;
+}
+.slide .paper-card::after{
+  content:"";position:absolute;left:22px;right:22px;bottom:0;height:5px;border-radius:5px 5px 0 0;
+  background:repeating-linear-gradient(90deg,var(--rosa) 0 14px,var(--ama) 14px 28px,var(--azul) 28px 42px);
+  opacity:.75;pointer-events:none;
+}
+.slide.aviso-s .paper-card,.slide .paper-card[style*="fde8e4"]{background-image:linear-gradient(180deg,#fdecea,#fbe3df)}
+.slide .paper-card .kicker{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:.74rem;color:#B4436C;margin:0 0 10px}
+.slide .paper-card h2{font-family:var(--fd);font-weight:700;color:var(--espresso);letter-spacing:-.015em;
+  font-size:clamp(1.7rem,7.4vw,2.2rem);line-height:1.14;margin-bottom:14px}
+.slide .paper-card h2.cont{font-size:1.2rem;opacity:.8}
+.slide .paper-card p,.slide .read{
+  font-family:var(--fb);font-weight:450;font-size:18px;line-height:1.68;color:var(--ink);letter-spacing:.002em;
+  margin:0 0 .85em;overflow-wrap:break-word;hyphens:manual}
+.slide .paper-card p.kicker{font-size:.74rem;line-height:1.4;font-weight:700;margin:0 0 10px}
+.slide .paper-card p:last-child{margin-bottom:0}
+.slide .chunk-tag{font-family:var(--fu);background:var(--ama);color:#5C3A21;letter-spacing:.03em}
+
+/* portada, versículo, preguntas */
+.slide .lead{font-family:var(--fb);font-weight:450;font-size:18px;line-height:1.65;color:#FFF6E8;text-shadow:0 1px 10px rgba(40,24,14,.45)}
+.slide .s-verse{font-family:var(--fd);font-style:italic;font-weight:500;line-height:1.45}
+.q-slide li{font-family:var(--fb);font-weight:450;font-size:17.5px;line-height:1.6;color:#FFF8EC;background:rgba(59,38,29,.58);border-radius:0 12px 12px 0}
+.slide .sk{text-shadow:0 1px 8px rgba(40,24,14,.5)}
+.deck-count{font-family:var(--fu);background:rgba(59,38,29,.62)}
+.slide .s-body{max-width:100%}
+.slide .paper-card,.slide .sticky,.slide .pb-mini{max-width:100%}
+
+/* notitas en presentación: la cita era color crema sobre fondo claro (ilegible) */
+.slide .sticky .layer blockquote{color:var(--ink)}
+.slide .info-note[style*="cafe2"]{color:#F6EADA !important;font-size:.95rem !important;line-height:1.6;text-shadow:0 1px 8px rgba(30,19,12,.6)}
 </style>
 </head>
 <body>
