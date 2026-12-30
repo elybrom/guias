@@ -179,3 +179,11 @@ Cruz al atardecer: Pexels, foto 415571, licencia Pexels.
 Las texturas de lino, papel y mancha de café se generaron de forma procedimental para esta guía.
 
 Tipografías: Fraunces, Cormorant Garamond, Caveat y Outfit (Google Fonts). Movimiento: GSAP 3 (GreenSock) vía jsDelivr. Citas bíblicas: Reina-Valera 1960, verificadas; el texto completo se lee en Bible Gateway.
+
+## Biblia completa, progreso automático y app instalable
+
+- Los 66 libros y sus 1,189 capítulos se pueden leer y escuchar en Reina-Valera 1909. Los libros y capítulos con devocional aparecen resaltados.
+- La primera vez, los devocionales publicados antes del día actual se registran como leídos, respetando las correcciones manuales. Las correcciones posteriores se conservan.
+- Cada capítulo se marca automáticamente al terminar el audio, al llegar al último versículo después de un tiempo razonable de lectura o al completar sus láminas de presentación. El aviso permite deshacerlo.
+- «Continuar donde te quedaste» recupera el versículo o la posición del audio.
+- La app se puede instalar desde el navegador. Guarda los libros ya visitados para leerlos sin conexión; `diarios.json` se carga siempre primero desde la red.

@@ -1,0 +1,33 @@
+{
+  "name": "Devocionales · Mi álbum de lectura",
+  "short_name": "Devocionales",
+  "description": "Lee y escucha la Biblia completa y registra tu avance.",
+  "lang": "es-MX",
+  "id": "./index.html",
+  "start_url": "./index.html#/hoy",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#CBA982",
+  "theme_color": "#5C3A21",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
