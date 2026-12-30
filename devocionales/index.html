@@ -465,6 +465,146 @@ hr.washi-hr{border:0;height:12px;margin:18px 0;background:repeating-linear-gradi
 .intro-block{margin:12px 0}
 .intro-block h3{font-size:1.15rem;color:var(--cafe)}
 
+
+/* ——— Lectura del capítulo, avance y pasajes (RV1909) ——— */
+.bref{display:inline;font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;
+  text-decoration:underline;text-decoration-style:dotted;text-decoration-color:var(--rosa2);text-decoration-thickness:2px;text-underline-offset:3px}
+.bref:focus-visible{outline:2px solid var(--azul2);outline-offset:2px;border-radius:3px}
+.refs .bref{display:inline-block;font-family:var(--fu);font-size:.8rem;font-weight:600;background:#fff;color:var(--azul2);padding:5px 10px;border-radius:999px;box-shadow:0 1px 3px rgba(0,0,0,.12);text-decoration:none}
+.slide .refs .bref{font-size:.85rem}
+.slide .bref{text-decoration-color:var(--ama)}
+.slide .paper-card .bref,.slide .sticky .bref{text-decoration-color:var(--rosa2)}
+figcaption .bref{text-decoration-style:dotted}
+
+.bib-reader{position:relative;background:var(--nieve) var(--img);border-radius:6px 18px 8px 18px;padding:26px 14px 16px;margin:6px 0 18px;
+  box-shadow:var(--shadow);border:1px solid rgba(196,168,130,.45)}
+.bib-reader>.tape{position:absolute;top:-10px}
+.bib-reader .tape-l{left:18px;transform:rotate(-6deg)}
+.bib-reader .tape-r{right:18px;transform:rotate(5deg)}
+.bib-head{display:flex;align-items:flex-start;gap:10px;justify-content:space-between}
+.bib-head h2{font-size:clamp(1.7rem,7vw,2.3rem);margin:.1em 0 .1em;color:var(--cafe)}
+.bib-step{display:inline-block;font-family:var(--fh);font-size:1.25rem;color:var(--rosa2);transform:rotate(-2deg)}
+.bib-label{display:inline-block;font-family:var(--fu);font-size:.74rem;font-weight:700;letter-spacing:.04em;color:var(--cafe);
+  background:var(--lima);padding:4px 10px;border-radius:999px;margin:4px 0 8px}
+.player{position:sticky;top:6px;z-index:12;display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:rgba(255,252,246,.95);
+  backdrop-filter:blur(6px);border:1px solid rgba(196,168,130,.5);border-radius:16px;padding:8px;margin:6px 0 12px;box-shadow:var(--shadow-soft)}
+.player .pbtn{min-height:46px;padding:8px 14px;border-radius:999px;font-weight:700;font-size:1rem;display:inline-flex;align-items:center;gap:6px;
+  background:var(--cafe);color:#fff;box-shadow:var(--shadow-soft)}
+.player .pbtn.sec{background:#fff;color:var(--cafe);border:1.5px solid var(--cafe3)}
+.player .pbtn[disabled]{opacity:.45}
+.speeds{display:inline-flex;background:#fff;border-radius:999px;border:1.5px solid var(--cafe3);overflow:hidden;margin-left:auto}
+.speeds button{padding:8px 10px;font-weight:700;font-size:.9rem;color:var(--cafe);min-height:42px}
+.speeds button.on{background:var(--rosa);color:var(--ink)}
+.player .pstat{flex-basis:100%;font-family:var(--fh);font-size:1.15rem;color:var(--cafe2);padding:0 4px}
+.player .pstat:empty{display:none}
+.bib-text{font-family:var(--fb);font-size:1.2rem;line-height:1.62;color:var(--ink)}
+.bv{padding:5px 8px 5px 6px;border-radius:10px;margin:0 0 2px;transition:background .25s ease,box-shadow .25s ease;scroll-margin-top:120px}
+.bv .vn{display:inline-block;min-width:1.5em;font-family:var(--fu);font-weight:800;font-size:.78rem;color:var(--rosa2);vertical-align:.35em;margin-right:3px}
+.bv.speaking{background:linear-gradient(90deg,var(--ama),#fff4c9);box-shadow:0 0 0 2px var(--ama2)}
+.bv .vempty{font-style:italic;color:var(--cafe2);font-size:.95rem}
+.bib-chap-h{font-family:var(--fd);font-weight:700;color:var(--cafe);font-size:1.35rem;margin:14px 0 6px}
+.bib-end{height:1px}
+.bib-loading{padding:18px 6px;color:var(--cafe2);font-family:var(--fh);font-size:1.3rem}
+.suggest{margin:12px 0 4px;background:var(--rosita);border-radius:14px;padding:12px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;animation:fadein .4s ease both}
+.suggest p{margin:0;flex:1 1 180px;font-weight:600}
+
+.done-card{position:relative;background:linear-gradient(180deg,#fff,var(--celeste)) var(--img);border-radius:18px 6px 18px 6px;padding:22px 14px 16px;margin:0 0 18px;box-shadow:var(--shadow)}
+.done-card h3{font-size:1.5rem;color:var(--cafe)}
+.big-read{display:flex;width:100%;justify-content:center;align-items:center;gap:8px;min-height:58px;border-radius:18px;background:var(--cafe);color:#fff;
+  font-weight:800;font-size:1.25rem;box-shadow:var(--shadow);margin:8px 0}
+.big-read.is-done{background:#fff;color:var(--oliva);border:2px solid var(--oliva)}
+.unmark{display:block;margin:2px auto 6px;font-size:.85rem;color:var(--cafe2);text-decoration:underline}
+.recall{margin-top:14px}
+.rq{display:block;width:100%;text-align:left;background:#fff;border-radius:14px;padding:12px 14px;margin:8px 0;box-shadow:var(--shadow-soft);border-left:6px solid var(--rosa)}
+.rq:nth-child(3n+2){border-left-color:var(--azul2)}
+.rq:nth-child(3n){border-left-color:var(--ama2)}
+.rq .rq-t{font-weight:700;font-size:1.02rem;display:flex;gap:8px;align-items:center}
+.rq .rq-t small{margin-left:auto;font-weight:600;color:var(--cafe2);font-size:.78rem;white-space:nowrap}
+.rq .rq-a{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--cafe3);font-size:1rem;color:var(--ink)}
+.rq.open .rq-a{display:block;animation:fadein .35s ease both}
+.llevo{margin-top:14px}
+.llevo label{display:block;font-family:var(--fh);font-size:1.35rem;color:var(--cafe);margin-bottom:4px}
+.llevo .row{display:flex;gap:8px}
+.llevo input{flex:1;min-width:0;font:inherit;font-size:1.02rem;padding:11px 12px;border-radius:12px;border:1.5px solid var(--cafe3);background:#fffdf8}
+.llevo .saved{font-family:var(--fh);font-size:1.1rem;color:var(--oliva);min-height:1.2em}
+
+.av-widget{display:block;position:relative;margin:14px 0 6px;padding:16px 14px 14px;background:var(--nieve) var(--img);border-radius:16px;box-shadow:var(--shadow);color:inherit;text-decoration:none;transform:rotate(-.4deg)}
+.av-widget .tape{position:absolute;top:-10px;left:50%;margin-left:-32px}
+.av-top{display:flex;gap:10px;align-items:center}
+.av-top h3{margin:0;font-size:1.45rem;color:var(--cafe)}
+.av-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+.av-stat{background:#fff;border-radius:12px;padding:8px 6px;text-align:center;box-shadow:var(--shadow-soft)}
+.av-stat b{display:block;font-family:var(--fd);font-size:1.6rem;color:var(--rosa2);line-height:1.1}
+.av-stat:nth-child(2) b{color:var(--azul2)}
+.av-stat:nth-child(3) b{color:#b08a12}
+.av-stat span{font-size:.76rem;color:var(--cafe2);font-weight:600}
+.av-bar{height:12px;border-radius:999px;background:var(--crema2);overflow:hidden}
+.av-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--rosa),var(--azul),var(--ama2));border-radius:999px;transition:width .8s ease}
+.av-line{display:flex;justify-content:space-between;gap:8px;font-size:.86rem;color:var(--cafe2);font-weight:600;margin:4px 0}
+.dots-row{display:flex;gap:6px;margin-top:10px;overflow-x:auto;padding-bottom:2px}
+.dot-day{flex:none;min-width:44px;text-align:center;background:#fff;border-radius:12px;padding:5px 4px;box-shadow:var(--shadow-soft);font-size:.72rem;color:var(--cafe2);font-weight:700}
+.dot-day b{display:block;font-size:1.2rem;line-height:1.2}
+
+.cal{background:var(--nieve) var(--img);border-radius:16px;padding:12px 10px 14px;box-shadow:var(--shadow);margin:10px 0 16px}
+.cal-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.cal-h h3{margin:0;font-size:1.35rem;color:var(--cafe)}
+.cal-h button{width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:var(--shadow-soft);font-size:1.4rem;color:var(--cafe)}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.cal-grid .wd{text-align:center;font-size:.74rem;font-weight:800;color:var(--cafe2);padding:2px 0}
+.cal-day{aspect-ratio:1/1.08;border-radius:12px;background:rgba(239,228,208,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-weight:700;font-size:.95rem;color:var(--cafe2);position:relative;min-width:0}
+.cal-day.empty{background:none}
+.cal-day.has{background:#fff;color:var(--ink);box-shadow:var(--shadow-soft);cursor:pointer}
+.cal-day.read{background:linear-gradient(160deg,#e3f3d8,#fff)}
+.cal-day.pend{background:linear-gradient(160deg,var(--rosita),#fff)}
+.cal-day .st{font-size:1rem;line-height:1}
+.cal-day.today{outline:2.5px solid var(--cafe);outline-offset:-2px}
+.cal-day.sel{box-shadow:0 0 0 3px var(--azul2)}
+.cal-legend{display:flex;flex-wrap:wrap;gap:10px;font-size:.8rem;color:var(--cafe2);margin-top:10px;font-weight:600}
+.day-panel{background:#fff;border-radius:14px;padding:12px;margin-top:10px;box-shadow:var(--shadow-soft)}
+.day-panel .actions{margin-top:6px}
+.bk-row{margin:10px 0}
+.badges{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px;margin:8px 0}
+.badge-bk{width:104px;text-align:center;background:#fff;border-radius:14px;padding:10px 6px;box-shadow:var(--shadow-soft);transform:rotate(-1.5deg)}
+.badge-bk:nth-child(2n){transform:rotate(1.5deg)}
+.badge-bk .ic{font-size:2rem;display:block}
+.badge-bk b{display:block;font-size:.95rem;color:var(--cafe)}
+.badge-bk small{color:var(--cafe2);font-size:.74rem}
+.badge-bk.lock{opacity:.7;background:repeating-linear-gradient(45deg,#fff,#fff 6px,#f6efe3 6px,#f6efe3 12px)}
+.io-box textarea{width:100%;min-height:80px;font:inherit;font-size:.85rem;border-radius:12px;border:1.5px solid var(--cafe3);padding:8px;background:#fffdf8}
+
+.refsheet-bg{position:fixed;inset:0;background:rgba(42,24,16,.45);z-index:80;opacity:0;transition:opacity .25s ease}
+.refsheet-bg.on{opacity:1}
+.refsheet{position:fixed;left:0;right:0;bottom:0;z-index:81;max-height:84dvh;display:flex;flex-direction:column;background:var(--nieve) var(--img);
+  border-radius:22px 22px 0 0;box-shadow:0 -12px 40px rgba(42,24,16,.3);transform:translateY(102%);transition:transform .32s cubic-bezier(.2,.8,.2,1);
+  padding-bottom:env(safe-area-inset-bottom,0px)}
+.refsheet.on{transform:none}
+@media (min-width:560px){.refsheet{left:50%;right:auto;width:540px;margin-left:-270px}}
+.refsheet .grip{width:48px;height:5px;border-radius:3px;background:var(--cafe3);margin:9px auto 2px}
+.refsheet .rs-h{display:flex;align-items:flex-start;gap:8px;padding:6px 16px 8px;border-bottom:1px dashed var(--cafe3)}
+.refsheet .rs-h h3{margin:0;font-size:1.45rem;color:var(--cafe)}
+.refsheet .rs-x{margin-left:auto;width:42px;height:42px;border-radius:50%;background:#fff;box-shadow:var(--shadow-soft);font-size:1.5rem;color:var(--cafe);flex:none}
+.refsheet .rs-b{overflow:auto;padding:10px 14px 18px;-webkit-overflow-scrolling:touch}
+.refsheet .bib-text{font-size:1.18rem}
+.refsheet .rs-f{padding:8px 16px 12px;border-top:1px dashed var(--cafe3);display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.82rem}
+.refsheet .rs-f a{color:var(--azul2);font-weight:600;text-decoration:underline}
+body.sheet-open{overflow:hidden}
+
+.slide .bib-slide{background:var(--papel);color:var(--ink);padding:16px 14px;box-shadow:var(--shadow);position:relative;max-height:64vh;overflow:auto;border-radius:4px 14px 4px 14px}
+.slide .bib-slide .bib-text{font-size:1.2rem;line-height:1.55}
+.slide .bib-slide .player{position:sticky;top:-16px;margin-top:0}
+.slide.bib-s .s-body{width:100%}
+.slide .bib-slide h2{font-size:clamp(1.5rem,6vw,2rem)}
+.slide .read-done{display:inline-block;background:var(--oliva2);color:#243318;font-weight:800;border-radius:999px;padding:4px 12px;margin-top:6px}
+.slide .rq{color:var(--ink)}
+#confetti b{position:absolute;top:-8vh;font-size:1.6rem;animation:petal 2.4s linear forwards}
+
+
+.slide .bib-slide h2{color:var(--cafe);text-shadow:none}
+.slide .bib-slide .bv{color:var(--ink)}
+.bv .vn{margin-right:6px}
+.bib-slide .player{background:rgba(255,252,246,.97)}
+
 /* reduced motion */
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
@@ -951,8 +1091,8 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
     else S.streak.count = 1;
     S.streak.lastDate = t;
   }
-  function isChapterRead(book, n) { return !!S.readChapters[slugBook(book) + "-" + n]; }
-  function isDailyRead(date) { return !!S.readDailies[date]; }
+  function isChapterRead(book, n) { return chapterIsRead(slugBook(book), Number(n)); }
+  function isDailyRead(date) { return !!S.readDailies[date] || !!(AV.leidos && AV.leidos[date]); }
   function markDailyRead(entry) {
     if (!entry) return;
     S.readDailies[entry.date] = todayMX();
@@ -961,6 +1101,7 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
     chsOf(entry).forEach(function (n) {
       if (!S.readChapters[bk + "-" + n]) S.readChapters[bk + "-" + n] = todayMX();
     });
+    if (entry) { AV.leidos[entry.date] = todayMX(); saveAvance(); }
     save();
     justMarked = true;
   }
@@ -969,8 +1110,10 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
     bumpStreak();
     var info = entryForToday();
     if (info.isToday && info.entry && slugBook(info.entry.book) === slugBook(book)) {
-      if (chsOf(info.entry).indexOf(Number(n)) !== -1) S.readDailies[info.entry.date] = todayMX();
+      if (chsOf(info.entry).indexOf(Number(n)) !== -1) { S.readDailies[info.entry.date] = todayMX(); AV.leidos[info.entry.date] = todayMX(); saveAvance(); }
     }
+    var dd = dailyFor(book, n);
+    if (dd) { AV.leidos[dd.date] = todayMX(); saveAvance(); }
     save();
     justMarked = true;
   }
@@ -1096,7 +1239,7 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
     var on = isFav(ref, texto) ? " on" : "";
     return '<figure class="verse torn" style="padding-bottom:16px">' +
       "<blockquote>«" + esc(texto) + "»</blockquote>" +
-      "<figcaption><span>" + esc(ref) + " · " + esc(ver) + "</span>" +
+      "<figcaption><span>" + (ref ? '<button type="button" class="bref" data-act="bref" data-label="' + esc(ref) + '">' + esc(ref) + "</button>" : "") + " · " + esc(ver) + "</span>" +
       '<span style="display:flex;gap:6px">' +
       '<button type="button" class="btn btn-ghost" data-act="copy" data-ref="' + esc(ref) + '" data-tx="' + esc(texto) + '" style="padding:6px 8px;font-size:.72rem">Copiar</button>' +
       '<button type="button" class="fav' + on + '" data-act="fav" data-ref="' + esc(ref) + '" data-tx="' + esc(texto) + '" data-where="' + esc(where || "") + '" aria-label="Favorito">' + ico("heart") + "</button>" +
@@ -1112,7 +1255,7 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
 
   function connectionsHTML(s) {
     if (!s) return "";
-    var parts = String(s).split(/;\s+|\.\s+(?=[A-ZÁÉÍÓÚ1-9])/);
+    var parts = String(s).split(/;\s+(?!\d)|\.\s+(?=[A-ZÁÉÍÓÚ])/);
     if (parts.length < 2) return para(s);
     return '<div class="tag-list">' + parts.filter(Boolean).map(function (p) {
       return '<span class="ticket">' + esc(p.replace(/\.\s*$/, "")) + "</span>";
@@ -1373,12 +1516,14 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
         html += '<p class="teaser">«' + esc(e.versiculo_clave.texto) + '» <span class="hand">— ' + esc(e.versiculo_clave.referencia) + "</span></p>";
       }
       html += '<div class="actions">';
+      html += '<a class="btn btn-pri" href="#/hoy/completo">📖 Lee el capítulo</a>';
       html += presentBtn("#/hoy/presentacion", "Ver como historia");
       html += '<a class="btn btn-rosa" href="#/hoy/completo">Leer en páginas</a>';
       if (!done) html += '<button type="button" class="btn btn-gold" data-act="mark-daily" data-date="' + esc(e.date) + '">Marcar como leído</button>';
       html += "</div></div></div>";
     }
 
+    html += widgetHTML();
     if (e) {
       var exQ = extrasFor(e.book, chsOf(e)[0], e);
       html += '<div class="section-h"><h3>Explora el de hoy</h3></div><div class="ctabs" style="position:relative">';
@@ -1433,13 +1578,15 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
     html += '<p class="kicker" style="margin-top:14px">' + esc(e.book) + " " + esc(chsOf(e).join(", ")) + "</p>";
     html += '<h1 class="ch-title">' + words(e.title) + "</h1>";
     html += '<div class="actions">' + presentBtn("#/hoy/presentacion") +
-      (e.bible_gateway ? '<a class="btn" href="' + esc(e.bible_gateway) + '" target="_blank" rel="noopener">Leer en RVR1960 ↗</a>' : "") +
+      (e.bible_gateway ? '<button type="button" class="btn" data-act="bref" data-label="' + esc(e.book + " " + chsOf(e).join(", ")) + '">📖 Ver el capítulo aquí</button>' : "") +
       (isDailyRead(e.date) ? '<span class="stamp-leido" style="width:80px;height:80px;font-size:1.3rem">Leído</span>' :
         '<button type="button" class="btn btn-gold" data-act="mark-daily" data-date="' + esc(e.date) + '">Marcar como leído</button>') +
       "</div></div>";
     var exH = extrasFor(e.book, chsOf(e)[0], e);
     html += chapterTabs("#/hoy/completo", tab, exH);
+    if (tab === "lectura") html += readerHTML(e);
     html += '<div id="ctab-panel">' + tabPanel(tab, exH, tab === "lectura" ? contentSections(d, { where: "hoy " + e.date, noteId: "daily-" + e.date, n: d.n }) : "") + "</div>";
+    if (tab === "lectura") html += doneCardHTML(e);
     var cs = chsOf(e);
     if (slugBook(e.book) === "jueces" && cs.length) {
       html += '<div class="actions"><a class="btn btn-azul" href="#/libro/jueces/c/' + cs[0] + '">Abrir Jueces ' + cs[0] + " en el libro</a>";
@@ -1461,10 +1608,12 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
       var d = dailyAsChap(e);
       html += '<h1 class="ch-title">' + words(e.title) + "</h1>";
       html += '<div class="actions">' + presentBtn("#/archivo/" + date + "/presentacion") +
-        (isDailyRead(e.date) ? "" : '<button class="btn btn-gold" type="button" data-act="mark-daily" data-date="' + esc(e.date) + '">Marcar como leído</button>') + "</div>";
+        (isReadDate(e.date) ? '<span class="stamp-leido" style="width:80px;height:80px;font-size:1.3rem">Leído</span>' : '<button class="btn btn-gold" type="button" data-act="mark-daily" data-date="' + esc(e.date) + '">Marcar como leído</button>') + "</div>";
       var exA = extrasFor(e.book, chsOf(e)[0], e);
       html += chapterTabs("#/archivo/" + date, tab, exA);
+      if (tab === "lectura") html += readerHTML(e);
       html += '<div id="ctab-panel">' + tabPanel(tab, exA, tab === "lectura" ? contentSections(d, { where: "archivo " + date, noteId: "daily-" + date, n: d.n }) : "") + "</div>";
+      if (tab === "lectura") html += doneCardHTML(e);
       html += "</div>";
       return html;
     }
@@ -1561,13 +1710,16 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
     html += '<h1 class="ch-title">' + words(c.title) + "</h1>";
     html += '<p class="hero-sub">' + esc(c.teaser) + "</p>";
     html += '<div class="actions">' + presentBtn("#/libro/jueces/c/" + n + "/presentacion", "Modo presentación") +
-      '<a class="btn" href="' + esc(bgLink("Jueces", n)) + '" target="_blank" rel="noopener">Leer Jueces ' + n + " en RVR1960 ↗</a>";
+      '<button type="button" class="btn" data-act="bref" data-label="Jueces ' + n + '">📖 Ver Jueces ' + n + " aquí</button>";
     if (isChapterRead("jueces", n)) html += '<span class="stamp-leido" style="width:86px;height:86px;font-size:1.35rem">Leído</span>';
     else html += '<button type="button" class="btn btn-gold" data-act="mark-ch" data-n="' + n + '">Marcar como leído</button>';
     html += "</div></div>";
     var exC = extrasFor("Jueces", n, dailyFor("Jueces", n));
     html += chapterTabs("#/libro/jueces/c/" + n, tab, exC);
+    var dch = dailyFor("Jueces", n);
+    if (tab === "lectura") html += readerHTML(dch || { book: "Jueces", chapters: [n], date: "" });
     html += '<div id="ctab-panel">' + tabPanel(tab, exC, tab === "lectura" ? contentSections(c, { where: "Jueces " + n, noteId: "jueces-" + n, n: n }) : "") + "</div>";
+    if (tab === "lectura" && dch) html += doneCardHTML(dch);
     if (c.quiz && c.quiz.length) html += '<div class="actions"><a class="btn btn-azul" href="#/libro/jueces/c/' + n + '/quiz">Repaso del capítulo</a></div>';
     html += '<div class="ch-nav" style="margin-top:18px">';
     html += prev ? '<a class="btn" href="#/libro/jueces/c/' + prev + '" data-turn="back">← Anterior</a>' : "<span></span>";
@@ -1847,7 +1999,7 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
   function refsHTML(refs) {
     if (!refs || !refs.length) return "";
     return '<div class="refs">' + refs.map(function (r) {
-      return '<a href="' + esc(bgRef(r)) + '" target="_blank" rel="noopener">' + esc(r) + "</a>";
+      return '<button type="button" class="bref" data-act="bref" data-label="' + esc(r) + '" title="Ver el pasaje aquí">' + esc(r) + "</button>";
     }).join("") + "</div>";
   }
   function lugarObj(x) {
@@ -2294,6 +2446,9 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
     var ex = meta.ex || { lugares: [], pueblos: [], notitas: [], juez: "" };
     var s = [];
     s.push(slideCover(d, kick, ph));
+    if (meta.bookForChapters) {
+      chapterSlides(meta.bookForChapters, meta.chaptersForSlides || [d.n], meta.readKey || "", ph).forEach(function (x) { s.push(x); });
+    }
     if (d.aviso) pushText(s, { type: "text", kicker: "Aviso pastoral", title: "Antes de seguir", photo: ph, icon: "", paper: true, aviso: true }, d.aviso);
     pushText(s, { type: "text", kicker: "Contexto histórico", title: "El escenario", photo: ph, icon: "🗺️", paper: true }, d.contexto);
     if (ex.lugares.length) s.push({ type: "map", kicker: "Dónde pasó", title: "El mapa del capítulo", lugares: ex.lugares, photo: ph });
@@ -2320,6 +2475,7 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
     pushText(s, { type: "text", kicker: "Aplicación", title: "Para tu vida", photo: ph, icon: "🌸", paper: true }, d.aplicacion);
     if (d.preguntas && d.preguntas.length) s.push({ type: "questions", kicker: "Para meditar", title: "Preguntas", items: d.preguntas, photo: ph });
     s.push({ type: "prayer", kicker: "Oración", title: "Oramos", body: d.oracion, photo: ph });
+    if (meta.markDaily) s.push({ type: "yalolei", kicker: "Paso 2 · Marca tu avance", title: d.title, photo: ph, date: meta.markDaily, entry: dailyByDate(meta.markDaily) });
     s.push({ type: "end", kicker: kick, title: d.title, n: d.n, photo: ph, meta: meta });
     return s;
   }
@@ -2385,6 +2541,29 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
       h += floaters(["🕊️"]);
       h += '<div class="s-body"><p class="sk">' + esc(sl.kicker) + "</p><h2>" + words(sl.title) + "</h2>";
       h += '<div class="paper-card"><p style="font-style:italic">' + esc(sl.body) + "</p></div></div>";
+    } else if (sl.type === "bib") {
+      h = h.replace('class="slide', 'class="slide bib-s');
+      h += bibSlideHTML(sl);
+    } else if (sl.type === "yalolei") {
+      var ye = sl.entry;
+      var yd = isReadDate(sl.date);
+      h += floaters(["🌸", "✨", "☕"]);
+      h += '<div class="s-body"><div class="paper-card"><p class="kicker">' + esc(sl.kicker) + "</p><h2>¿Ya lo leíste?</h2>";
+      if (ye) h += "<p>" + esc(ye.book + " " + chsOf(ye).join(", ")) + " · " + esc(formatCorta(ye.date)) + "</p>";
+      if (yd) h += '<p><span class="read-done">✅ Leído · queda en tu avance</span></p>';
+      else h += '<button type="button" class="big-read" data-act="av-read" data-date="' + esc(sl.date) + '">Ya lo leí ✅</button>';
+      if (ye) {
+        var yq = recallItems(ye);
+        if (yq.length) {
+          h += '<p class="kicker" style="margin-top:12px">¿Qué recuerdas?</p>';
+          yq.slice(0, 2).forEach(function (q, i) {
+            var hint = hintFromResumen(ye, q);
+            h += '<button type="button" class="rq" data-act="recall" aria-expanded="false"><span class="rq-t"><span>' + esc(q) + '</span><small>Toca ↻</small></span><span class="rq-a">' + (hint ? "<b>Pista del resumen:</b> " + esc(hint) : "Vuelve a leer el capítulo y busca la respuesta.") + "</span></button>";
+          });
+        }
+        h += '<div class="llevo"><label for="llevo-s-' + esc(ye.date) + '">💗 Lo que me llevo</label><div class="row"><input id="llevo-s-' + esc(ye.date) + '" type="text" maxlength="180" data-llevo="' + esc(ye.date) + '" placeholder="Una línea para recordar" value="' + esc(AV.llevo[ye.date] || "") + '"></div><div class="saved" data-llevo-saved="' + esc(ye.date) + '"></div></div>';
+      }
+      h += '<div class="actions"><a class="btn" href="#/avance">📅 Ver mi avance</a></div></div></div>';
     } else if (sl.type === "end") {
       var meta = sl.meta || {};
       h += '<div class="s-body"><p class="sk">Fin de esta historia</p><h2>' + words(sl.title || "Amén") + "</h2>";
@@ -2501,7 +2680,7 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
     document.addEventListener("pointerdown", function (e) {
       var deck = $("#deck");
       if (!deck) return;
-      if (e.target.closest("button,a,textarea,input,.leaflet-container,[data-track]")) return;
+      if (e.target.closest("button,a,textarea,input,.leaflet-container,[data-track],.player")) return;
       startX = e.clientX; startY = e.clientY; tracking = true;
     });
     document.addEventListener("pointercancel", function () { tracking = false; });
@@ -2641,7 +2820,7 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
     document.body.classList.toggle("presenting", !!isPresent);
     updateNav();
     if (justMarked) {
-      confettiBurst();
+      celebrate();
       justMarked = false;
     }
     /* progress bars */
@@ -2760,6 +2939,7 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
       if (r === "hoy" && (p === "/hoy" || p.indexOf("/hoy") === 0 || p.indexOf("/archivo") === 0)) on = true;
       if (r === "biblia" && (p.indexOf("/biblio") === 0 || p.indexOf("/libro") === 0)) on = true;
       if (r === "plan" && p.indexOf("/plan") === 0) on = true;
+      if (r === "hoy" && p.indexOf("/avance") === 0) on = true;
       if (r === "explorar" && (p.indexOf("/explorar") === 0 || p.indexOf("/linea") === 0 || p.indexOf("/mapa") === 0 || p.indexOf("/creditos") === 0 || p.indexOf("/pueblos") === 0 || p.indexOf("/notitas") === 0)) on = true;
       if (r === "cuaderno" && (p.indexOf("/diario") === 0 || p.indexOf("/favoritos") === 0)) on = true;
       if (r === "explorar" && p.indexOf("/buscar") === 0) on = true;
@@ -2781,6 +2961,7 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
           kicker: info.entry.book + " " + chsOf(info.entry).join(", "),
           photo: photoName(d.n || 1),
           markDaily: info.entry.date,
+          bookForChapters: info.entry.book, chaptersForSlides: chsOf(info.entry), readKey: info.entry.date,
           ex: extrasFor(info.entry.book, chsOf(info.entry)[0], info.entry),
           quiz: slugBook(info.entry.book) === "jueces" ? d.n : null,
           next: nxt,
@@ -2796,7 +2977,8 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
         var d2 = dailyAsChap(e);
         html = renderDeck(slidesFrom(d2, {
           kicker: e.book + " " + chsOf(e).join(", "), photo: photoName(d2.n || 1),
-          markDaily: e.date, back: "#/archivo/" + e.date, ex: extrasFor(e.book, chsOf(e)[0], e)
+          markDaily: e.date, back: "#/archivo/" + e.date, ex: extrasFor(e.book, chsOf(e)[0], e),
+          bookForChapters: e.book, chaptersForSlides: chsOf(e), readKey: e.date
         }), { back: "#/archivo/" + e.date });
         isPresent = true;
       } else html = renderArchivo(m[1]);
@@ -2809,9 +2991,11 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
       var c = cap(n);
       if (c) {
         var nextH = n < 21 ? "#/libro/jueces/c/" + (n + 1) + "/presentacion" : "#/libro/jueces";
+        var dj = dailyFor("Jueces", n);
         html = renderDeck(slidesFrom(c, {
           kicker: "Jueces " + n, photo: photoName(n),
-          markCh: n, quiz: (c.quiz ? n : null), next: nextH, back: "#/libro/jueces/c/" + n,
+          markCh: n, bookForChapters: "Jueces", chaptersForSlides: [n], readKey: dj ? dj.date : "",
+          markDaily: dj ? dj.date : null, quiz: (c.quiz ? n : null), next: nextH, back: "#/libro/jueces/c/" + n,
           ex: extrasFor("Jueces", n, dailyFor("Jueces", n)),
           infoTitle: n === 7 ? "Trescientos" : (n >= 19 || n === 18 || n === 4 || n === 5 ? "Las tribus en este relato" : "El ciclo de Jueces")
         }), { back: "#/libro/jueces/c/" + n });
@@ -2819,6 +3003,7 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
       } else html = renderCap(n);
     } else if ((m = p.match(/^\/libro\/jueces\/c\/(\d+)\/quiz$/))) { html = renderQuiz(m[1]); }
     else if ((m = p.match(/^\/libro\/jueces\/c\/(\d+)(?:\/(mapa|pueblos|notitas|tiempo))?$/))) html = renderCap(m[1], m[2]);
+    else if (p === "/avance") html = renderAvance();
     else if (p === "/plan") html = renderPlan();
     else if ((m = p.match(/^\/linea(?:\/([a-z]+))?$/))) html = renderTiempo(m[1]);
     else if (p === "/mapa") html = renderMapaAll(0);
@@ -2834,7 +3019,10 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
     else html = renderHoy();
 
     $("#app").innerHTML = html;
+    try { linkifyRefs($("#app")); } catch (eL) {}
     afterRender(isPresent);
+    try { fillReaders(); observeEnds(); updatePlayerUI(); } catch (eR) {}
+    if (isPresent) ensurePresentationChapters();
     pageTurnClass = "";
     if (isPresent && window.__keepDeckI != null) {
       var ki = window.__keepDeckI; window.__keepDeckI = null;
@@ -2844,10 +3032,78 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
     if ((m = p.match(/^\/mapa\/c\/(\d+)$/))) { var fc = Number(m[1]); setTimeout(function () { var el = $(".lmap"); if (el && el._map) mapFocusChapter(fc); else setTimeout(function () { mapFocusChapter(fc); }, 900); }, 400); }
   }
 
+  function rerenderKeep() {
+    var y = window.pageYOffset;
+    var sl = $("#deck .slide.on");
+    var st = sl ? sl.scrollTop : 0;
+    if ($("#deck")) window.__keepDeckI = deckState.i;
+    render();
+    window.scrollTo(0, y);
+    var sl2 = $("#deck .slide.on");
+    if (sl2) sl2.scrollTop = st;
+  }
+  function ensurePresentationChapters() {
+    var pend = $$('#deck .slide[data-type="bib"] [data-bib-body] .bib-loading');
+    if (!pend.length) return;
+    var slugs = [];
+    $$("#deck [data-reader]").forEach(function (r) { var b = r.getAttribute("data-book"); if (slugs.indexOf(b) === -1) slugs.push(b); });
+    ensureBooks(slugs, function () {
+      if (!$("#deck")) return;
+      if (!$$('#deck .slide[data-type="bib"] [data-bib-body] .bib-loading').length) return;
+      window.__keepDeckI = deckState.i;
+      render();
+    });
+  }
   function onClick(e) {
     var t = e.target.closest("[data-act]");
     if (!t) return;
     var act = t.getAttribute("data-act");
+    if (act === "bref") {
+      e.preventDefault();
+      openSheet(t.getAttribute("data-label") || t.textContent, t.getAttribute("data-book") || sheetCtx.book);
+      return;
+    } else if (act === "sheet-close") { closeSheet(); return; }
+    else if (act === "tts-toggle") { ttsToggle(t.getAttribute("data-key")); return; }
+    else if (act === "tts-stop") { ttsStop(); return; }
+    else if (act === "tts-rate") {
+      AV.vel = Number(t.getAttribute("data-rate")) || 1; saveAvance();
+      updatePlayerUI();
+      if (TTS.playing && !TTS.paused) { var i = TTS.idx; try { window.speechSynthesis.cancel(); } catch (er) {} speakIndex(i); }
+      return;
+    } else if (act === "av-read" || act === "av-toggle") {
+      var dt = t.getAttribute("data-date");
+      var ent = dailyByDate(dt);
+      if (!ent) return;
+      var turnOn = act === "av-read" ? true : !isReadDate(dt);
+      setDailyRead(ent, turnOn);
+      rerenderKeep();
+      return;
+    } else if (act === "recall") {
+      t.classList.toggle("open");
+      t.setAttribute("aria-expanded", t.classList.contains("open") ? "true" : "false");
+      return;
+    } else if (act === "cal-prev") { calMonth = shiftMonth(calMonth || todayMX().slice(0, 7), -1); calSel = null; render(); return; }
+    else if (act === "cal-next") { calMonth = shiftMonth(calMonth || todayMX().slice(0, 7), 1); calSel = null; render(); return; }
+    else if (act === "cal-day") { var cd = t.getAttribute("data-date"); calSel = calSel === cd ? null : cd; var y0 = window.pageYOffset; render(); window.scrollTo(0, y0); return; }
+    else if (act === "av-copy") {
+      var code = JSON.stringify(exportObj());
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code).then(function () { ioMsg("Código copiado ✅ Guárdalo en tus notas."); }, function () { var ta = $("#av-import"); if (ta) { ta.value = code; ta.select(); } ioMsg("Copia el código del cuadro de abajo."); });
+      else { var ta2 = $("#av-import"); if (ta2) { ta2.value = code; ta2.select(); } ioMsg("Copia el código del cuadro."); }
+      return;
+    } else if (act === "av-download") {
+      try {
+        var blob = new Blob([JSON.stringify(exportObj(), null, 2)], { type: "application/json" });
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(blob); a.download = "mi-avance-devocionales-" + todayMX() + ".json";
+        document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 800);
+        ioMsg("Archivo descargado.");
+      } catch (er2) { ioMsg("No se pudo descargar; usa «Copiar código»."); }
+      return;
+    } else if (act === "av-import") {
+      var ti = $("#av-import");
+      if (ti && ti.value.trim()) importAvance(ti.value.trim()); else ioMsg("Pega primero tu código.");
+      return;
+    }
     if (act === "mark-daily") {
       var eDate = t.getAttribute("data-date");
       var entry = null;
@@ -2926,13 +3182,923 @@ h1,h2,h3,h4{font-family:var(--fd);color:var(--espresso);letter-spacing:-.015em}
       "</div></div>";
   }
 
+
+var BIBLE_BOOKS = [
+ ["Génesis",50,["Génesis","Gn"]],["Éxodo",40,["Éxodo","Ex"]],["Levítico",27,["Levítico","Lv"]],["Números",36,["Números","Nm"]],["Deuteronomio",34,["Deuteronomio","Dt"]],
+ ["Josué",24,["Josué","Jos"]],["Jueces",21,["Jueces","Jue"]],["Rut",4,["Rut","Ruth"]],["1 Samuel",31,["1 Samuel","1 Sam","1 S","1 Sa","I Samuel"]],["2 Samuel",24,["2 Samuel","2 Sam","2 S","2 Sa","II Samuel"]],
+ ["1 Reyes",22,["1 Reyes","1 Rey","1 R","I Reyes"]],["2 Reyes",25,["2 Reyes","2 Rey","2 R","II Reyes"]],["1 Crónicas",29,["1 Crónicas","1 Cr","1 Cro","I Crónicas"]],["2 Crónicas",36,["2 Crónicas","2 Cr","2 Cro","II Crónicas"]],
+ ["Esdras",10,["Esdras","Esd"]],["Nehemías",13,["Nehemías","Neh"]],["Ester",10,["Ester","Est"]],["Job",42,["Job"]],["Salmos",150,["Salmos","Salmo","Sal","Sl"]],
+ ["Proverbios",31,["Proverbios","Pr"]],["Eclesiastés",12,["Eclesiastés","Ec"]],["Cantares",8,["Cantares","Cantar de los Cantares","Cant"]],["Isaías",66,["Isaías","Is"]],["Jeremías",52,["Jeremías","Jer"]],
+ ["Lamentaciones",5,["Lamentaciones","Lm"]],["Ezequiel",48,["Ezequiel","Ez"]],["Daniel",12,["Daniel","Dn"]],["Oseas",14,["Oseas","Os"]],["Joel",3,["Joel","Jl"]],["Amós",9,["Amós","Am"]],
+ ["Abdías",1,["Abdías","Abd"]],["Jonás",4,["Jonás","Jon"]],["Miqueas",7,["Miqueas","Miq"]],["Nahúm",3,["Nahúm","Nah"]],["Habacuc",3,["Habacuc","Hab"]],["Sofonías",3,["Sofonías","Sof"]],
+ ["Hageo",2,["Hageo","Hag"]],["Zacarías",14,["Zacarías","Zac"]],["Malaquías",4,["Malaquías","Mal"]],
+ ["Mateo",28,["Mateo","Mt"]],["Marcos",16,["Marcos","Mr"]],["Lucas",24,["Lucas","Lc"]],["Juan",21,["Juan","Jn"]],["Hechos",28,["Hechos","Hch"]],["Romanos",16,["Romanos","Ro"]],
+ ["1 Corintios",16,["1 Corintios","1 Co","1 Cor","I Corintios"]],["2 Corintios",13,["2 Corintios","2 Co","2 Cor","II Corintios"]],["Gálatas",6,["Gálatas","Gl","Gá"]],["Efesios",6,["Efesios","Ef"]],
+ ["Filipenses",4,["Filipenses","Fil"]],["Colosenses",4,["Colosenses","Col"]],["1 Tesalonicenses",5,["1 Tesalonicenses","1 Ts","1 Tes","I Tesalonicenses"]],["2 Tesalonicenses",3,["2 Tesalonicenses","2 Ts","2 Tes","II Tesalonicenses"]],
+ ["1 Timoteo",6,["1 Timoteo","1 Ti","1 Tim","I Timoteo"]],["2 Timoteo",4,["2 Timoteo","2 Ti","2 Tim","II Timoteo"]],["Tito",3,["Tito","Tit"]],["Filemón",1,["Filemón","Flm"]],
+ ["Hebreos",13,["Hebreos","He"]],["Santiago",5,["Santiago","Stg"]],["1 Pedro",5,["1 Pedro","1 P","1 Pe","I Pedro"]],["2 Pedro",3,["2 Pedro","2 P","2 Pe","II Pedro"]],
+ ["1 Juan",5,["1 Juan","1 Jn","I Juan"]],["2 Juan",1,["2 Juan","2 Jn","II Juan"]],["3 Juan",1,["3 Juan","3 Jn","III Juan"]],["Judas",1,["Judas"]],["Apocalipsis",22,["Apocalipsis","Ap"]]
+];
+function bslug(b) { return String(b || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, "-"); }
+var ALIAS = {};
+var ALIAS_LIST = [];
+BIBLE_BOOKS.forEach(function (b, i) {
+  b.slug = bslug(b[0]); b.idx = i;
+  b[2].forEach(function (a) {
+    var k = a.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\./g, "").replace(/\s+/g, " ").trim();
+    ALIAS[k] = b; ALIAS_LIST.push(a);
+  });
+});
+function bookBySlug(s) { for (var i = 0; i < BIBLE_BOOKS.length; i++) if (BIBLE_BOOKS[i].slug === s) return BIBLE_BOOKS[i]; return null; }
+function aliasKey(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\./g, "").replace(/\s+/g, " ").trim(); }
+function escRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+/* accent-insensitive pattern for an alias */
+function aliasPat(a) {
+  var map = { a: "[aá]", e: "[eé]", i: "[ií]", o: "[oó]", u: "[uúü]" };
+  var base = a.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  var out = "";
+  for (var i = 0; i < base.length; i++) {
+    var c = base[i];
+    if (c === " ") { out += "\\s*"; continue; }
+    if (c === ".") continue;
+    out += map[c.toLowerCase()] ? (c === c.toUpperCase() && /[a-z]/i.test(c) ? "(?:" + map[c.toLowerCase()] + "|" + map[c.toLowerCase()].toUpperCase() + ")" : map[c.toLowerCase()]) : escRe(c);
+    if (/[A-Za-z]/.test(c) && a.indexOf(".") !== -1) out += "\\.?";
+  }
+  return out;
+}
+ALIAS_LIST.sort(function (a, b) { return b.length - a.length; });
+var BOOK_ALT = ALIAS_LIST.map(aliasPat).join("|");
+var LETTER = "A-Za-zÁÉÍÓÚÑáéíóúñüÜ";
+var BOOK_REF_RE = new RegExp("(^|[^" + LETTER + "0-9])(" + BOOK_ALT + ")\\.?\\s*(\\d{1,3})(?![0-9])", "g");
+
+/* Parse a list tail after "chapter" starting at pos. Returns {parts, end, hadVerse}. */
+function parseTail(text, pos, ch, book) {
+  var parts = [];
+  var hadVerse = false;
+  var m = /^\s*:\s*(\d{1,3})(?![0-9])/.exec(text.slice(pos));
+  var cur = { slug: book.slug, book: book[0], ch: ch, ranges: [] };
+  if (m && ch <= book[1]) {
+    hadVerse = true;
+    pos += m[0].length;
+    var v1 = Number(m[1]), v2 = v1, ch2 = ch;
+    var r = /^\s*[-–—]\s*(?:(\d{1,3})\s*:\s*)?(\d{1,3})(?![0-9])/.exec(text.slice(pos));
+    if (r) {
+      pos += r[0].length;
+      if (r[1]) { ch2 = Number(r[1]); v2 = Number(r[2]); }
+      else v2 = Number(r[2]);
+    }
+    cur.ranges.push({ ch: ch, v1: v1, ch2: ch2, v2: v2 });
+    /* more verses in same chapter: ", 20" ", 20-21" */
+    while (true) {
+      var c = /^\s*,\s*(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?(?![0-9])(?!\s*:\s*\d)/.exec(text.slice(pos));
+      if (!c) break;
+      pos += c[0].length;
+      cur.ranges.push({ ch: ch, v1: Number(c[1]), ch2: ch, v2: c[2] ? Number(c[2]) : Number(c[1]) });
+    }
+  } else {
+    if (ch > book[1]) return null;
+    cur.ranges.push({ ch: ch, v1: 0, ch2: ch, v2: 0 });
+    cur.whole = true;
+  }
+  parts.push(cur);
+  /* continuations: "; 6:32", "; 11", ", 5:2" */
+  while (true) {
+    var k = /^\s*[;,]\s*(\d{1,3})(?:\s*:\s*(\d{1,3}))?(?![0-9])/.exec(text.slice(pos));
+    if (!k) break;
+    var nch = Number(k[1]);
+    if (!k[2]) {
+      /* bare number: only after ';' and only if it is a valid chapter and not "1)" list marker and not start of a numbered book */
+      if (k[0].indexOf(";") === -1) break;
+      var after = text.slice(pos + k[0].length);
+      if (/^\s*[):.]/.test(after) && /^\s*\)/.test(after)) break;
+      if (/^\s+[A-ZÁÉÍÓÚ]/.test(after)) break;
+      if (nch > book[1] || nch < 1) break;
+      pos += k[0].length;
+      parts.push({ slug: book.slug, book: book[0], ch: nch, ranges: [{ ch: nch, v1: 0, ch2: nch, v2: 0 }], whole: true });
+      hadVerse = true;
+      continue;
+    }
+    if (nch > book[1]) break;
+    pos += k[0].length;
+    hadVerse = true;
+    var p2 = { slug: book.slug, book: book[0], ch: nch, ranges: [] };
+    var a1 = Number(k[2]), a2 = a1, b2 = nch;
+    var rr = /^\s*[-–—]\s*(?:(\d{1,3})\s*:\s*)?(\d{1,3})(?![0-9])/.exec(text.slice(pos));
+    if (rr) { pos += rr[0].length; if (rr[1]) { b2 = Number(rr[1]); a2 = Number(rr[2]); } else a2 = Number(rr[2]); }
+    p2.ranges.push({ ch: nch, v1: a1, ch2: b2, v2: a2 });
+    while (true) {
+      var cc = /^\s*,\s*(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?(?![0-9])(?!\s*:\s*\d)/.exec(text.slice(pos));
+      if (!cc) break;
+      pos += cc[0].length;
+      p2.ranges.push({ ch: nch, v1: Number(cc[1]), ch2: nch, v2: cc[2] ? Number(cc[2]) : Number(cc[1]) });
+    }
+    parts.push(p2);
+  }
+  return { parts: parts, end: pos, hadVerse: hadVerse };
+}
+
+/* Find all references in a text. ctxBook = slug of current book for bare refs. */
+function findRefs(text, ctxBook) {
+  var found = [];
+  var occupied = [];
+  BOOK_REF_RE.lastIndex = 0;
+  var m;
+  while ((m = BOOK_REF_RE.exec(text))) {
+    var b = ALIAS[aliasKey(m[2])];
+    if (!b) continue;
+    var start = m.index + m[1].length;
+    var chPos = m.index + m[0].length;
+    var ch = Number(m[3]);
+    if (ch < 1 || ch > b[1]) continue;
+    var t = parseTail(text, chPos, ch, b);
+    if (!t) continue;
+    /* chapter-only reference: accept only if followed by punctuation/end, to avoid "1 Samuel 12 cosas" — still fine usually */
+    found.push({ start: start, end: t.end, parts: t.parts, label: text.slice(start, t.end) });
+    occupied.push([start, t.end]);
+    BOOK_REF_RE.lastIndex = Math.max(BOOK_REF_RE.lastIndex, t.end);
+  }
+  if (ctxBook) {
+    var cb = bookBySlug(ctxBook);
+    if (cb) {
+      var bare = /(^|[^0-9:.\w])(\d{1,3}):(\d{1,3})(?![0-9])/g;
+      while ((m = bare.exec(text))) {
+        var s = m.index + m[1].length;
+        var inside = occupied.some(function (o) { return s >= o[0] && s < o[1]; });
+        if (inside) continue;
+        var c = Number(m[2]);
+        if (c < 1 || c > cb[1]) continue;
+        var tt = parseTail(text, m.index + m[0].length - m[3].length - 1, c, cb);
+        if (!tt) continue;
+        found.push({ start: s, end: tt.end, parts: tt.parts, label: text.slice(s, tt.end), bare: true });
+        occupied.push([s, tt.end]);
+      }
+    }
+  }
+  found.sort(function (a, b) { return a.start - b.start; });
+  return found;
+}
+
+
+  /* ═══════════ LECTURA, AUDIO, AVANCE Y PASAJES (RV1909) ═══════════ */
+  var AKEY = "devocionales.avance.v1";
+  var BIBLE_BASE = "biblia/rv1909/";
+  var bibleCache = {};
+  var biblePending = {};
+  function loadBook(slug) {
+    if (bibleCache[slug]) return Promise.resolve(bibleCache[slug]);
+    if (biblePending[slug]) return biblePending[slug];
+    biblePending[slug] = fetch(BIBLE_BASE + slug + ".json", { cache: "force-cache" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (j) { bibleCache[slug] = j; delete biblePending[slug]; return j; })
+      .catch(function (e) { delete biblePending[slug]; throw e; });
+    return biblePending[slug];
+  }
+  function bookSlugOf(name) {
+    var b = ALIAS[aliasKey(String(name || ""))];
+    return b ? b.slug : slugBook(name);
+  }
+  function bookNameOf(slug) { var b = bookBySlug(slug); return b ? b[0] : slug; }
+
+  /* ——— avance ——— */
+  function loadAvance() {
+    var a = { v: 1, leidos: {}, llevo: {}, recuerdos: {}, vel: 1 };
+    try {
+      var raw = JSON.parse(localStorage.getItem(AKEY) || "null");
+      if (raw && typeof raw === "object") {
+        if (raw.leidos && typeof raw.leidos === "object") a.leidos = raw.leidos;
+        if (raw.llevo && typeof raw.llevo === "object") a.llevo = raw.llevo;
+        if (raw.recuerdos && typeof raw.recuerdos === "object") a.recuerdos = raw.recuerdos;
+        if (raw.vel) a.vel = Number(raw.vel) || 1;
+      }
+    } catch (e) {}
+    return a;
+  }
+  var AV = loadAvance();
+  function saveAvance() { try { localStorage.setItem(AKEY, JSON.stringify(AV)); } catch (e) {} }
+  /* Lo marcado antes con los botones antiguos también cuenta como leído. */
+  function syncLegacy() {
+    var changed = false;
+    Object.keys(S.readDailies || {}).forEach(function (dt) {
+      if (!AV.leidos[dt]) { AV.leidos[dt] = S.readDailies[dt] || dt; changed = true; }
+    });
+    if (changed) saveAvance();
+  }
+  function dailyByDate(dt) { var e = null; DAILIES.forEach(function (d) { if (d.date === dt) e = d; }); return e; }
+  function isReadDate(dt) { return !!AV.leidos[dt] || !!S.readDailies[dt]; }
+  function setDailyRead(entry, on) {
+    if (!entry) return;
+    if (on) {
+      AV.leidos[entry.date] = todayMX();
+      S.readDailies[entry.date] = todayMX();
+      bumpStreak();
+      var bk = slugBook(entry.book);
+      chsOf(entry).forEach(function (n) { if (!S.readChapters[bk + "-" + n]) S.readChapters[bk + "-" + n] = todayMX(); });
+      justMarked = true;
+    } else {
+      delete AV.leidos[entry.date];
+      delete S.readDailies[entry.date];
+      var bk2 = slugBook(entry.book);
+      chsOf(entry).forEach(function (n) {
+        var still = DAILIES.some(function (d) { return d.date !== entry.date && isReadDate(d.date) && slugBook(d.book) === bk2 && chsOf(d).indexOf(n) !== -1; });
+        if (!still) delete S.readChapters[bk2 + "-" + n];
+      });
+    }
+    saveAvance(); save();
+  }
+  function chapterIsRead(bookSlug, n) {
+    if (S.readChapters[bookSlug + "-" + n]) return true;
+    return DAILIES.some(function (d) { return isReadDate(d.date) && slugBook(d.book) === bookSlug && chsOf(d).indexOf(Number(n)) !== -1; });
+  }
+  function readChaptersSet() {
+    var set = {};
+    Object.keys(S.readChapters || {}).forEach(function (k) {
+      var m = k.match(/^(.+)-(\d+)$/);
+      if (m && bookBySlug(m[1])) set[m[1] + "-" + m[2]] = true;
+    });
+    DAILIES.forEach(function (d) {
+      if (!isReadDate(d.date)) return;
+      var bk = slugBook(d.book);
+      chsOf(d).forEach(function (n) { set[bk + "-" + n] = true; });
+    });
+    return set;
+  }
+  function progressStats() {
+    var set = readChaptersSet();
+    var total = Object.keys(set).length;
+    var books = [];
+    BIBLE_BOOKS.forEach(function (b) {
+      var read = 0;
+      for (var i = 1; i <= b[1]; i++) if (set[b.slug + "-" + i]) read++;
+      var inPlan = DAILIES.some(function (d) { return slugBook(d.book) === b.slug; });
+      if (read || inPlan) books.push({ slug: b.slug, name: b[0], caps: b[1], read: read, done: read >= b[1] });
+    });
+    var plan = DAILIES.filter(function (d) { return d.date <= todayMX(); }).sort(function (a, b) { return a.date.localeCompare(b.date); });
+    var readDays = plan.filter(function (d) { return isReadDate(d.date); }).length;
+    /* racha: devocionales seguidos (en orden) marcados como leídos, contando hacia atrás */
+    var streak = 0;
+    var i = plan.length - 1;
+    if (i >= 0 && !isReadDate(plan[i].date)) i--; /* el más reciente aún puede estar pendiente */
+    for (; i >= 0; i--) { if (isReadDate(plan[i].date)) streak++; else break; }
+    var best = 0, cur = 0;
+    plan.forEach(function (d) { if (isReadDate(d.date)) { cur++; if (cur > best) best = cur; } else cur = 0; });
+    return { chapters: total, books: books, plan: plan.length, planRead: readDays, streak: streak, best: best, completed: books.filter(function (b) { return b.done; }) };
+  }
+
+  /* ——— capítulo completo ——— */
+  function verseHTMLBib(slug, ch, v, text) {
+    var body = text ? esc(text).replace(/\[([^\]]*)\]/g, '<span class="vadd">$1</span>') :
+      '<span class="vempty">(En la Reina-Valera 1909 este versículo va unido al anterior por la numeración.)</span>';
+    return '<p class="bv" data-bk="' + esc(slug) + '" data-ch="' + ch + '" data-v="' + v + '"><span class="vn">' + v + "</span>" + body + "</p>";
+  }
+  function chapterTextHTML(slug, chapters) {
+    var b = bibleCache[slug];
+    if (!b) return '<p class="bib-loading">Abriendo el capítulo…</p>';
+    var h = '<div class="bib-text">';
+    chapters.forEach(function (ch) {
+      var vs = b.capitulos[ch - 1];
+      if (!vs) { h += '<p class="muted">No encontré ' + esc(bookNameOf(slug)) + " " + ch + ".</p>"; return; }
+      if (chapters.length > 1) h += '<div class="bib-chap-h">' + esc(bookNameOf(slug)) + " " + ch + "</div>";
+      vs.forEach(function (t, i) { h += verseHTMLBib(slug, ch, i + 1, t); });
+    });
+    return h + "</div>";
+  }
+  function playerHTML(key) {
+    var r = AV.vel || 1;
+    var sp = [0.8, 1, 1.2].map(function (x) {
+      return '<button type="button" data-act="tts-rate" data-rate="' + x + '" class="' + (Math.abs(r - x) < 0.01 ? "on" : "") + '" aria-label="Velocidad ' + x + '">' + String(x).replace(".", ",") + "×</button>";
+    }).join("");
+    return '<div class="player" data-player="' + esc(key) + '">' +
+      '<button type="button" class="pbtn" data-act="tts-toggle" data-key="' + esc(key) + '">🔊 Escuchar capítulo</button>' +
+      '<button type="button" class="pbtn sec" data-act="tts-stop" aria-label="Detener audio">⏹ Detener</button>' +
+      '<span class="speeds" role="group" aria-label="Velocidad">' + sp + "</span>" +
+      '<span class="pstat" data-pstat aria-live="polite"></span></div>';
+  }
+  function readerHTML(entry, opts) {
+    opts = opts || {};
+    if (!entry) return "";
+    var slug = bookSlugOf(entry.book);
+    var chs = chsOf(entry);
+    var key = entry.date || (slug + "-" + chs.join("-"));
+    var label = entry.book + " " + chs.join(", ");
+    var h = '<section class="bib-reader reveal" id="capitulo" data-reader="' + esc(key) + '" data-book="' + esc(slug) + '" data-chs="' + esc(chs.join(",")) + '">';
+    h += '<span class="tape pink tape-l"></span><span class="tape blue tape-r"></span>';
+    h += '<span class="bib-step">Paso 1 · Lee o escucha</span>';
+    h += '<div class="bib-head"><h2>Lee el capítulo</h2></div>';
+    h += '<p class="kicker" style="margin:0">' + esc(label) + "</p>";
+    h += '<div><span class="bib-label">Texto completo: Reina-Valera 1909 (dominio público)</span></div>';
+    h += playerHTML(key);
+    h += '<div class="bib-body" data-bib-body>' + chapterTextHTML(slug, chs) + "</div>";
+    h += '<div class="bib-end" data-bib-end="' + esc(key) + '"></div>';
+    h += '<div data-suggest="' + esc(key) + '"></div>';
+    h += "</section>";
+    return h;
+  }
+  function recallItems(entry) {
+    var qs = (entry.preguntas || []).slice(0, 3);
+    return qs;
+  }
+  function hintFromResumen(entry, q) {
+    var res = String(entry.resumen || "");
+    if (!res) return "";
+    var refs = findRefs(q, bookSlugOf(entry.book)).filter(function (r) { return r.parts.length; });
+    var sents = res.split(/(?<=\.)\s+(?=[A-ZÁÉÍÓÚÑ¿¡«])/);
+    for (var i = 0; i < refs.length; i++) {
+      var p = refs[i].parts[0];
+      var rg = p.ranges[0];
+      for (var j = 0; j < sents.length; j++) {
+        var sr = findRefs(sents[j], bookSlugOf(entry.book));
+        var hit = sr.some(function (x) {
+          return x.parts.some(function (pp) {
+            return pp.slug === p.slug && pp.ranges.some(function (g) { return g.ch <= rg.ch2 && g.ch2 >= rg.ch; });
+          });
+        });
+        if (hit) return sents[j];
+      }
+    }
+    return "";
+  }
+  function doneCardHTML(entry) {
+    if (!entry) return "";
+    var done = isReadDate(entry.date);
+    var key = entry.date;
+    var h = '<section class="done-card reveal" id="yaloLei" data-done-card="' + esc(key) + '">';
+    h += '<span class="bib-step">Paso 2 · Marca tu avance</span>';
+    h += "<h3>" + (done ? "¡Este capítulo ya está en tu avance! ✅" : "¿Ya leíste " + esc(entry.book + " " + chsOf(entry).join(", ")) + "?") + "</h3>";
+    if (done) {
+      h += '<button type="button" class="big-read is-done" data-act="av-toggle" data-date="' + esc(key) + '">✅ Leído · ' + esc(formatCorta(entry.date)) + "</button>";
+      h += '<button type="button" class="unmark" data-act="av-toggle" data-date="' + esc(key) + '">Marcar como no leído</button>';
+    } else {
+      h += '<button type="button" class="big-read" data-act="av-read" data-date="' + esc(key) + '">Ya lo leí ✅</button>';
+    }
+    var qs = recallItems(entry);
+    if (qs.length) {
+      h += '<div class="recall"><div class="kicker">Interacción</div><h3 style="font-size:1.25rem">¿Qué recuerdas?</h3><p class="muted" style="font-size:.92rem">Piensa tu respuesta y luego toca la tarjeta para ver una pista del resumen.</p>';
+      qs.forEach(function (q, i) {
+        var hint = hintFromResumen(entry, q);
+        h += '<button type="button" class="rq" data-act="recall" aria-expanded="false"><span class="rq-t"><span>' + (i + 1) + ". " + esc(q) + '</span><small>Toca ↻</small></span>' +
+          '<span class="rq-a">' + (hint ? "<b>Pista del resumen:</b> " + esc(hint) : "<b>Pista:</b> vuelve a leer el capítulo y busca la respuesta en el texto.") + "</span></button>";
+      });
+      h += "</div>";
+    }
+    var lv = AV.llevo[key] || "";
+    h += '<div class="llevo"><label for="llevo-' + esc(key) + '">💗 Lo que me llevo</label><div class="row">' +
+      '<input id="llevo-' + esc(key) + '" type="text" maxlength="180" data-llevo="' + esc(key) + '" placeholder="Una línea: lo que Dios te mostró hoy" value="' + esc(lv) + '"></div>' +
+      '<div class="saved" data-llevo-saved="' + esc(key) + '"></div></div>';
+    h += '<div class="actions" style="margin-top:8px"><a class="btn" href="#/avance">📅 Ver mi avance</a></div>';
+    h += "</section>";
+    return h;
+  }
+  function ensureBooks(slugs, cb) {
+    var need = slugs.filter(function (s) { return !bibleCache[s]; });
+    if (!need.length) { cb(); return; }
+    Promise.all(need.map(function (s) { return loadBook(s).catch(function () { return null; }); })).then(cb, cb);
+  }
+  function fillReaders() {
+    $$("[data-reader]").forEach(function (sec) {
+      if (sec.closest("#deck")) return; /* en presentación las diapositivas se rearman al cargar */
+      var slug = sec.getAttribute("data-book");
+      var chs = sec.getAttribute("data-chs").split(",").map(Number);
+      var body = $("[data-bib-body]", sec);
+      if (!body) return;
+      if (bibleCache[slug]) { if (body.querySelector(".bib-loading")) body.innerHTML = chapterTextHTML(slug, chs); return; }
+      loadBook(slug).then(function () {
+        if (body.isConnected) body.innerHTML = chapterTextHTML(slug, chs);
+        observeEnds();
+      }).catch(function () {
+        if (body.isConnected) body.innerHTML = '<p class="muted">No se pudo cargar el texto del capítulo. Revisa tu conexión y vuelve a abrir esta página.</p>';
+      });
+    });
+  }
+
+  /* ——— sugerir "Ya lo leí" al llegar al final ——— */
+  var endObserver = null;
+  function suggestRead(key) {
+    var box = $('[data-suggest="' + key + '"]');
+    if (!box || box.childNodes.length) return;
+    var entry = dailyByDate(key);
+    if (!entry || isReadDate(key)) return;
+    box.innerHTML = '<div class="suggest"><p>Llegaste al final del capítulo. ¿Lo marcamos como leído?</p>' +
+      '<button type="button" class="btn btn-gold" data-act="av-read" data-date="' + esc(key) + '">Ya lo leí ✅</button></div>';
+  }
+  function observeEnds() {
+    if (!("IntersectionObserver" in window)) return;
+    if (endObserver) endObserver.disconnect();
+    endObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) suggestRead(en.target.getAttribute("data-bib-end")); });
+    }, { threshold: 0.1 });
+    $$("[data-bib-end]").forEach(function (el) {
+      var body = $("[data-bib-body]", el.parentNode);
+      if (body && body.querySelector(".bv")) endObserver.observe(el);
+    });
+  }
+
+  /* ——— audio (Web Speech API) ——— */
+  var TTS = { supported: typeof window !== "undefined" && "speechSynthesis" in window && typeof window.SpeechSynthesisUtterance === "function",
+    playing: false, paused: false, idx: 0, items: [], key: "", voice: null, token: 0, voiceChecked: false };
+  function spanishVoices() {
+    if (!TTS.supported) return [];
+    var vs = [];
+    try { vs = window.speechSynthesis.getVoices() || []; } catch (e) { vs = []; }
+    return vs.filter(function (v) { return /^es([-_]|$)/i.test(v.lang || ""); });
+  }
+  function pickVoice() {
+    var vs = spanishVoices();
+    if (!vs.length) return null;
+    var order = ["es-mx", "es-us", "es-es"];
+    for (var i = 0; i < order.length; i++) {
+      var hit = vs.filter(function (v) { return String(v.lang).toLowerCase().replace("_", "-") === order[i]; });
+      if (hit.length) return hit[0];
+    }
+    return vs[0];
+  }
+  if (TTS.supported) {
+    try { window.speechSynthesis.getVoices(); } catch (e) {}
+    try { window.speechSynthesis.addEventListener("voiceschanged", function () { TTS.voice = pickVoice(); }); } catch (e) {
+      try { window.speechSynthesis.onvoiceschanged = function () { TTS.voice = pickVoice(); }; } catch (e2) {}
+    }
+  }
+  function readerFor(key) {
+    var list = $$("[data-reader]");
+    for (var i = 0; i < list.length; i++) if (list[i].getAttribute("data-reader") === key && list[i].offsetParent !== null) return list[i];
+    for (var j = 0; j < list.length; j++) if (list[j].getAttribute("data-reader") === key) return list[j];
+    return null;
+  }
+  function setPstat(msg) { $$("[data-pstat]").forEach(function (el) { el.textContent = msg || ""; }); }
+  function updatePlayerUI() {
+    $$('[data-act="tts-toggle"]').forEach(function (b) {
+      var mine = b.getAttribute("data-key") === TTS.key;
+      if (mine && TTS.playing && !TTS.paused) b.textContent = "⏸ Pausar";
+      else if (mine && TTS.paused) b.textContent = "▶ Continuar";
+      else b.textContent = "🔊 Escuchar capítulo";
+    });
+    $$(".speeds button").forEach(function (b) { b.classList.toggle("on", Math.abs(Number(b.getAttribute("data-rate")) - (AV.vel || 1)) < 0.01); });
+  }
+  function clearSpeaking() { $$(".bv.speaking").forEach(function (el) { el.classList.remove("speaking"); }); }
+  function scrollVerseIntoView(el) {
+    if (!el) return;
+    var slide = el.closest(".slide");
+    if (slide) {
+      var sr = slide.getBoundingClientRect(), er = el.getBoundingClientRect();
+      var target = slide.scrollTop + (er.top - sr.top) - slide.clientHeight * 0.35;
+      try { slide.scrollTo({ top: Math.max(0, target), behavior: reduceMotion() ? "auto" : "smooth" }); } catch (e) { slide.scrollTop = Math.max(0, target); }
+      return;
+    }
+    var r = el.getBoundingClientRect();
+    var top = window.pageYOffset + r.top - window.innerHeight * 0.35;
+    try { window.scrollTo({ top: Math.max(0, top), behavior: reduceMotion() ? "auto" : "smooth" }); } catch (e) { window.scrollTo(0, Math.max(0, top)); }
+  }
+  function ttsStop(silent) {
+    TTS.token++;
+    TTS.playing = false; TTS.paused = false;
+    if (TTS.supported) { try { window.speechSynthesis.cancel(); } catch (e) {} }
+    clearSpeaking();
+    if (!silent) setPstat("");
+    TTS.key = "";
+    updatePlayerUI();
+  }
+  function speakIndex(i) {
+    if (!TTS.supported) return;
+    if (i >= TTS.items.length) { ttsFinished(); return; }
+    TTS.idx = i;
+    var it = TTS.items[i];
+    var myToken = ++TTS.token;
+    clearSpeaking();
+    if (it.el) { it.el.classList.add("speaking"); scrollVerseIntoView(it.el); }
+    setPstat("Leyendo " + it.label + " · " + (i + 1) + " de " + TTS.items.length);
+    var u = new SpeechSynthesisUtterance(it.text);
+    var v = TTS.voice || pickVoice();
+    u.lang = "es-MX";
+    if (v) { try { u.voice = v; u.lang = v.lang || "es-MX"; } catch (eV) {} }
+    u.rate = AV.vel || 1;
+    u.pitch = 1;
+    u.onend = function () { if (myToken !== TTS.token || !TTS.playing) return; speakIndex(i + 1); };
+    u.onerror = function (ev) {
+      if (myToken !== TTS.token) return;
+      if (ev && (ev.error === "interrupted" || ev.error === "canceled")) return;
+      setPstat("No se pudo reproducir el audio en este navegador.");
+      TTS.playing = false; updatePlayerUI();
+    };
+    try { window.speechSynthesis.speak(u); } catch (e) { setPstat("No se pudo reproducir el audio en este navegador."); }
+  }
+  function ttsFinished() {
+    var key = TTS.key;
+    TTS.playing = false; TTS.paused = false;
+    clearSpeaking();
+    setPstat("Fin del capítulo 🎧");
+    TTS.key = "";
+    updatePlayerUI();
+    if (key) suggestRead(key);
+  }
+  function collectItems(key) {
+    var root = readerFor(key);
+    if (!root) return [];
+    return $$(".bv", root).map(function (el) {
+      var t = "";
+      Array.prototype.forEach.call(el.childNodes, function (n) { if (!(n.classList && n.classList.contains("vn"))) t += n.textContent; });
+      t = t.replace(/\s+/g, " ").trim();
+      var bk = bookNameOf(el.getAttribute("data-bk"));
+      return { el: el, text: t, label: bk + " " + el.getAttribute("data-ch") + ":" + el.getAttribute("data-v"), skip: !!el.querySelector(".vempty") };
+    }).filter(function (x) { return x.text && !x.skip; });
+  }
+  function ttsToggle(key) {
+    if (!TTS.supported) { setPstat("Este navegador no puede leer en voz alta. Puedes leer el capítulo aquí mismo."); return; }
+    if (TTS.key === key && TTS.playing && !TTS.paused) {
+      try { window.speechSynthesis.pause(); } catch (e) {}
+      TTS.paused = true; setPstat("En pausa"); updatePlayerUI(); return;
+    }
+    if (TTS.key === key && TTS.paused) {
+      TTS.paused = false;
+      try { window.speechSynthesis.resume(); } catch (e) {}
+      /* iOS a veces no reanuda: si sigue en pausa, repetimos el versículo actual */
+      var idx = TTS.idx, tok = TTS.token;
+      setTimeout(function () {
+        if (TTS.key !== key || !TTS.playing || TTS.paused || tok !== TTS.token) return;
+        var syn = window.speechSynthesis;
+        if (syn.paused || !syn.speaking) { try { syn.cancel(); } catch (e) {} speakIndex(idx); }
+      }, 350);
+      setPstat("Continuando…"); updatePlayerUI(); return;
+    }
+    var items = collectItems(key);
+    if (!items.length) { setPstat("Espera a que cargue el capítulo y vuelve a tocar."); return; }
+    try { window.speechSynthesis.cancel(); } catch (e) {}
+    TTS.items = items; TTS.key = key; TTS.playing = true; TTS.paused = false; TTS.idx = 0;
+    TTS.voice = pickVoice();
+    var vs = [];
+    try { vs = window.speechSynthesis.getVoices() || []; } catch (e) {}
+    if (!TTS.voice && vs.length) setPstat("No encontré una voz en español en este teléfono; se usará la voz disponible.");
+    speakIndex(0);
+    updatePlayerUI();
+  }
+
+  /* ——— celebración ——— */
+  function celebrate() {
+    confettiBurst();
+    var layer = document.getElementById("confetti");
+    if (!layer || reduceMotion()) return;
+    var icons = ["🌸", "☕", "🕊️", "✨", "💗", "📖"];
+    for (var i = 0; i < 10; i++) {
+      var b = document.createElement("b");
+      b.textContent = icons[i % icons.length];
+      b.style.left = 4 + Math.random() * 90 + "%";
+      b.style.animationDelay = Math.random() * 0.5 + "s";
+      b.style.animationDuration = 1.8 + Math.random() * 1.2 + "s";
+      layer.appendChild(b);
+    }
+  }
+
+  /* ——— hoja de pasajes ——— */
+  var sheetCtx = { book: "jueces" };
+  function bgFor(label) { return "https://www.biblegateway.com/passage/?search=" + encodeURIComponent(label) + "&version=RVR1960"; }
+  function closeSheet() {
+    var s = $("#refsheet"), bg = $("#refsheet-bg");
+    document.body.classList.remove("sheet-open");
+    if (s) { s.classList.remove("on"); setTimeout(function () { if (s.parentNode && !s.classList.contains("on")) s.remove(); }, 340); }
+    if (bg) { bg.classList.remove("on"); setTimeout(function () { if (bg.parentNode) bg.remove(); }, 340); }
+  }
+  function partVersesHTML(p) {
+    var b = bibleCache[p.slug];
+    if (!b) return '<p class="muted">No se pudo cargar ' + esc(p.book) + ".</p>";
+    var h = "";
+    p.ranges.forEach(function (g) {
+      if (!g.v1) {
+        var vs = b.capitulos[g.ch - 1] || [];
+        h += '<div class="bib-chap-h">' + esc(p.book) + " " + g.ch + "</div>";
+        vs.forEach(function (t, i) { h += verseHTMLBib(p.slug, g.ch, i + 1, t); });
+        return;
+      }
+      var ch = g.ch, v = g.v1, guard = 0;
+      var lastCh = g.ch2 || g.ch;
+      if (g.ch === lastCh) h += "";
+      while (guard++ < 400) {
+        var vs2 = b.capitulos[ch - 1];
+        if (!vs2) break;
+        if (ch !== g.ch && v === 1) h += '<div class="bib-chap-h">' + esc(p.book) + " " + ch + "</div>";
+        h += verseHTMLBib(p.slug, ch, v, vs2[v - 1] || "");
+        if (ch === lastCh && v >= g.v2) break;
+        v++;
+        if (v > vs2.length) { ch++; v = 1; if (ch > lastCh) break; }
+      }
+    });
+    return h;
+  }
+  function openSheet(label, ctxBook) {
+    closeSheet();
+    var refs = findRefs(label, ctxBook || sheetCtx.book);
+    var parts = [];
+    refs.forEach(function (r) { r.parts.forEach(function (p) { parts.push(p); }); });
+    var bg = document.createElement("div");
+    bg.className = "refsheet-bg"; bg.id = "refsheet-bg";
+    bg.addEventListener("click", closeSheet);
+    var s = document.createElement("div");
+    s.className = "refsheet"; s.id = "refsheet";
+    s.setAttribute("role", "dialog"); s.setAttribute("aria-modal", "true"); s.setAttribute("aria-label", "Pasaje " + label);
+    var title = refs.length ? refs[0].label : label;
+    s.innerHTML = '<div class="grip"></div><div class="rs-h"><div><p class="kicker" style="margin:0">Pasaje</p><h3>' + esc(title) + "</h3>" +
+      '<span class="bib-label">Reina-Valera 1909 (dominio público)</span></div>' +
+      '<button type="button" class="rs-x" data-act="sheet-close" aria-label="Cerrar">×</button></div>' +
+      '<div class="rs-b"><p class="bib-loading">Abriendo el pasaje…</p></div>' +
+      '<div class="rs-f"><a href="' + esc(bgFor(title)) + '" target="_blank" rel="noopener">Ver en Bible Gateway (RVR1960) ↗</a></div>';
+    document.body.appendChild(bg); document.body.appendChild(s);
+    document.body.classList.add("sheet-open");
+    requestAnimationFrame(function () { bg.classList.add("on"); s.classList.add("on"); });
+    var body = $(".rs-b", s);
+    if (!parts.length) { body.innerHTML = '<p class="muted">No pude reconocer esta referencia.</p>'; return; }
+    var slugs = [];
+    parts.forEach(function (p) { if (slugs.indexOf(p.slug) === -1) slugs.push(p.slug); });
+    ensureBooks(slugs, function () {
+      if (!body.isConnected) return;
+      var h = '<div class="bib-text">';
+      parts.forEach(function (p, i) {
+        var multi = parts.length > 1 || parts.some(function (q) { return q.ranges.some(function (g) { return !g.v1; }); });
+        if (parts.length > 1 && p.ranges.some(function (g) { return !!g.v1; })) {
+          var lab = p.ranges.map(function (g) { return g.v1 ? g.ch + ":" + g.v1 + (g.v2 !== g.v1 || g.ch2 !== g.ch ? "–" + (g.ch2 !== g.ch ? g.ch2 + ":" : "") + g.v2 : "") : String(g.ch); }).join(", ");
+          h += '<div class="bib-chap-h">' + esc(p.book) + " " + esc(lab) + "</div>";
+        }
+        h += partVersesHTML(p);
+      });
+      body.innerHTML = h + "</div>";
+    });
+  }
+
+  /* ——— convertir referencias en botones ——— */
+  function currentCtxBook() {
+    var p = path();
+    var m;
+    if (p.indexOf("/libro/jueces") === 0) return "jueces";
+    if ((m = p.match(/^\/archivo\/(\d{4}-\d{2}-\d{2})/))) { var e = dailyByDate(m[1]); if (e) return bookSlugOf(e.book); }
+    if (p.indexOf("/hoy") === 0 || p === "/") { var info = entryForToday(); if (info.entry) return bookSlugOf(info.entry.book); }
+    return "jueces";
+  }
+  function refButton(label, cls) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "bref" + (cls ? " " + cls : "");
+    b.setAttribute("data-act", "bref");
+    b.setAttribute("data-label", label);
+    b.setAttribute("title", "Ver el pasaje aquí");
+    return b;
+  }
+  function linkifyRefs(root) {
+    if (!root) return;
+    var ctx = currentCtxBook();
+    sheetCtx.book = ctx;
+    /* enlaces antiguos a Bible Gateway → hoja dentro de la app */
+    $$('a[href*="biblegateway.com/passage"]', root).forEach(function (a) {
+      var href = a.getAttribute("href") || "";
+      var q = "";
+      try { q = new URL(href, location.href).searchParams.get("search") || ""; } catch (e) {}
+      q = q.replace(/\+/g, " ").trim();
+      if (!q) return;
+      var btn = refButton(q);
+      btn.className = a.className ? a.className + " bref" : "bref";
+      if (a.closest(".refs")) { btn.textContent = a.textContent; }
+      else btn.innerHTML = "📖 Ver " + esc(q) + " aquí";
+      a.parentNode.replaceChild(btn, a);
+    });
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+    var nodes = [];
+    var n;
+    while ((n = walker.nextNode())) {
+      var pe = n.parentElement;
+      if (!pe || !n.nodeValue || n.nodeValue.length < 3) continue;
+      if (pe.closest("textarea,script,style,button,a,input,.bib-reader,.refsheet,.bib-slide,.topbar,.bnav")) continue;
+      if (!/\d/.test(n.nodeValue)) continue;
+      nodes.push(n);
+    }
+    nodes.forEach(function (node) {
+      var text = node.nodeValue;
+      var refs = findRefs(text, ctx);
+      if (!refs.length) return;
+      var frag = document.createDocumentFragment();
+      var last = 0;
+      refs.forEach(function (r) {
+        if (r.end <= last) return;
+        if (r.start > last) frag.appendChild(document.createTextNode(text.slice(last, r.start)));
+        var b = refButton(text.slice(r.start, r.end));
+        b.textContent = text.slice(r.start, r.end);
+        frag.appendChild(b);
+        last = r.end;
+      });
+      if (last === 0) return;
+      if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+      node.parentNode.replaceChild(frag, node);
+    });
+  }
+
+  /* ——— Mi avance ——— */
+  var calMonth = null;
+  var calSel = null;
+  function monthLabel(ym) {
+    var p = ym.split("-").map(Number);
+    var s = new Date(p[0], p[1] - 1, 1).toLocaleDateString("es-MX", { month: "long", year: "numeric" }); s = s.charAt(0).toUpperCase() + s.slice(1);
+    return s;
+  }
+  function shiftMonth(ym, n) {
+    var p = ym.split("-").map(Number);
+    var d = new Date(Date.UTC(p[0], p[1] - 1 + n, 1));
+    return d.toISOString().slice(0, 7);
+  }
+  function calendarHTML() {
+    if (!calMonth) calMonth = todayMX().slice(0, 7);
+    var p = calMonth.split("-").map(Number);
+    var first = new Date(p[0], p[1] - 1, 1);
+    var startDow = (first.getDay() + 6) % 7; /* lunes */
+    var dim = new Date(p[0], p[1], 0).getDate();
+    var today = todayMX();
+    var h = '<div class="cal"><div class="cal-h"><button type="button" data-act="cal-prev" aria-label="Mes anterior">‹</button><h3>' + esc(monthLabel(calMonth)) + '</h3><button type="button" data-act="cal-next" aria-label="Mes siguiente">›</button></div>';
+    h += '<div class="cal-grid">';
+    ["L", "M", "M", "J", "V", "S", "D"].forEach(function (w) { h += '<div class="wd">' + w + "</div>"; });
+    for (var i = 0; i < startDow; i++) h += '<div class="cal-day empty"></div>';
+    for (var d = 1; d <= dim; d++) {
+      var iso = calMonth + "-" + (d < 10 ? "0" + d : d);
+      var e = dailyByDate(iso);
+      var cls = "cal-day" + (e ? " has " + (isReadDate(iso) ? "read" : "pend") : "") + (iso === today ? " today" : "") + (iso === calSel ? " sel" : "");
+      if (e) {
+        h += '<button type="button" class="' + cls + '" data-act="cal-day" data-date="' + iso + '" aria-label="' + esc(formatFecha(iso) + ", " + e.book + " " + chsOf(e).join(", ") + (isReadDate(iso) ? ", leído" : ", pendiente")) + '"><span>' + d + '</span><span class="st">' + (isReadDate(iso) ? "✅" : "⭕") + "</span></button>";
+      } else {
+        h += '<div class="' + cls + '"><span>' + d + "</span></div>";
+      }
+    }
+    h += "</div>";
+    h += '<div class="cal-legend"><span>✅ Leído</span><span>⭕ Pendiente</span><span>▢ Sin devocional</span></div>';
+    if (calSel) {
+      var se = dailyByDate(calSel);
+      if (se) {
+        var rd = isReadDate(calSel);
+        var href = calSel === ((entryForToday().entry || {}).date) ? "#/hoy/completo" : "#/archivo/" + calSel;
+        h += '<div class="day-panel"><p class="kicker" style="margin:0">' + esc(formatFecha(calSel)) + "</p><b>" + esc(se.book + " " + chsOf(se).join(", ")) + "</b><p style='margin:.2em 0'>" + esc(se.title) + "</p>";
+        h += "<p style='margin:.2em 0'>" + (rd ? "✅ Leído" : "⭕ Pendiente") + (AV.llevo[calSel] ? " · 💗 «" + esc(AV.llevo[calSel]) + "»" : "") + "</p>";
+        h += '<div class="actions"><a class="btn btn-pri" href="' + href + '">Abrir devocional</a>';
+        h += '<button type="button" class="btn ' + (rd ? "" : "btn-gold") + '" data-act="av-toggle" data-date="' + calSel + '">' + (rd ? "Marcar como no leído" : "Marcar como leído ✅") + "</button></div></div>";
+      }
+    } else {
+      h += '<p class="muted" style="font-size:.88rem;margin:8px 2px 0">Toca un día con devocional para abrirlo o cambiar si lo leíste.</p>';
+    }
+    return h + "</div>";
+  }
+  function statsHTML(st, compact) {
+    var pct = (st.chapters / 1189) * 100;
+    var h = '<div class="av-stats"><div class="av-stat"><b>' + st.streak + "</b><span>🔥 racha</span></div>" +
+      '<div class="av-stat"><b>' + st.chapters + "</b><span>capítulos leídos</span></div>" +
+      '<div class="av-stat"><b>' + st.planRead + "/" + st.plan + "</b><span>devocionales</span></div></div>";
+    h += '<div class="av-line"><span>Toda la Biblia</span><span>' + st.chapters + " de 1,189 capítulos · " + (pct < 1 && pct > 0 ? pct.toFixed(1) : Math.round(pct)) + "%</span></div>";
+    h += '<div class="av-bar" aria-label="Avance en toda la Biblia"><i style="width:' + Math.max(pct, st.chapters ? 1.5 : 0) + '%"></i></div>';
+    return h;
+  }
+  function widgetHTML() {
+    if (!dailiesReady) return "";
+    var st = progressStats();
+    var recent = DAILIES.filter(function (d) { return d.date <= todayMX(); }).sort(function (a, b) { return b.date.localeCompare(a.date); }).slice(0, 7).reverse();
+    var h = '<a class="av-widget" href="#/avance" aria-label="Ver mi avance"><span class="tape blue"></span>';
+    h += '<div class="av-top"><h3>📅 Mi avance</h3><span class="hand" style="margin-left:auto;font-size:1.2rem;color:var(--rosa2)">ver calendario →</span></div>';
+    h += statsHTML(st, true);
+    h += '<div class="dots-row">';
+    recent.forEach(function (d) {
+      h += '<span class="dot-day"><b>' + (isReadDate(d.date) ? "✅" : "⭕") + "</b>" + esc(formatCorta(d.date)) + "</span>";
+    });
+    h += "</div></a>";
+    return h;
+  }
+  function renderAvance() {
+    syncLegacy();
+    var st = progressStats();
+    var html = topbar({ back: "#/hoy", title: "Mi avance", sub: "Tu camino por la Biblia" });
+    html += '<div class="pad fade">';
+    html += '<p class="date-hand">' + esc(formatFecha(todayMX())) + "</p>";
+    html += '<section class="torn" style="margin-bottom:14px"><div class="kicker">Resumen</div>' + statsHTML(st) +
+      '<p class="muted" style="font-size:.88rem;margin-top:8px">La racha cuenta devocionales seguidos marcados como leídos' + (st.best ? " · tu mejor racha: " + st.best : "") + ".</p></section>";
+    html += '<div class="section-h"><h3>Calendario</h3></div>';
+    html += calendarHTML();
+    html += '<div class="section-h"><h3>Libros del plan</h3></div><section class="torn">';
+    st.books.forEach(function (b) {
+      var pct = Math.round((b.read / b.caps) * 100);
+      html += '<div class="bk-row"><div class="av-line"><span><b>' + esc(b.name) + "</b>" + (b.done ? " 🏅" : "") + "</span><span>" + b.read + " / " + b.caps + " capítulos</span></div>" +
+        '<div class="bar" aria-label="Progreso de ' + esc(b.name) + '"><i style="width:' + pct + '%"></i></div></div>';
+    });
+    html += "</section>";
+    html += '<div class="section-h"><h3>Libros completados</h3></div><div class="badges">';
+    var shown = st.books.filter(function (b) { return b.done; });
+    if (!shown.length) html += '<div class="badge-bk lock"><span class="ic">🌱</span><b>Aún ninguno</b><small>Termina un libro y gana su estampa</small></div>';
+    shown.forEach(function (b, i) {
+      html += '<div class="badge-bk"><span class="ic">' + ["🏅", "🌸", "☕", "🕊️"][i % 4] + "</span><b>" + esc(b.name) + "</b><small>" + b.caps + " capítulos · completo</small></div>";
+    });
+    st.books.filter(function (b) { return !b.done; }).forEach(function (b) {
+      html += '<div class="badge-bk lock"><span class="ic">📖</span><b>' + esc(b.name) + "</b><small>faltan " + (b.caps - b.read) + "</small></div>";
+    });
+    html += "</div>";
+    var llevo = Object.keys(AV.llevo).filter(function (k) { return AV.llevo[k]; }).sort().reverse();
+    if (llevo.length) {
+      html += '<div class="section-h"><h3>Lo que me llevo</h3></div><section class="torn">';
+      llevo.forEach(function (k) {
+        var e = dailyByDate(k);
+        html += '<p style="margin:.3em 0"><span class="hand" style="color:var(--rosa2)">' + esc(formatCorta(k)) + (e ? " · " + esc(e.book + " " + chsOf(e).join(", ")) : "") + "</span><br>💗 " + esc(AV.llevo[k]) + "</p>";
+      });
+      html += "</section>";
+    }
+    html += '<div class="section-h"><h3>Guardar mi avance</h3></div><section class="torn io-box">';
+    html += '<p class="muted" style="font-size:.92rem">Tu avance se guarda solo en este teléfono o navegador. Si cambias de teléfono, exporta un código y pégalo en el nuevo.</p>';
+    html += '<div class="actions"><button type="button" class="btn btn-pri" data-act="av-copy">Copiar código</button><button type="button" class="btn" data-act="av-download">Descargar archivo</button></div>';
+    html += '<label for="av-import" style="display:block;margin-top:10px;font-weight:700">Importar avance</label><textarea id="av-import" placeholder="Pega aquí tu código de avance"></textarea>';
+    html += '<div class="actions"><button type="button" class="btn btn-gold" data-act="av-import">Importar</button><label class="btn" style="cursor:pointer">Elegir archivo<input type="file" id="av-file" accept="application/json,.json" hidden></label></div>';
+    html += '<p class="saved" id="av-io-msg" aria-live="polite"></p></section>';
+    html += "</div>";
+    return html;
+  }
+  function exportObj() {
+    syncLegacy();
+    return { app: "devocionales", v: 1, exportado: new Date().toISOString(), avance: AV, leidosAntiguos: S.readDailies || {}, capitulosAntiguos: S.readChapters || {} };
+  }
+  function ioMsg(t) { var el = $("#av-io-msg"); if (el) el.textContent = t; }
+  function importAvance(text) {
+    try {
+      var o = JSON.parse(text);
+      var a = o && o.avance ? o.avance : o;
+      if (!a || typeof a !== "object" || (!a.leidos && !o.leidosAntiguos)) throw new Error("formato");
+      var n = 0;
+      Object.keys(a.leidos || {}).forEach(function (k) { if (/^\d{4}-\d{2}-\d{2}$/.test(k)) { AV.leidos[k] = a.leidos[k]; n++; } });
+      Object.keys(a.llevo || {}).forEach(function (k) { if (typeof a.llevo[k] === "string") AV.llevo[k] = a.llevo[k].slice(0, 180); });
+      Object.keys(o.leidosAntiguos || {}).forEach(function (k) { if (!S.readDailies[k]) S.readDailies[k] = o.leidosAntiguos[k]; });
+      Object.keys(o.capitulosAntiguos || {}).forEach(function (k) { if (!S.readChapters[k]) S.readChapters[k] = o.capitulosAntiguos[k]; });
+      if (a.vel) AV.vel = Number(a.vel) || 1;
+      saveAvance(); save(); syncLegacy();
+      render();
+      ioMsg("Avance importado ✅ (" + n + " días)");
+    } catch (e) { ioMsg("No pude leer ese código. Revisa que lo hayas copiado completo."); }
+  }
+
+  /* ——— presentación ——— */
+  function splitVersesForSlides(slug, ch) {
+    var b = bibleCache[slug];
+    if (!b || !b.capitulos[ch - 1]) return null;
+    var vs = b.capitulos[ch - 1];
+    var groups = [], cur = [], len = 0;
+    vs.forEach(function (t, i) {
+      var L = (t || "").length + 8;
+      if (cur.length && (len + L > 620 || cur.length >= 9)) { groups.push(cur); cur = []; len = 0; }
+      cur.push({ v: i + 1, t: t }); len += L;
+    });
+    if (cur.length) groups.push(cur);
+    return groups;
+  }
+  function chapterSlides(book, chapters, key, photo) {
+    var slug = bookSlugOf(book);
+    var out = [];
+    chapters.forEach(function (ch) {
+      var groups = splitVersesForSlides(slug, ch);
+      if (!groups) {
+        out.push({ type: "bib", kicker: "Lee el capítulo", book: book, slug: slug, ch: ch, key: key, photo: photo, loading: true, part: "" });
+        return;
+      }
+      groups.forEach(function (g, i) {
+        out.push({ type: "bib", kicker: "Paso 1 · Lee o escucha", book: book, slug: slug, ch: ch, key: key, photo: photo, verses: g,
+          part: groups.length > 1 ? (i + 1) + "/" + groups.length : "", first: i === 0 });
+      });
+    });
+    return out;
+  }
+  function bibSlideHTML(sl) {
+    var h = '<div class="s-body"><div class="bib-slide" data-reader="' + esc(sl.key) + '" data-book="' + esc(sl.slug) + '" data-chs="' + sl.ch + '">';
+    h += '<p class="kicker">' + esc(sl.kicker) + (sl.part ? ' <span class="chunk-tag">' + esc(sl.part) + "</span>" : "") + "</p>";
+    h += "<h2>" + esc(sl.book + " " + sl.ch) + (sl.part && !sl.first ? " <small style='font-size:.6em'>(sigue)</small>" : "") + "</h2>";
+    h += '<div><span class="bib-label">Texto completo: Reina-Valera 1909 (dominio público)</span></div>';
+    if (sl.first || sl.loading) h += playerHTML(sl.key);
+    if (sl.loading) {
+      h += '<div data-bib-body>' + (bibleCache[sl.slug] ? "" : '<p class="bib-loading">Abriendo el capítulo…</p>') + "</div>";
+    } else {
+      h += '<div class="bib-text" data-bib-body>' + sl.verses.map(function (x) { return verseHTMLBib(sl.slug, sl.ch, x.v, x.t); }).join("") + "</div>";
+    }
+    h += "</div></div>";
+    return h;
+  }
+
   function boot() {
     var tray = document.getElementById("tray");
     if (tray && !tray.childNodes.length) {
       tray.innerHTML = Object.keys(STICKERS).map(stickerBtn).join("");
     }
     document.body.addEventListener("click", onClick);
+    document.body.addEventListener("input", function (e) {
+      var t = e.target;
+      if (t && t.matches && t.matches("input[data-llevo]")) {
+        var k = t.getAttribute("data-llevo");
+        AV.llevo[k] = t.value;
+        saveAvance();
+        $$('[data-llevo-saved="' + k + '"]').forEach(function (s) { s.textContent = "Guardado"; });
+      }
+    });
+    document.body.addEventListener("change", function (e) {
+      if (e.target && e.target.id === "av-file" && e.target.files && e.target.files[0]) {
+        var f = e.target.files[0];
+        var rd = new FileReader();
+        rd.onload = function () { importAvance(String(rd.result || "")); };
+        rd.readAsText(f);
+      }
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && $("#refsheet")) closeSheet(); });
+    window.addEventListener("pagehide", function () { try { ttsStop(true); } catch (e) {} });
     window.addEventListener("hashchange", function (ev) {
+      try { ttsStop(true); } catch (eT) {}
+      try { closeSheet(); } catch (eS) {}
       var oldH = ev.oldURL ? ev.oldURL.split("#")[1] || "" : "";
       var newH = location.hash.replace(/^#/, "");
       var om = oldH.match(/c\/(\d+)/), nm = newH.match(/c\/(\d+)/);
