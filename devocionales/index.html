@@ -15,7 +15,7 @@
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3QgZmlsbD0iIzVDM0EyMSIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOCIvPjxwYXRoIGZpbGw9IiNGOEU2QTAiIGQ9Ik04IDdoMTZ2MThIOHoiLz48cGF0aCBmaWxsPSIjNUMzQTIxIiBkPSJNMTUuNSA3aDF2MThoLTF6Ii8+PHBhdGggZmlsbD0iI0U4QTBCRiIgZD0iTTEwIDEyaDV2MS41aC01ek0xMCAxNmg1djEuNWgtNXoiLz48L3N2Zz4=">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,500;1,9..144,600&family=Noto+Serif+Hebrew:wght@400;600;700&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
 <style>
 /* Devocionales v2 — collage Pinterest + modo presentación */
 :root{
@@ -1363,6 +1363,83 @@ body.presenting{background:#493021}
 #app a.book.has-devo .book-bar{margin:0;height:9px;border-radius:0;background:#eee;border-left:6px solid #fffaf0;border-right:6px solid #fffaf0}
 #app a.book.has-devo .book-tag{font-size:.73rem;border-radius:0;background:#fffaf0;flex:1}
 
+/* ——— Palabras difíciles (Strong) ——— */
+.palabras{position:relative;margin:22px 0 18px;padding:22px 12px 16px;background:#f3e3c8 var(--img);border-radius:4px;box-shadow:0 0 0 5px #c9a77e,var(--shadow);overflow:visible}
+.palabras:before{content:"";position:absolute;left:-11px;top:18px;bottom:18px;width:22px;background:var(--spiral,none) left top/22px 28px repeat-y;pointer-events:none;z-index:3}
+.palabras>.tape{top:-12px}
+.pal-head{padding:0 4px 4px 12px}
+.pal-head h2{font-size:1.7rem;color:var(--cafe);margin-bottom:.2em}
+.pal-head p{font-size:.95rem;color:#4a3526;margin:0 0 6px}
+.pal-list{display:flex;flex-direction:column;gap:18px;margin-top:10px}
+.pal-card{position:relative;background:#fffdf7;border-radius:3px;padding:22px 14px 14px;box-shadow:0 5px 14px rgba(62,38,18,.2);border-top:1px solid #efe3cf;
+  background-image:repeating-linear-gradient(transparent 0 31px,rgba(91,158,190,.16) 31px 32px);background-position:0 58px}
+.pal-card:nth-child(odd){transform:rotate(-.6deg)}
+.pal-card:nth-child(even){transform:rotate(.6deg)}
+.pal-card.flash{animation:palFlash 1.6s ease}
+@keyframes palFlash{0%,100%{box-shadow:0 5px 14px rgba(62,38,18,.2)}30%{box-shadow:0 0 0 4px var(--rosa),0 5px 14px rgba(62,38,18,.2)}}
+.pal-card.in-sheet .pal-word,.pal-card.in-sheet>.pal-ref{display:none}
+.slide .pal-slide .pal-card + .pal-card{margin-top:18px}
+.slide .pal-slide .pal-card{border:1px solid #efe3cf}
+.pal-card.in-sheet{padding-top:14px}
+.pal-tape{position:absolute;top:-11px;left:50%;width:92px;height:24px;margin-left:-46px;background:rgba(232,160,191,.72);transform:rotate(-3deg);box-shadow:0 1px 2px rgba(0,0,0,.08);
+  background-image:linear-gradient(90deg,rgba(255,255,255,.35) 0 6px,transparent 6px 12px)}
+.pal-card:nth-child(3n+2) .pal-tape{background-color:rgba(168,212,230,.78);transform:rotate(2.5deg)}
+.pal-card:nth-child(3n) .pal-tape{background-color:rgba(248,230,160,.85);transform:rotate(-1.5deg)}
+.pal-num{position:absolute;top:8px;right:10px;font-family:var(--fh);font-size:1.15rem;color:var(--rosa2)}
+.pal-word{font-family:var(--fd);font-weight:700;font-size:1.55rem;line-height:1.15;color:#3b261d;margin:2px 0 2px;padding-right:28px;overflow-wrap:anywhere}
+.pal-ref{margin:0 0 8px;font-size:.9rem}
+.pal-orig{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:6px 0 10px;padding:8px 10px;background:rgba(255,250,240,.86);border:1px dashed #d9bf9c;border-radius:8px}
+.pal-script{font-family:"Noto Serif Hebrew","Noto Serif","SBL Hebrew","Times New Roman",serif;font-size:2.05rem;line-height:1.5;color:#2c211b;unicode-bidi:isolate}
+.pal-script.he{direction:rtl;text-align:right}
+.pal-script.gr{direction:ltr;font-family:"Noto Serif","Times New Roman",serif}
+.pal-tr{display:flex;flex-direction:column;gap:3px;min-width:0}
+.pal-xlit{font-family:var(--fh);font-size:1.45rem;line-height:1;color:var(--cafe)}
+.pal-lang{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cafe2);font-weight:700}
+.strong-chip{display:inline-flex;align-items:center;gap:4px;padding:5px 11px;border-radius:999px;background:var(--cafe);color:#fff8ec;font-weight:800;font-size:.86rem;letter-spacing:.03em;box-shadow:0 2px 0 #3b261d;line-height:1.2}
+.strong-chip:active{transform:translateY(1px)}
+.strong-chip small{font-weight:600;opacity:.85;font-size:.72rem}
+.pal-row{margin:8px 0 0;font-size:1.02rem;line-height:1.5;color:#2c211b}
+.pal-row b.lab,.pal-lab{display:block;font-family:var(--fu);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--rosa2);margin-bottom:1px}
+.pal-lit{font-weight:600}
+.pal-raiz{font-size:.98rem}
+.pal-raiz .heb{font-family:"Noto Serif Hebrew","Noto Serif",serif;font-size:1.3rem;direction:rtl;unicode-bidi:isolate}
+.pal-otros{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.pal-otros .bref,.pal-chip{display:inline-block;padding:4px 10px;border-radius:999px;background:var(--celeste);color:#23485c;font-weight:700;font-size:.88rem;border:1px solid #b9dcea;text-decoration:none}
+.pal-vine{margin-top:10px;padding:8px 10px;background:#fdf3cf;border-left:4px solid var(--ama2);border-radius:4px;font-size:.98rem}
+.pal-foot{margin:14px 4px 0 12px;font-size:.78rem;color:#5a4332;line-height:1.4}
+.pal-foot button{text-decoration:underline;color:var(--azul2);font-weight:700}
+/* palabra marcada dentro del capítulo */
+.pal-hit{display:inline;padding:0 1px;margin:0;border:0;background:linear-gradient(transparent 62%,rgba(232,160,191,.45) 62%);color:inherit;font:inherit;line-height:inherit;
+  text-decoration:underline dotted var(--rosa2) 2px;text-underline-offset:4px;cursor:pointer;border-radius:3px;text-align:inherit}
+.pal-hit:focus-visible,.strong-chip:focus-visible{outline:3px solid var(--azul2);outline-offset:2px}
+.pal-mark{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:24px;margin:0 4px 0 0;padding:0 4px;border-radius:999px;background:var(--rosita);font-size:.8rem;vertical-align:.3em;box-shadow:0 1px 0 #d79ab3}
+.bv .vn + .pal-mark{margin-left:-2px}
+/* hoja de estudio / Strong */
+.studysheet .rs-b{padding-bottom:22px}
+.studysheet .pal-card{transform:none;box-shadow:none;border:1px solid #efe3cf}
+.studysheet .pal-card .pal-tape{display:none}
+.strong-card{background:#fffdf7;border-radius:4px;padding:14px 14px 12px;border:1px solid #efe3cf}
+.strong-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.strong-lemma{font-family:"Noto Serif Hebrew","Noto Serif",serif;font-size:2.6rem;line-height:1.45;color:#2c211b;unicode-bidi:isolate}
+.strong-lemma.he{direction:rtl}
+.strong-lemma.gr{font-family:"Noto Serif",serif}
+.strong-meta{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:10px 0 0;font-size:.98rem}
+.strong-meta dt{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--rosa2);align-self:center}
+.strong-meta dd{margin:0}
+.strong-en{margin-top:10px;border-top:1px dashed #d9bf9c;padding-top:8px}
+.strong-en summary{cursor:pointer;font-weight:700;color:var(--cafe)}
+.strong-en p{font-size:.95rem;margin:6px 0 0}
+.strong-uses{margin-top:12px}
+.strong-src{margin-top:12px;font-size:.76rem;color:#5a4332;line-height:1.4}
+.strong-nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+/* presentación */
+.slide .pal-slide .pal-card{transform:none;margin-top:10px;background-color:#fffdf7}
+.slide .pal-slide .pal-word{font-size:1.45rem}
+.slide .pal-slide .pal-script{font-size:1.9rem}
+.slide .pal-slide .pal-row{font-size:1rem}
+.slide.pal-s .s-body{width:100%}
+@media (max-width:380px){.palabras{padding-left:10px;padding-right:8px}.pal-card{padding-left:11px;padding-right:11px}.pal-script{font-size:1.85rem}}
+
 </style>
 </head>
 <body>
@@ -2066,6 +2143,7 @@ body.presenting{background:#493021}
     var exH = extrasFor(e.book, chsOf(e)[0], e);
     html += chapterTabs("#/hoy/completo", tab, exH);
     if (tab === "lectura") html += readerHTML(e);
+    if (tab === "lectura") html += palabrasSectionHTML(e);
     html += '<div id="ctab-panel">' + tabPanel(tab, exH, tab === "lectura" ? contentSections(d, { where: "hoy " + e.date, noteId: "daily-" + e.date, n: d.n }) : "") + "</div>";
     if (tab === "lectura") html += doneCardHTML(e);
     var cs = chsOf(e);
@@ -2093,6 +2171,7 @@ body.presenting{background:#493021}
       var exA = extrasFor(e.book, chsOf(e)[0], e);
       html += chapterTabs("#/archivo/" + date, tab, exA);
       if (tab === "lectura") html += readerHTML(e);
+      if (tab === "lectura") html += palabrasSectionHTML(e);
       html += '<div id="ctab-panel">' + tabPanel(tab, exA, tab === "lectura" ? contentSections(d, { where: "archivo " + date, noteId: "daily-" + date, n: d.n }) : "") + "</div>";
       if (tab === "lectura") html += doneCardHTML(e);
       html += "</div>";
@@ -2204,6 +2283,7 @@ body.presenting{background:#493021}
     html += chapterTabs("#/libro/jueces/c/" + n, tab, exC);
     var dch = dailyFor("Jueces", n);
     if (tab === "lectura") html += readerHTML(dch || { book: "Jueces", chapters: [n], date: "" });
+    if (tab === "lectura" && dch) html += palabrasSectionHTML(dch);
     html += '<div id="ctab-panel">' + tabPanel(tab, exC, tab === "lectura" ? contentSections(c, { where: "Jueces " + n, noteId: "jueces-" + n, n: n }) : "") + "</div>";
     if (tab === "lectura" && dch) html += doneCardHTML(dch);
     if (c.quiz && c.quiz.length) html += '<div class="actions"><a class="btn btn-azul" href="#/libro/jueces/c/' + n + '/quiz">Repaso del capítulo</a></div>';
@@ -2951,6 +3031,7 @@ body.presenting{background:#493021}
     if (meta.bookForChapters) {
       chapterSlides(meta.bookForChapters, meta.chaptersForSlides || [d.n], meta.readKey || "", ph).forEach(function (x) { s.push(x); });
     }
+    if (meta.palabrasEntry) palabraSlides(meta.palabrasEntry, ph).forEach(function (x) { s.push(x); });
     if (d.aviso) pushText(s, { type: "text", kicker: "Aviso pastoral", title: "Antes de seguir", photo: ph, icon: "", paper: true, aviso: true }, d.aviso);
     pushText(s, { type: "text", kicker: "Contexto histórico", title: "El escenario", photo: ph, icon: "🗺️", paper: true }, d.contexto);
     if (ex.lugares.length) s.push({ type: "map", kicker: "Dónde pasó", title: "El mapa del capítulo", lugares: ex.lugares, photo: ph });
@@ -3046,6 +3127,9 @@ body.presenting{background:#493021}
     } else if (sl.type === "bib") {
       h = h.replace('class="slide', 'class="slide bib-s');
       h += bibSlideHTML(sl);
+    } else if (sl.type === "palabras") {
+      h = h.replace('class="slide', 'class="slide pal-s');
+      h += palSlideHTML(sl);
     } else if (sl.type === "yalolei") {
       var ye = sl.entry;
       var yd = isReadDate(sl.date);
@@ -3475,6 +3559,7 @@ body.presenting{background:#493021}
           photo: photoName(d.n || 1),
           markDaily: info.entry.date,
           bookForChapters: info.entry.book, chaptersForSlides: chsOf(info.entry), readKey: info.entry.date,
+          palabrasEntry: info.entry,
           ex: extrasFor(info.entry.book, chsOf(info.entry)[0], info.entry),
           quiz: slugBook(info.entry.book) === "jueces" ? d.n : null,
           next: nxt,
@@ -3491,7 +3576,7 @@ body.presenting{background:#493021}
         html = renderDeck(slidesFrom(d2, {
           kicker: e.book + " " + chsOf(e).join(", "), photo: photoName(d2.n || 1),
           markDaily: e.date, back: "#/archivo/" + e.date, ex: extrasFor(e.book, chsOf(e)[0], e),
-          bookForChapters: e.book, chaptersForSlides: chsOf(e), readKey: e.date
+          bookForChapters: e.book, chaptersForSlides: chsOf(e), readKey: e.date, palabrasEntry: e
         }), { back: "#/archivo/" + e.date });
         isPresent = true;
       } else html = renderArchivo(m[1]);
@@ -3541,6 +3626,7 @@ body.presenting{background:#493021}
     try { linkifyRefs($("#app")); } catch (eL) {}
     afterRender(isPresent);
     try { fillReaders(); observeEnds(); updatePlayerUI(); } catch (eR) { console.error(eR); }
+    try { PAL_INDEX = null; markPalabrasIn(document); } catch (eP) { console.error(eP); }
     techAfterRender(isPresent);
     if (isPresent) ensurePresentationChapters();
     pageTurnClass = "";
@@ -3579,8 +3665,10 @@ body.presenting{background:#493021}
     if (!t) return;
     var act = t.getAttribute("data-act");
     if (techClick(e)) { e.preventDefault(); return; }
+    if (palClick(t)) { e.preventDefault(); return; }
     if (act === "bref") {
       e.preventDefault();
+      if ($("#studysheet")) closeStudy(true);
       openSheet(t.getAttribute("data-label") || t.textContent, t.getAttribute("data-book") || sheetCtx.book);
       return;
     } else if (act === "sheet-close") { closeSheet(); return; }
@@ -4087,9 +4175,10 @@ function findRefs(text, ctxBook) {
       var chs = sec.getAttribute("data-chs").split(",").map(Number);
       var body = $("[data-bib-body]", sec);
       if (!body) return;
-      if (bibleCache[slug]) { if (body.querySelector(".bib-loading")) body.innerHTML = chapterTextHTML(slug, chs); return; }
+      if (bibleCache[slug]) { if (body.querySelector(".bib-loading")) { body.innerHTML = chapterTextHTML(slug, chs); try { markPalabrasIn(sec); } catch (ePM) {} } return; }
       loadBook(slug).then(function () {
         if (body.isConnected) body.innerHTML = chapterTextHTML(slug, chs);
+        try { markPalabrasIn(sec); } catch (ePM) {}
         observeEnds();
         try { tryResume(); } catch (eTR) {}
       }).catch(function () {
@@ -4309,6 +4398,356 @@ function findRefs(text, ctxBook) {
     }
   }
 
+
+  /* ——— Palabras difíciles: estudios de palabras (Strong) ——— */
+  var STRONG = { hebreo: null, griego: null, pend: {} };
+  var PAL_INDEX = null;
+  function palNorm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+  function palEntries() {
+    if (PAL_INDEX) return PAL_INDEX;
+    PAL_INDEX = [];
+    DAILIES.forEach(function (d) {
+      if (!d || !Array.isArray(d.palabras) || !d.palabras.length) return;
+      var slug = bookSlugOf(d.book);
+      d.palabras.forEach(function (p, i) {
+        if (!p || !p.palabra) return;
+        var ref = String(p.referencia || "");
+        var m = ref.match(/(\d+):(\d+)/);
+        var ch = m ? Number(m[1]) : (chsOf(d)[0] || 0);
+        var v = m ? Number(m[2]) : 0;
+        if (m && chsOf(d).length > 1 && chsOf(d).indexOf(ch) === -1) { /* referencia a otro capítulo: se respeta */ }
+        PAL_INDEX.push({ date: d.date, i: i, p: p, slug: slug, ch: ch, v: v, book: d.book });
+      });
+    });
+    return PAL_INDEX;
+  }
+  function palForChapter(slug, ch) {
+    return palEntries().filter(function (x) { return x.slug === slug && x.ch === Number(ch); });
+  }
+  function palForDaily(entry) {
+    if (!entry) return [];
+    var slug = bookSlugOf(entry.book), chs = chsOf(entry);
+    return palEntries().filter(function (x) { return x.date === entry.date || (x.slug === slug && chs.indexOf(x.ch) !== -1 && x.date === entry.date); });
+  }
+  function palFind(date, i) {
+    var hit = null;
+    palEntries().forEach(function (x) { if (x.date === date && x.i === Number(i)) hit = x; });
+    return hit;
+  }
+  function palLangClass(p) {
+    var id = palNorm(p.idioma || "");
+    if (id.indexOf("grieg") === 0 || /^G/i.test(p.strong || "")) return "gr";
+    return "he";
+  }
+  function strongChip(num, date, i, label) {
+    if (!num) return "";
+    return '<button type="button" class="strong-chip" data-act="strong" data-strong="' + esc(num) + '"' +
+      (date ? ' data-date="' + esc(date) + '" data-i="' + i + '"' : "") + ' aria-label="Ver la ficha de Strong ' + esc(num) + '">' +
+      esc(num) + (label ? " <small>" + esc(label) + "</small>" : "") + "</button>";
+  }
+  function palCardHTML(x, opts) {
+    opts = opts || {};
+    var p = x.p, lc = palLangClass(p);
+    var langName = lc === "gr" ? "griego" : (palNorm(p.idioma).indexOf("aram") === 0 ? "arameo" : "hebreo");
+    var h = '<article class="pal-card' + (opts.sheet ? " in-sheet" : "") + '" id="pal-' + esc(x.date) + "-" + x.i + '" data-pal-card="' + esc(x.date) + "|" + x.i + '">';
+    h += '<span class="pal-tape" aria-hidden="true"></span>';
+    if (!opts.sheet) h += '<span class="pal-num" aria-hidden="true">n.º ' + (x.i + 1) + "</span>";
+    h += '<h3 class="pal-word">' + esc(p.palabra) + "</h3>";
+    if (p.referencia) h += '<p class="pal-ref"><button type="button" class="bref" data-act="bref" data-label="' + esc(p.referencia) + '">' + esc(p.referencia) + "</button></p>";
+    if (p.original || p.transliteracion || p.strong) {
+      h += '<div class="pal-orig">';
+      if (p.original) h += '<span class="pal-script ' + lc + '" lang="' + (lc === "gr" ? "el" : "he") + '"' + (lc === "he" ? ' dir="rtl"' : ' dir="ltr"') + ">" + esc(p.original) + "</span>";
+      h += '<span class="pal-tr">';
+      if (p.transliteracion) h += '<span class="pal-xlit">' + esc(p.transliteracion) + "</span>";
+      h += '<span class="pal-lang">' + esc(langName) + "</span></span>";
+      h += strongChip(p.strong, x.date, x.i, "Strong");
+      h += "</div>";
+    }
+    if (p.raiz) h += '<p class="pal-row pal-raiz"><b class="lab">Raíz</b>' + palRaizHTML(p.raiz, lc) + "</p>";
+    if (p.significado_literal) h += '<p class="pal-row pal-lit"><b class="lab">Significado literal</b>' + esc(p.significado_literal) + "</p>";
+    if (p.explicacion) h += '<p class="pal-row"><b class="lab">Para entenderlo</b>' + esc(p.explicacion) + "</p>";
+    if (p.nota_vine) h += '<div class="pal-vine"><b class="lab">Vine</b>' + esc(p.nota_vine) + "</div>";
+    var otros = Array.isArray(p.en_otros_textos) ? p.en_otros_textos.filter(Boolean) : [];
+    if (otros.length) {
+      h += '<div class="pal-row"><b class="lab">También aparece en</b><div class="pal-otros">';
+      otros.forEach(function (r) { h += '<button type="button" class="bref pal-chip" data-act="bref" data-label="' + esc(r) + '">' + esc(r) + "</button>"; });
+      h += "</div></div>";
+    }
+    return h + "</article>";
+  }
+  function palRaizHTML(raiz, lc) {
+    /* pone la parte en escritura original con su fuente */
+    return esc(raiz).replace(/([\u0590-\u05FF\uFB1D-\uFB4F][\u0590-\u05FF\uFB1D-\uFB4F\s\u05BE\-]*[\u0590-\u05FF\uFB1D-\uFB4F]|[\u0590-\u05FF])|([\u0370-\u03FF\u1F00-\u1FFF][\u0370-\u03FF\u1F00-\u1FFF\s]*)/g, function (m, he, gr) {
+      if (he) return '<span class="heb" lang="he" dir="rtl">' + he + "</span>";
+      return '<span lang="el" style="font-family:\'Noto Serif\',serif">' + gr + "</span>";
+    });
+  }
+  function palabrasSectionHTML(entry) {
+    var list = palForDaily(entry);
+    if (!list.length) return "";
+    var h = '<section class="palabras reveal" id="palabras" aria-label="Palabras difíciles">';
+    h += '<span class="tape pink tape-l"></span><span class="tape blue tape-r"></span>';
+    h += '<div class="pal-head"><p class="kicker">Estudio de palabras · Strong</p><h2>🔎 Palabras difíciles</h2>';
+    h += "<p>Palabras y frases de este capítulo que hoy cuestan entender. Toca el número <b>Strong</b> para ver la ficha del diccionario, o toca la palabra subrayada dentro del capítulo.</p></div>";
+    h += '<div class="pal-list">';
+    list.forEach(function (x) { h += palCardHTML(x); });
+    h += "</div>";
+    h += '<p class="pal-foot">Números, palabras originales y definiciones: <i>Strong\'s Exhaustive Concordance</i> (dominio público), edición digital de Open Scriptures (CC BY-SA). Texto del capítulo: Reina-Valera 1909.</p>';
+    return h + "</section>";
+  }
+  function palabrasForChapterSlug(slug, ch) {
+    var d = dailyForChapter(slug, ch);
+    return d && Array.isArray(d.palabras) && d.palabras.length ? d : null;
+  }
+
+  /* ——— marcar palabras dentro del texto del capítulo ——— */
+  function palNeedles(p) {
+    var arr = [];
+    if (Array.isArray(p.buscar)) arr = p.buscar.slice();
+    else if (typeof p.buscar === "string") arr = [p.buscar];
+    arr.push(p.palabra);
+    return arr.filter(Boolean);
+  }
+  function palFindIn(text, needle) {
+    var t = palNorm(text), n = palNorm(needle).trim();
+    if (!n) return null;
+    var isW = function (c) { return !!c && /[a-z0-9ñ]/.test(c); };
+    var from = 0, k;
+    while ((k = t.indexOf(n, from)) !== -1) {
+      var before = t[k - 1], after = t[k + n.length];
+      if (!isW(before) && !isW(after)) return [k, k + n.length];
+      from = k + 1;
+    }
+    return null;
+  }
+  function markPalabrasIn(root) {
+    root = root || document;
+    var verses = $$(".bv", root);
+    if (root.classList && root.classList.contains("bv")) verses.push(root);
+    verses.forEach(function (bv) {
+      if (bv.getAttribute("data-pal-done") === "1") return;
+      var slug = bv.getAttribute("data-bk"), ch = Number(bv.getAttribute("data-ch")), v = Number(bv.getAttribute("data-v"));
+      var list = palForChapter(slug, ch).filter(function (x) { return x.v === v; });
+      bv.setAttribute("data-pal-done", "1");
+      if (!list.length) return;
+      var text = bv.textContent;
+      var vn = $(".vn", bv);
+      var offset = vn ? vn.textContent.length : 0;
+      var body = text.slice(offset);
+      var taken = [], marks = [];
+      list.forEach(function (x) {
+        var hit = null;
+        palNeedles(x.p).some(function (nd) {
+          var r = palFindIn(body, nd);
+          if (!r) return false;
+          if (taken.some(function (t) { return r[0] < t[1] && r[1] > t[0]; })) return false;
+          hit = r; return true;
+        });
+        if (hit) { taken.push(hit); marks.push({ s: hit[0], e: hit[1], x: x }); }
+        else marks.push({ marker: true, x: x });
+      });
+      var spans = marks.filter(function (m) { return !m.marker; }).sort(function (a, b) { return a.s - b.s; });
+      var unmarked = marks.filter(function (m) { return m.marker; });
+      /* reconstruir: conservar nodos existentes (p. ej. .vadd) es difícil; trabajamos sobre texto si no hay hijos extra */
+      var extra = Array.prototype.filter.call(bv.childNodes, function (n) { return n !== vn && n.nodeType === 1; });
+      if (spans.length && !extra.length) {
+        var frag = document.createDocumentFragment();
+        var last = 0;
+        spans.forEach(function (m) {
+          if (m.s > last) frag.appendChild(document.createTextNode(body.slice(last, m.s)));
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "pal-hit";
+          b.setAttribute("data-act", "palabra");
+          b.setAttribute("data-date", m.x.date);
+          b.setAttribute("data-i", m.x.i);
+          b.setAttribute("aria-label", "Palabra difícil: " + m.x.p.palabra + ". Toca para ver el estudio");
+          b.textContent = body.slice(m.s, m.e);
+          frag.appendChild(b);
+          last = m.e;
+        });
+        if (last < body.length) frag.appendChild(document.createTextNode(body.slice(last)));
+        Array.prototype.slice.call(bv.childNodes).forEach(function (n) { if (n !== vn) bv.removeChild(n); });
+        bv.appendChild(frag);
+      } else if (spans.length) {
+        spans.forEach(function (m) { unmarked.push({ marker: true, x: m.x }); });
+      }
+      if (unmarked.length && vn) {
+        unmarked.forEach(function (m) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "pal-mark";
+          b.setAttribute("data-act", "palabra");
+          b.setAttribute("data-date", m.x.date);
+          b.setAttribute("data-i", m.x.i);
+          b.setAttribute("aria-label", "Palabra difícil en este versículo: " + m.x.p.palabra);
+          b.title = "Palabra difícil: " + m.x.p.palabra;
+          b.textContent = "🔎";
+          vn.parentNode.insertBefore(b, vn.nextSibling);
+        });
+      }
+    });
+  }
+
+  /* ——— hojas: estudio de palabra y ficha Strong ——— */
+  var studyStack = [];
+  function closeStudy(all) {
+    var s = $("#studysheet"), bg = $("#studysheet-bg");
+    if (!all && studyStack.length > 1) { studyStack.pop(); renderStudyTop(); return; }
+    studyStack = [];
+    document.body.classList.remove("sheet-open");
+    if (s) { s.classList.remove("on"); setTimeout(function () { if (s.parentNode && !s.classList.contains("on")) s.remove(); }, 340); }
+    if (bg) { bg.classList.remove("on"); setTimeout(function () { if (bg.parentNode) bg.remove(); }, 340); }
+  }
+  function ensureStudySheet() {
+    if ($("#studysheet")) return;
+    closeSheet();
+    var bg = document.createElement("div");
+    bg.className = "refsheet-bg"; bg.id = "studysheet-bg";
+    bg.addEventListener("click", function () { closeStudy(true); });
+    var s = document.createElement("div");
+    s.className = "refsheet studysheet"; s.id = "studysheet";
+    s.setAttribute("role", "dialog"); s.setAttribute("aria-modal", "true");
+    document.body.appendChild(bg); document.body.appendChild(s);
+    document.body.classList.add("sheet-open");
+    requestAnimationFrame(function () { bg.classList.add("on"); s.classList.add("on"); });
+  }
+  function renderStudyTop() {
+    var s = $("#studysheet");
+    if (!s || !studyStack.length) return;
+    var top = studyStack[studyStack.length - 1];
+    var back = studyStack.length > 1 ? '<button type="button" class="rs-x" data-act="study-back" aria-label="Volver" style="font-size:1.3rem">‹</button>' : "";
+    s.innerHTML = '<div class="grip"></div><div class="rs-h">' + back + '<div><p class="kicker" style="margin:0">' + esc(top.kicker) + "</p><h3>" + esc(top.title) + "</h3>" +
+      (top.sub ? '<span class="bib-label">' + esc(top.sub) + "</span>" : "") + "</div>" +
+      '<button type="button" class="rs-x" data-act="study-close" aria-label="Cerrar">×</button></div>' +
+      '<div class="rs-b">' + top.body + "</div>";
+    var b = $(".rs-b", s); if (b) b.scrollTop = 0;
+    if (top.after) top.after(s);
+  }
+  function openPalabra(date, i) {
+    var x = palFind(date, i);
+    if (!x) return;
+    ensureStudySheet();
+    studyStack.push({ kicker: "🔎 Palabra difícil", title: x.p.palabra, sub: x.p.referencia || "", body: palCardHTML(x, { sheet: true }) +
+      '<div class="strong-nav"><button type="button" class="btn" data-act="pal-goto" data-date="' + esc(x.date) + '" data-i="' + x.i + '">Ver todas las palabras del capítulo</button></div>' });
+    renderStudyTop();
+  }
+  function loadStrong(lang) {
+    if (STRONG[lang]) return Promise.resolve(STRONG[lang]);
+    if (STRONG.pend[lang]) return STRONG.pend[lang];
+    STRONG.pend[lang] = fetch("biblia/strong/" + lang + ".json", { cache: "force-cache" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (j) { STRONG[lang] = j; delete STRONG.pend[lang]; return j; })
+      .catch(function (e) { delete STRONG.pend[lang]; throw e; });
+    return STRONG.pend[lang];
+  }
+  function strongNormKey(num) {
+    var m = String(num || "").toUpperCase().match(/([HG])\s*0*(\d+)/);
+    return m ? m[1] + m[2] : "";
+  }
+  function strongCardHTML(key, e, src, study) {
+    var heb = key[0] === "H";
+    var h = '<div class="strong-card">';
+    h += '<div class="strong-top"><span class="strong-lemma ' + (heb ? "he" : "gr") + '" lang="' + (heb ? "he" : "el") + '" dir="' + (heb ? "rtl" : "ltr") + '">' + esc(e[0]) + "</span>";
+    h += '<span class="pal-tr"><span class="pal-xlit">' + esc(e[1]) + '</span><span class="pal-lang">' + (heb ? "hebreo / arameo" : "griego") + " · " + esc(key) + "</span></span></div>";
+    h += '<dl class="strong-meta">';
+    if (e[1]) h += "<dt>Transliteración</dt><dd>" + esc(e[1]) + "</dd>";
+    if (e[2]) h += "<dt>Pronunciación</dt><dd>" + esc(e[2]) + ' <small class="muted">(guía en inglés)</small></dd>';
+    if (e[5]) h += "<dt>Origen</dt><dd>" + strongRefsHTML(e[5]) + "</dd>";
+    h += "</dl>";
+    if (study) {
+      h += '<div class="pal-row"><b class="lab">En este estudio</b><b>' + esc(study.p.palabra) + "</b> (" + esc(study.p.referencia || "") + "): " + esc(study.p.significado_literal || "") + "</div>";
+    }
+    h += '<div class="strong-en"><p class="pal-row" style="margin-top:8px"><b class="lab">Definición de Strong (inglés)</b><span lang="en">' + esc(e[3] || "—") + "</span></p>";
+    if (e[4]) h += '<p class="pal-row"><b class="lab">Así se tradujo en la King James (inglés)</b><span lang="en">' + esc(e[4]) + "</span></p>";
+    h += "</div>";
+    /* dónde aparece en los estudios de la app */
+    var uses = palEntries().filter(function (x) { return strongNormKey(x.p.strong) === key; });
+    if (uses.length) {
+      h += '<div class="strong-uses"><b class="lab">Estudiada en</b><div class="pal-otros">';
+      uses.forEach(function (x) {
+        h += '<button type="button" class="pal-chip" data-act="palabra" data-date="' + esc(x.date) + '" data-i="' + x.i + '">' + esc(x.p.palabra) + " · " + esc(x.p.referencia || "") + "</button>";
+      });
+      h += "</div></div>";
+    }
+    h += '<p class="strong-src">' + esc(String(src || "").replace(/\.\s*$/, "")) + ". La definición se conserva en inglés, tal como la escribió Strong; la explicación en español está en la tarjeta del estudio.</p>";
+    return h + "</div>";
+  }
+  function strongRefsHTML(s) {
+    return esc(s).replace(/\b([HG]\d+)\b/g, function (m, k) {
+      return '<button type="button" class="bref" data-act="strong" data-strong="' + k + '">' + k + "</button>";
+    });
+  }
+  function openStrong(num, date, i) {
+    var key = strongNormKey(num);
+    if (!key) return;
+    ensureStudySheet();
+    var lang = key[0] === "H" ? "hebreo" : "griego";
+    var study = date ? palFind(date, i) : null;
+    var item = { kicker: "Diccionario de Strong", title: key, sub: "Cargando…", body: '<p class="bib-loading">Abriendo el diccionario…</p>' };
+    studyStack.push(item);
+    renderStudyTop();
+    loadStrong(lang).then(function (D) {
+      var e = D.entradas[key];
+      if (studyStack.indexOf(item) === -1) return;
+      if (!e) { item.sub = ""; item.body = '<p class="muted">No encontré el número ' + esc(key) + " en el diccionario.</p>"; }
+      else {
+        item.sub = e[0] + " · " + e[1];
+        item.body = strongCardHTML(key, e, D.fuente + ". " + D.licencia, study && strongNormKey(study.p.strong) === key ? study : null);
+      }
+      if (studyStack[studyStack.length - 1] === item) renderStudyTop();
+    }).catch(function () {
+      item.sub = ""; item.body = '<p class="muted">No se pudo cargar el diccionario de Strong. Revisa tu conexión.</p>';
+      if (studyStack[studyStack.length - 1] === item) renderStudyTop();
+    });
+  }
+  function palClick(t) {
+    var act = t.getAttribute("data-act");
+    if (act === "palabra") { openPalabra(t.getAttribute("data-date"), t.getAttribute("data-i")); return true; }
+    if (act === "strong") { openStrong(t.getAttribute("data-strong"), t.getAttribute("data-date"), t.getAttribute("data-i")); return true; }
+    if (act === "study-close") { closeStudy(true); return true; }
+    if (act === "study-back") { closeStudy(false); return true; }
+    if (act === "pal-goto") {
+      var date = t.getAttribute("data-date"), i = t.getAttribute("data-i");
+      closeStudy(true);
+      var go = function () {
+        var card = document.getElementById("pal-" + date + "-" + i);
+        if (card) { card.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "center" }); card.classList.remove("flash"); void card.offsetWidth; card.classList.add("flash"); }
+      };
+      if ($("#deck")) {
+        var back = $(".deck-close");
+        var href = back ? null : null;
+        location.hash = "#/archivo/" + date;
+        setTimeout(go, 450);
+      } else if (!$("#palabras")) {
+        location.hash = "#/archivo/" + date;
+        setTimeout(go, 450);
+      } else setTimeout(go, 380);
+      return true;
+    }
+    return false;
+  }
+  function palabraSlides(entry, photo) {
+    var list = palForDaily(entry);
+    if (!list.length) return [];
+    var n = list.length;
+    var groups = [];
+    if (n <= 3) list.forEach(function (x) { groups.push([x]); });
+    else {
+      var per = Math.ceil(n / 3);
+      for (var k = 0; k < n; k += per) groups.push(list.slice(k, k + per));
+    }
+    return groups.map(function (g, gi) {
+      return { type: "palabras", kicker: "🔎 Palabra difícil" + (groups.length > 1 ? " · " + (gi + 1) + "/" + groups.length : ""), items: g, photo: photo };
+    });
+  }
+  function palSlideHTML(sl) {
+    var h = '<div class="s-body"><div class="paper-card pal-slide"><p class="kicker">' + esc(sl.kicker) + "</p><h2>Palabras difíciles</h2>";
+    sl.items.forEach(function (x) { h += palCardHTML(x, { slide: true }); });
+    h += '<p class="pal-foot">Toca el número Strong para ver la ficha del diccionario.</p></div></div>';
+    return h;
+  }
+
   /* ——— hoja de pasajes ——— */
   var sheetCtx = { book: "jueces" };
   function bgFor(label) { return "https://www.biblegateway.com/passage/?search=" + encodeURIComponent(label) + "&version=RVR1960"; }
@@ -4380,6 +4819,7 @@ function findRefs(text, ctxBook) {
         h += partVersesHTML(p);
       });
       body.innerHTML = h + "</div>";
+      try { markPalabrasIn(body); } catch (ePM) {}
     });
   }
 
@@ -4793,6 +5233,7 @@ function findRefs(text, ctxBook) {
     h += '<div class="actions">' + presentBtn(freeHref(slug, ch) + "/presentacion", "Modo presentación") +
       '<button type="button" class="btn" data-act="bref" data-label="' + esc(b[0] + " " + ch) + '" data-book="' + esc(slug) + '">Ver pasaje</button></div>';
     h += readerHTML({ book: b[0], chapters: [ch], date: "" }, { free: true });
+    if (dv) h += palabrasSectionHTML(dv);
     h += '<section class="done-card free-done"><h3>' + esc(b[0] + " " + ch) + '</h3><div data-corrector="' + esc(key) + '">' + correctorHTML(key) + '</div><div class="actions"><a class="btn" href="#/avance">📅 Ver mi avance</a></div></section>';
     return h + freeNavHTML(slug, ch) + "</div>";
   }
@@ -5471,7 +5912,7 @@ function findRefs(text, ctxBook) {
         rd.readAsText(f);
       }
     });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && $("#refsheet")) closeSheet(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && $("#studysheet")) closeStudy(true); else if (e.key === "Escape" && $("#refsheet")) closeSheet(); });
     window.addEventListener("pagehide", function () { try { ttsStop(true); } catch (e) {} });
     window.addEventListener("hashchange", function (ev) {
       try { ttsStop(true); } catch (eT) {}
@@ -5518,6 +5959,7 @@ function findRefs(text, ctxBook) {
       })
       .then(function (data) {
         DAILIES = Array.isArray(data) ? data : [];
+        PAL_INDEX = null;
         dailiesReady = true;
         seedPastDevotionals();
         render();

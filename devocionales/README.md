@@ -63,6 +63,57 @@ Ejemplo:
 "notitas": [{ "pregunta": "¿Por qué fueron a Moab?", "observacion": "Hubo hambre en la tierra (Rut 1:1).", "refs": ["Rut 1:1"], "aplicacion": "…" }],
 "juez": "epilogo"
 
+### Campo opcional `palabras` (estudios de palabras con Strong)
+
+Desde el 2026-12-30 cada entrada nueva lleva **`palabras`**: de **3 a 6** estudios de las palabras o frases del capítulo que de verdad cuestan entender a un lector mexicano de hoy (palabras antiguas como «cohecho», «terrado» o «redoma»; términos culturales o técnicos como «pim», «guarnición» o «lugar alto»; palabras hebreas con peso teológico como «Locamente has hecho» o «ungido»). No se estudian palabras obvias.
+
+La app muestra la sección **🔎 Palabras difíciles** justo después del capítulo (en el devocional de hoy, en el archivo, en el capítulo de Jueces y en la lectura libre del capítulo si tiene devocional), subraya con puntos la palabra dentro del capítulo (o pone 🔎 junto al número del versículo si la Reina-Valera 1909 usa otras palabras), abre la ficha de Strong al tocar el número y añade de 1 a 3 diapositivas «Palabra difícil» después del capítulo en modo presentación. Si la entrada no trae `palabras`, nada de esto aparece.
+
+Formato (arreglo de objetos):
+
+```json
+"palabras": [
+  {
+    "palabra": "Locamente has hecho",
+    "referencia": "1 Samuel 13:13",
+    "original": "נִסְכָּלְתָּ",
+    "transliteracion": "niskalta",
+    "strong": "H5528",
+    "idioma": "hebreo",
+    "raiz": "סָכַל (sakal), «ser necio, actuar como tonto»",
+    "significado_literal": "«Has actuado como un necio», «has hecho una tontería».",
+    "explicacion": "No quiere decir que Saúl estuviera loco, sino que actuó sin sensatez. Y Samuel explica enseguida en qué consistió esa necedad: «no guardaste el mandamiento de Jehová tu Dios».",
+    "en_otros_textos": ["2 Samuel 24:10", "1 Samuel 26:21"],
+    "buscar": ["Locamente has hecho"]
+  }
+]
+```
+
+| Subcampo | Tipo | Obligatorio | Descripción |
+|---|---|---|---|
+| `palabra` | string | sí | La palabra o frase **como aparece en RVR1960**, exacta. Es el título grande de la ficha. |
+| `referencia` | string | sí | Libro, capítulo y versículo, p. ej. `"1 Samuel 13:13"`. Con esto la app sabe en qué versículo del capítulo subrayar la palabra. |
+| `original` | string | sí | La palabra en hebreo (o griego) **tal como aparece en ese versículo**, con vocales. Sácala del texto etiquetado (OSHB), no la escribas de memoria. |
+| `transliteracion` | string | sí | Cómo se lee, en letras latinas sencillas (`niskalta`). |
+| `strong` | string | sí | Número de Strong: `H` + número para hebreo/arameo, `G` + número para griego (`"H5528"`). Debe existir en `biblia/strong/`. |
+| `idioma` | string | sí | `"hebreo"`, `"arameo"` o `"griego"`. El hebreo y el arameo se muestran de derecha a izquierda. |
+| `raiz` | string | sí | La forma de diccionario (lema) con su transliteración y una glosa breve: `"סָכַל (sakal), «ser necio»"`. |
+| `significado_literal` | string | sí | Qué dice literalmente, en español sencillo. |
+| `explicacion` | string | sí | Explicación clara para entenderla en su contexto: qué significa aquí, qué no significa, y si los estudiosos discuten el sentido, dilo. Todo texto entre «» debe ser RVR1960 exacta y comprobada. |
+| `en_otros_textos` | arreglo de strings | no | 1 a 3 referencias donde aparece la misma palabra, comprobadas en el texto etiquetado. Se abren dentro de la app. Usa `[]` si solo aparece ahí. |
+| `nota_vine` | string | no | Solo si el *Expository Dictionary* de Vine (original inglés de 1940, dominio público) trata esa palabra, casi siempre en el Nuevo Testamento griego. Parafraséalo en español con tus propias palabras. **No uses la edición en español de Vine** (tiene derechos). Si Vine no la trata, omite el campo. |
+| `buscar` | string o arreglo | no | Cómo aparece la palabra en la **Reina-Valera 1909** cuando es distinta de la RVR1960 (p. ej. `"sacrificios pacíficos"` para «ofrendas de paz»). La app busca primero esto y luego `palabra`; si no encuentra nada, pone 🔎 junto al número del versículo. |
+
+Reglas:
+
+1. **Nunca inventes** números de Strong, palabras originales, transliteraciones ni significados. Verifica el número y la forma con el texto hebreo etiquetado y con el diccionario incluido en [`biblia/strong/`](./biblia/strong/) (`hebreo.json`, `griego.json`; cada entrada es `[lema, transliteración, pronunciación, definición, equivalentes KJV, origen]`).
+2. Escoge palabras difíciles de verdad, no palabras comunes.
+3. Explica en español mexicano sencillo, cálido y breve. Distingue lo que dice el texto de la interpretación.
+4. Las citas entre «» son RVR1960 exactas (compruébalas en Bible Gateway). Si mencionas cómo lo dice la RV1909, dilo expresamente.
+5. Guarda `diarios.json` con sangría de 2 espacios y acentos sin escapar.
+
+El diccionario de Strong incluido es la edición digital de Open Scriptures de los diccionarios de Strong (texto de Strong en dominio público; edición digital CC BY-SA). Se carga solo cuando se toca un número.
+
 ### Ejemplo mínimo de estructura
 
 ```json
@@ -117,7 +168,8 @@ Rutas nuevas: `#/mapa`, `#/mapa/c/N`, `#/linea`, `#/linea/ID`, `#/pueblos`, `#/p
 1. Escribe la entrada como siempre. Si el capítulo tiene lugares o pueblos, añade `lugares`, `pueblos`, `juez` y 2 o 3 `notitas` (en la entrada, o en `atlas.json` bajo `capitulos["libro-N"]`).
 2. Reutiliza ids existentes; si creas un lugar o pueblo nuevo, agrégalo a `atlas.lugares` / `atlas.pueblos` con `precision` honesta y referencias reales.
 3. Cada texto entre «» debe ser RVR1960 palabra por palabra. Lo que no sea cita, ponlo sin comillas o con “”.
-4. Valida: `python3 -m json.tool diarios.json` y `python3 -m json.tool atlas.json`. No borres entradas.
+4. Añade `palabras` (3 a 6 estudios de palabras difíciles con Strong; ver «Campo opcional `palabras`»).
+5. Valida: `python3 -m json.tool diarios.json` y `python3 -m json.tool atlas.json`. No borres entradas.
 
 ### Lectura en el teléfono (modo presentación)
 

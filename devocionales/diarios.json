@@ -2213,6 +2213,121 @@
         "interpretacion": "El texto lo presenta como cortesía, no como compra de la palabra de Dios; Samuel ni lo pide ni lo menciona.",
         "color": "ama"
       }
+    ],
+    "palabras": [
+      {
+        "palabra": "Qué ofrecerle",
+        "referencia": "1 Samuel 9:7",
+        "original": "תְשׁוּרָה",
+        "transliteracion": "teshurah",
+        "strong": "H8670",
+        "idioma": "hebreo",
+        "raiz": "תְּשׁוּרָה (teshurah)",
+        "significado_literal": "Un regalo o presente que se lleva al visitar a alguien.",
+        "explicacion": "Es la única vez que esta palabra aparece en la Biblia hebrea. Saúl pensaba que para consultar al varón de Dios había que llevarle un regalo, como se acostumbraba al visitar a alguien importante. La Reina-Valera 1909 dice «qué presentar». Su criado resolvió el problema con «la cuarta parte de un siclo de plata» (9:8).",
+        "en_otros_textos": [],
+        "buscar": [
+          "qué ofrecerle",
+          "qué presentar"
+        ]
+      },
+      {
+        "palabra": "Vidente",
+        "referencia": "1 Samuel 9:9",
+        "original": "הָרֹאֶה",
+        "transliteracion": "haro'eh",
+        "strong": "H7203",
+        "idioma": "hebreo",
+        "raiz": "רָאָה (ra'ah), «ver»",
+        "significado_literal": "«El que ve».",
+        "explicacion": "El mismo versículo explica la palabra: antes se llamaba «vidente» al que hoy se llama profeta (נָבִיא, navi, H5030). Es una nota del narrador para lectores de otra época. «Vidente» subraya que Dios le mostraba o revelaba algo; «profeta», que hablaba de parte de Dios.",
+        "en_otros_textos": [
+          "1 Samuel 9:11",
+          "1 Samuel 9:18",
+          "1 Samuel 9:19"
+        ],
+        "buscar": [
+          "vidente"
+        ]
+      },
+      {
+        "palabra": "Lugar alto",
+        "referencia": "1 Samuel 9:12",
+        "original": "בַּבָּמָה",
+        "transliteracion": "babamah",
+        "strong": "H1116",
+        "idioma": "hebreo",
+        "raiz": "בָּמָה (bamah), «elevación, altura»",
+        "significado_literal": "Un lugar elevado; muchas veces, un santuario en una altura donde se ofrecían sacrificios.",
+        "explicacion": "Aquí es el lugar donde el pueblo tenía un sacrificio y una comida, y Samuel bendecía el sacrificio (9:13). Más adelante en la Biblia, muchos «lugares altos» se mencionan como sitios de culto indebido, pero en este momento del relato el texto no lo condena. La Reina-Valera 1909 dice simplemente «el alto».",
+        "en_otros_textos": [
+          "1 Samuel 9:13",
+          "1 Samuel 10:5",
+          "1 Reyes 3:2"
+        ],
+        "buscar": [
+          "lugar alto",
+          "el alto"
+        ]
+      },
+      {
+        "palabra": "Había revelado al oído",
+        "referencia": "1 Samuel 9:15",
+        "original": "גָּלָה אֶת־אֹזֶן",
+        "transliteracion": "galah et-ozen",
+        "strong": "H1540",
+        "idioma": "hebreo",
+        "raiz": "גָּלָה (galah), «descubrir, revelar» + אֹזֶן (ozen), «oído»",
+        "significado_literal": "«Había descubierto el oído de Samuel», es decir, le había dicho algo en privado, como quien destapa el oído de otro para que escuche.",
+        "explicacion": "Es una expresión hebrea que significa comunicarle a alguien algo que no sabía, en confianza. Un día antes de que llegara Saúl, Dios ya le había avisado a Samuel lo que iba a pasar (9:16). Así el relato muestra que el encuentro no fue casualidad.",
+        "en_otros_textos": [
+          "1 Samuel 20:12",
+          "1 Samuel 3:21",
+          "2 Samuel 7:27"
+        ],
+        "buscar": [
+          "revelado al oído"
+        ]
+      },
+      {
+        "palabra": "Príncipe",
+        "referencia": "1 Samuel 9:16",
+        "original": "נָגִיד",
+        "transliteracion": "nagid",
+        "strong": "H5057",
+        "idioma": "hebreo",
+        "raiz": "נָגַד (nagad), «declarar, poner delante»",
+        "significado_literal": "Un jefe o caudillo, alguien puesto al frente; se usa para gobernantes civiles, militares o religiosos.",
+        "explicacion": "Dios no usa aquí la palabra común para «rey» (מֶלֶךְ, melek), sino nagid: alguien designado para estar al frente y, en este caso, salvar al pueblo de los filisteos. La Reina-Valera 1909 lo traduce «caudillo». Más adelante, en 13:14, se usa la misma palabra para el nuevo líder que Dios escogería.",
+        "en_otros_textos": [
+          "1 Samuel 10:1",
+          "1 Samuel 13:14",
+          "2 Samuel 7:8"
+        ],
+        "buscar": [
+          "príncipe",
+          "caudillo"
+        ]
+      },
+      {
+        "palabra": "Terrado",
+        "referencia": "1 Samuel 9:25",
+        "original": "הַגָּג",
+        "transliteracion": "hagag",
+        "strong": "H1406",
+        "idioma": "hebreo",
+        "raiz": "גָּג (gag), «techo, azotea»",
+        "significado_literal": "El techo plano de una casa, la azotea.",
+        "explicacion": "En Israel las casas tenían techos planos que se usaban para descansar, secar cosas o dormir. Allí Samuel habló con Saúl, y allí estaba Saúl cuando lo llamó al amanecer (9:26). Hoy diríamos «la azotea».",
+        "en_otros_textos": [
+          "1 Samuel 9:26",
+          "Josué 2:6",
+          "2 Samuel 11:2"
+        ],
+        "buscar": [
+          "terrado"
+        ]
+      }
     ]
   },
   {
@@ -2317,6 +2432,120 @@
         "aplicacion": "Obedecer también es esperar los tiempos de Dios.",
         "color": "ama"
       }
+    ],
+    "palabras": [
+      {
+        "palabra": "Redoma de aceite",
+        "referencia": "1 Samuel 10:1",
+        "original": "פַּךְ הַשֶּׁמֶן",
+        "transliteracion": "pak hashemen",
+        "strong": "H6378",
+        "idioma": "hebreo",
+        "raiz": "פַּךְ (pak), «frasco»",
+        "significado_literal": "Un frasco o vasija pequeña para líquidos.",
+        "explicacion": "«Redoma» es una palabra antigua para un frasco. Samuel derramó aceite sobre la cabeza de Saúl: así se ungía a alguien, es decir, se le apartaba para una tarea dada por Dios. La Reina-Valera 1909 dice «ampolla». La misma palabra se usa para el frasco de aceite con que fue ungido Jehú (2 Reyes 9:1).",
+        "en_otros_textos": [
+          "2 Reyes 9:1",
+          "2 Reyes 9:3"
+        ],
+        "buscar": [
+          "redoma",
+          "ampolla"
+        ]
+      },
+      {
+        "palabra": "Su heredad",
+        "referencia": "1 Samuel 10:1",
+        "original": "נַחֲלָתוֹ",
+        "transliteracion": "najalato",
+        "strong": "H5159",
+        "idioma": "hebreo",
+        "raiz": "נַחֲלָה (najalah), «herencia, posesión heredada»",
+        "significado_literal": "Lo que se recibe como herencia; una posesión propia.",
+        "explicacion": "Samuel dice que Jehová ungió a Saúl «por príncipe sobre su heredad». La heredad de Dios es su pueblo. En la Reina-Valera 1960 este versículo dice «sobre su pueblo Israel»; la 1909, más literal, dice «sobre su heredad». La idea es la misma: Israel le pertenece a Dios, y el líder solo está a su servicio.",
+        "en_otros_textos": [
+          "Deuteronomio 32:9",
+          "1 Samuel 26:19"
+        ],
+        "buscar": [
+          "heredad"
+        ]
+      },
+      {
+        "palabra": "Compañía de profetas",
+        "referencia": "1 Samuel 10:5",
+        "original": "חֶבֶל נְבִיאִים",
+        "transliteracion": "jevel nevi'im",
+        "strong": "H2256",
+        "idioma": "hebreo",
+        "raiz": "חֶבֶל (jevel), «cuerda»",
+        "significado_literal": "Literalmente, «una cuerda de profetas»: un grupo unido, como atado por una cuerda.",
+        "explicacion": "La palabra básica significa «cuerda» o «cordel». Aquí describe a un grupo de profetas que iban juntos, con instrumentos musicales, profetizando. No se explica en el capítulo cómo vivían ni cómo estaban organizados.",
+        "en_otros_textos": [
+          "1 Samuel 10:10"
+        ],
+        "buscar": [
+          "compañía de profetas"
+        ]
+      },
+      {
+        "palabra": "Vendrá sobre ti con poder",
+        "referencia": "1 Samuel 10:6",
+        "original": "וְצָלְחָה",
+        "transliteracion": "vetsaljah",
+        "strong": "H6743",
+        "idioma": "hebreo",
+        "raiz": "צָלַח (tsalaj), «avanzar, irrumpir, prosperar»",
+        "significado_literal": "«Vendrá con fuerza», «irrumpirá sobre ti».",
+        "explicacion": "La palabra da la idea de algo que llega con fuerza y empuje. La Reina-Valera 1909 lo traduce «te arrebatará». Se usa también cuando «el Espíritu de Jehová vino sobre» Sansón (Jueces 14:6). Aquí anuncia que el Espíritu capacitaría a Saúl, y la señal sería que profetizaría y sería «mudado en otro hombre».",
+        "en_otros_textos": [
+          "1 Samuel 10:10",
+          "1 Samuel 11:6",
+          "Jueces 14:6"
+        ],
+        "buscar": [
+          "con poder",
+          "arrebatará"
+        ]
+      },
+      {
+        "palabra": "Entre el bagaje",
+        "referencia": "1 Samuel 10:22",
+        "original": "הַכֵּלִים",
+        "transliteracion": "hakelim",
+        "strong": "H3627",
+        "idioma": "hebreo",
+        "raiz": "כְּלִי (keli), «utensilio, objeto, equipo»",
+        "significado_literal": "Los objetos, utensilios o equipaje.",
+        "explicacion": "El «bagaje» son las cosas que la gente llevaba o dejaba juntas: bultos, vasijas, equipo. Saúl, recién escogido, estaba escondido entre esas cosas. El texto no dice por qué se escondió.",
+        "en_otros_textos": [
+          "1 Samuel 17:22",
+          "1 Samuel 25:13"
+        ],
+        "buscar": [
+          "bagaje"
+        ]
+      },
+      {
+        "palabra": "Algunos perversos",
+        "referencia": "1 Samuel 10:27",
+        "original": "בְנֵי בְלִיַּעַל",
+        "transliteracion": "bene beliya'al",
+        "strong": "H1100",
+        "idioma": "hebreo",
+        "raiz": "בְּלִיַּעַל (beliya'al), «inutilidad, maldad»",
+        "significado_literal": "«Hijos de Belial», es decir, «hijos de la maldad» o gente sin provecho.",
+        "explicacion": "En hebreo dice «hijos de Belial». «Hijo de» aquí significa «que tiene esa característica». Strong explica beliya'al como «sin provecho, inutilidad». La Reina-Valera 1909 traduce «los impíos». Eran los que despreciaron a Saúl y no le trajeron presente. Más tarde, en el Nuevo Testamento, «Belial» aparece como nombre del mal (2 Corintios 6:15).",
+        "en_otros_textos": [
+          "1 Samuel 2:12",
+          "Jueces 19:22",
+          "1 Samuel 25:25"
+        ],
+        "buscar": [
+          "algunos perversos",
+          "los impíos"
+        ]
+      }
     ]
   },
   {
@@ -2419,6 +2648,101 @@
         "aplicacion": "Cuando Dios te dé la razón, úsala para perdonar.",
         "color": "ama"
       }
+    ],
+    "palabras": [
+      {
+        "palabra": "Alianza",
+        "referencia": "1 Samuel 11:1",
+        "original": "בְרִית",
+        "transliteracion": "berit",
+        "strong": "H1285",
+        "idioma": "hebreo",
+        "raiz": "בְּרִית (berit), «pacto, alianza»",
+        "significado_literal": "Un pacto o acuerdo solemne entre dos partes.",
+        "explicacion": "Los hombres de Jabes pidieron un pacto para servir a Nahas. Pero la condición que él puso era humillante: sacarles el ojo derecho (11:2). No era un acuerdo entre iguales, sino una rendición con vergüenza. En la Biblia esta misma palabra se usa para los pactos de Dios con su pueblo.",
+        "en_otros_textos": [
+          "1 Samuel 18:3",
+          "Génesis 15:18"
+        ],
+        "buscar": [
+          "alianza"
+        ]
+      },
+      {
+        "palabra": "Afrenta",
+        "referencia": "1 Samuel 11:2",
+        "original": "חֶרְפָּה",
+        "transliteracion": "jerpah",
+        "strong": "H2781",
+        "idioma": "hebreo",
+        "raiz": "חָרַף (jaraf), «insultar, reprochar»",
+        "significado_literal": "Vergüenza, deshonra, humillación pública.",
+        "explicacion": "Nahas no solo quería vencer a Jabes: quería dejar una marca de vergüenza «sobre todo Israel». Por eso la amenaza dolía a todo el pueblo, y en Gabaa «todo el pueblo alzó su voz y lloró» (11:4).",
+        "en_otros_textos": [
+          "1 Samuel 17:26",
+          "Josué 5:9"
+        ],
+        "buscar": [
+          "afrenta"
+        ]
+      },
+      {
+        "palabra": "Vigilia de la mañana",
+        "referencia": "1 Samuel 11:11",
+        "original": "אַשְׁמֹרֶת הַבֹּקֶר",
+        "transliteracion": "ashmoret haboqer",
+        "strong": "H821",
+        "idioma": "hebreo",
+        "raiz": "שָׁמַר (shamar), «guardar, vigilar»",
+        "significado_literal": "La última guardia de la noche, antes del amanecer.",
+        "explicacion": "La noche se dividía en turnos de vigilancia llamados vigilias. La «vigilia de la mañana» era el último turno, todavía de noche, antes de que amaneciera. Saúl atacó a esa hora, por sorpresa. La Reina-Valera 1909 dice «la vela de la mañana».",
+        "en_otros_textos": [
+          "Éxodo 14:24",
+          "Jueces 7:19"
+        ],
+        "buscar": [
+          "vigilia de la mañana",
+          "vela de la mañana"
+        ]
+      },
+      {
+        "palabra": "Salvación",
+        "referencia": "1 Samuel 11:13",
+        "original": "תְּשׁוּעָה",
+        "transliteracion": "teshu'ah",
+        "strong": "H8668",
+        "idioma": "hebreo",
+        "raiz": "יָשַׁע (yasha'), «salvar, librar»",
+        "significado_literal": "Liberación, rescate, victoria.",
+        "explicacion": "Saúl no se quedó con el mérito de la victoria: dijo que «Jehová ha dado salvación en Israel». Por eso perdonó a los que lo habían despreciado. La Reina-Valera 1909 dice «ha obrado Jehová salud»; allí «salud» tiene el sentido antiguo de «salvación».",
+        "en_otros_textos": [
+          "1 Samuel 11:9",
+          "1 Samuel 19:5",
+          "Salmos 33:17"
+        ],
+        "buscar": [
+          "salvación",
+          "salud en Israel"
+        ]
+      },
+      {
+        "palabra": "Renovemos allí el reino",
+        "referencia": "1 Samuel 11:14",
+        "original": "וּנְחַדֵּשׁ",
+        "transliteracion": "unejaddesh",
+        "strong": "H2318",
+        "idioma": "hebreo",
+        "raiz": "חָדַשׁ (jadash), «ser nuevo; renovar»",
+        "significado_literal": "«Y renovemos», «hagamos nuevo».",
+        "explicacion": "Saúl ya había sido ungido (10:1) y presentado al pueblo (10:24), pero algunos lo habían rechazado (10:27). Después de la victoria, Samuel propuso confirmar de nuevo su reinado delante de Jehová en Gilgal, y allí ofrecieron ofrendas de paz (11:15).",
+        "en_otros_textos": [
+          "Salmos 51:10",
+          "1 Samuel 10:24"
+        ],
+        "buscar": [
+          "renovemos"
+        ]
+      }
     ]
   },
   {
@@ -2511,6 +2835,118 @@
         "doctrina": "La fidelidad de Dios descansa en su nombre y en su elección, no en nuestro mérito.",
         "aplicacion": "Si te equivocaste, no te alejes: vuelve y sírvele de corazón (12:20).",
         "color": "ama"
+      }
+    ],
+    "palabras": [
+      {
+        "palabra": "Su ungido",
+        "referencia": "1 Samuel 12:3",
+        "original": "מְשִׁיחוֹ",
+        "transliteracion": "meshijo",
+        "strong": "H4899",
+        "idioma": "hebreo",
+        "raiz": "מָשַׁח (mashaj), «untar con aceite, ungir»",
+        "significado_literal": "«Su ungido»: el que fue ungido con aceite, aquí el rey.",
+        "explicacion": "Samuel pone al rey como testigo junto a Jehová. «Ungido» es en hebreo mashiaj, de donde viene la palabra «Mesías», y en griego christos, de donde viene «Cristo». Aquí se refiere al rey de Israel, Saúl, que había sido ungido por Samuel (10:1).",
+        "en_otros_textos": [
+          "1 Samuel 12:5",
+          "1 Samuel 24:6",
+          "Salmos 2:2"
+        ],
+        "buscar": [
+          "su ungido"
+        ]
+      },
+      {
+        "palabra": "Cohecho",
+        "referencia": "1 Samuel 12:3",
+        "original": "כֹפֶר",
+        "transliteracion": "kofer",
+        "strong": "H3724",
+        "idioma": "hebreo",
+        "raiz": "כָּפַר (kafar), «cubrir»",
+        "significado_literal": "Un pago para cubrir algo: un soborno; en otros textos, un rescate.",
+        "explicacion": "«Cohecho» es una palabra antigua para «soborno». Samuel pregunta si recibió dinero para «cegar sus ojos», es decir, para hacer como que no veía una injusticia. La misma palabra significa «rescate» en otros pasajes (Éxodo 21:30).",
+        "en_otros_textos": [
+          "Éxodo 21:30",
+          "Amós 5:12"
+        ],
+        "buscar": [
+          "cohecho"
+        ]
+      },
+      {
+        "palabra": "Contenderé con vosotros",
+        "referencia": "1 Samuel 12:7",
+        "original": "וְאִשָּׁפְטָה",
+        "transliteracion": "ve'ishafetah",
+        "strong": "H8199",
+        "idioma": "hebreo",
+        "raiz": "שָׁפַט (shafat), «juzgar»",
+        "significado_literal": "«Entraré en juicio con ustedes», como en un proceso delante de un juez.",
+        "explicacion": "Samuel habla como en un juicio: presenta el caso delante de Jehová. Pero lo que va a repasar no son los pecados del pueblo todavía, sino «los hechos de salvación» de Jehová. La Reina-Valera 1909 dice «os haré cargo» y «las justicias de Jehová». De la misma raíz viene la palabra «jueces» (shoftim).",
+        "en_otros_textos": [
+          "1 Samuel 7:6",
+          "1 Samuel 8:5"
+        ],
+        "buscar": [
+          "contenderé",
+          "haré cargo"
+        ]
+      },
+      {
+        "palabra": "Vanidades",
+        "referencia": "1 Samuel 12:21",
+        "original": "הַתֹּהוּ",
+        "transliteracion": "hatohu",
+        "strong": "H8414",
+        "idioma": "hebreo",
+        "raiz": "תֹּהוּ (tohu), «vacío, desolación»",
+        "significado_literal": "Lo vacío, lo que no tiene sustancia; algo sin valor.",
+        "explicacion": "Es la misma palabra de Génesis 1:2, donde la tierra estaba «desordenada y vacía». Samuel llama así a los ídolos: cosas vacías «que no aprovechan ni libran». Seguirlas es ir detrás de algo que no puede salvar.",
+        "en_otros_textos": [
+          "Génesis 1:2",
+          "Isaías 44:9"
+        ],
+        "buscar": [
+          "vanidades"
+        ]
+      },
+      {
+        "palabra": "No desamparará",
+        "referencia": "1 Samuel 12:22",
+        "original": "לֹא יִטֹּשׁ",
+        "transliteracion": "lo yittosh",
+        "strong": "H5203",
+        "idioma": "hebreo",
+        "raiz": "נָטַשׁ (natash), «dejar, abandonar, soltar»",
+        "significado_literal": "«No dejará», «no abandonará».",
+        "explicacion": "Aunque el pueblo había pecado, Samuel le asegura que Jehová no lo abandonará, «por su grande nombre». La razón está en Dios mismo y en su decisión: «Jehová ha querido haceros pueblo suyo».",
+        "en_otros_textos": [
+          "Salmos 94:14",
+          "1 Reyes 8:57"
+        ],
+        "buscar": [
+          "no desamparará"
+        ]
+      },
+      {
+        "palabra": "Lejos sea de mí",
+        "referencia": "1 Samuel 12:23",
+        "original": "חָלִילָה לִּי",
+        "transliteracion": "jalilah li",
+        "strong": "H2486",
+        "idioma": "hebreo",
+        "raiz": "חָלִילָה (jalilah), exclamación: «¡lejos sea!», «¡de ninguna manera!»",
+        "significado_literal": "«¡Lejos de mí!», una expresión fuerte de rechazo.",
+        "explicacion": "Samuel dice que dejar de orar por el pueblo sería para él un pecado contra Jehová. Aunque el pueblo le había fallado, él seguiría orando y enseñándoles «el camino bueno y recto». Abraham usa una expresión parecida: «lejos de ti el hacer tal» (Génesis 18:25).",
+        "en_otros_textos": [
+          "Génesis 18:25",
+          "1 Samuel 24:6"
+        ],
+        "buscar": [
+          "lejos sea de mí"
+        ]
       }
     ]
   },
@@ -2626,6 +3062,119 @@
         "doctrina": "Dios sigue adelante con su plan aun cuando un líder le falla.",
         "aplicacion": "Tu fracaso o el de otros no detiene los propósitos de Dios.",
         "color": "ama"
+      }
+    ],
+    "palabras": [
+      {
+        "palabra": "Guarnición",
+        "referencia": "1 Samuel 13:3",
+        "original": "נְצִיב",
+        "transliteracion": "netsiv",
+        "strong": "H5333",
+        "idioma": "hebreo",
+        "raiz": "נָצַב (natsav), «poner, colocar, apostar»",
+        "significado_literal": "Algo puesto o apostado en un lugar: un puesto militar con sus soldados; también un gobernador u oficial puesto por otro, o una columna.",
+        "explicacion": "Una guarnición es un grupo de soldados que un poder deja instalado en un lugar para vigilarlo y controlarlo. Aquí eran filisteos puestos en territorio de Benjamín, señal de que los filisteos dominaban la zona. Cuando Jonatán la atacó, fue un acto de rebelión contra ese dominio. Ojo: en 13:23 la misma palabra española traduce otra palabra hebrea parecida, מַצָּב (matsav, H4673), «puesto militar».",
+        "en_otros_textos": [
+          "1 Samuel 10:5",
+          "2 Samuel 8:6",
+          "1 Samuel 13:23"
+        ],
+        "buscar": [
+          "guarnición"
+        ]
+      },
+      {
+        "palabra": "Holocausto",
+        "referencia": "1 Samuel 13:9",
+        "original": "הָעֹלָה",
+        "transliteracion": "ha'olah",
+        "strong": "H5930",
+        "idioma": "hebreo",
+        "raiz": "עָלָה ('alah), «subir»",
+        "significado_literal": "«Lo que sube»: el sacrificio que se quemaba entero sobre el altar y subía en humo.",
+        "explicacion": "En un holocausto el animal se quemaba completo; no se comía, a diferencia de otros sacrificios. Se ofrecía como entrega total a Dios. Por eso llama la atención que Saúl lo ofrezca él mismo en medio del miedo, cuando Samuel le había dicho que esperara en Gilgal a que él llegara para ofrecer holocaustos (1 Samuel 10:8).",
+        "en_otros_textos": [
+          "1 Samuel 10:8",
+          "Levítico 1:3",
+          "1 Samuel 15:22"
+        ],
+        "buscar": [
+          "holocausto"
+        ]
+      },
+      {
+        "palabra": "Ofrendas de paz",
+        "referencia": "1 Samuel 13:9",
+        "original": "הַשְּׁלָמִים",
+        "transliteracion": "hashelamim",
+        "strong": "H8002",
+        "idioma": "hebreo",
+        "raiz": "שָׁלַם (shalam), «estar completo, estar en paz»; relacionado con שָׁלוֹם (shalom), «paz»",
+        "significado_literal": "Sacrificios de paz o de comunión: una parte se quemaba y otra se comía en una comida compartida delante de Dios.",
+        "explicacion": "El nombre viene de la idea de paz, bienestar y relación completa con Dios. Se ofrecían para dar gracias o para celebrar. La Reina-Valera 1909 las llama «sacrificios pacíficos». Saúl pidió las dos cosas, holocausto y ofrendas de paz, justo antes de la batalla, como buscando el favor de Dios; pero lo hizo sin esperar al profeta, como Samuel le había indicado (10:8).",
+        "en_otros_textos": [
+          "1 Samuel 10:8",
+          "1 Samuel 11:15",
+          "Levítico 3:1"
+        ],
+        "buscar": [
+          "ofrendas de paz",
+          "sacrificios pacíficos"
+        ]
+      },
+      {
+        "palabra": "Locamente has hecho",
+        "referencia": "1 Samuel 13:13",
+        "original": "נִסְכָּלְתָּ",
+        "transliteracion": "niskalta",
+        "strong": "H5528",
+        "idioma": "hebreo",
+        "raiz": "סָכַל (sakal), «ser necio, actuar como tonto»",
+        "significado_literal": "«Has actuado como un necio», «has hecho una tontería».",
+        "explicacion": "No quiere decir que Saúl estuviera loco, sino que actuó sin sensatez. Y Samuel explica enseguida en qué consistió esa necedad: «no guardaste el mandamiento de Jehová tu Dios». En la Biblia, la necedad muchas veces no es falta de inteligencia, sino no hacer caso a Dios. David usa esta misma palabra para confesar su pecado: «yo he hecho muy neciamente» (2 Samuel 24:10), y el propio Saúl la usa después para hablar de sí mismo: «yo he hecho neciamente» (1 Samuel 26:21).",
+        "en_otros_textos": [
+          "2 Samuel 24:10",
+          "1 Samuel 26:21",
+          "2 Samuel 15:31"
+        ],
+        "buscar": [
+          "Locamente has hecho"
+        ]
+      },
+      {
+        "palabra": "Un varón conforme a su corazón",
+        "referencia": "1 Samuel 13:14",
+        "original": "אִישׁ כִּלְבָבוֹ",
+        "transliteracion": "ish kilvavo",
+        "strong": "H3824",
+        "idioma": "hebreo",
+        "raiz": "לֵבָב (levav), «corazón»",
+        "significado_literal": "«Un hombre según su corazón», es decir, según el corazón de Jehová.",
+        "explicacion": "En hebreo el corazón no es solo el lugar de los sentimientos: incluye la mente, la voluntad y las decisiones. La frase no dice que ese hombre fuera perfecto, sino que sería alguien de acuerdo con lo que Dios quiere. Aquí todavía no se dice su nombre; más adelante se sabe que es David, y Dios mismo dice que él «mira el corazón» (1 Samuel 16:7). Pablo cita esta frase en Hechos 13:22.",
+        "en_otros_textos": [
+          "1 Samuel 16:7",
+          "1 Samuel 2:35"
+        ],
+        "buscar": [
+          "varón conforme a su corazón",
+          "varón según su corazón"
+        ]
+      },
+      {
+        "palabra": "Pim",
+        "referencia": "1 Samuel 13:21",
+        "original": "פִים",
+        "transliteracion": "pim",
+        "strong": "H6310",
+        "idioma": "hebreo",
+        "raiz": "Palabra que solo aparece aquí en la Biblia hebrea",
+        "significado_literal": "Un peso, equivalente a unos dos tercios de un siclo (alrededor de 7.6 gramos de plata).",
+        "explicacion": "Durante siglos no se supo qué quería decir esta palabra; por eso algunas traducciones antiguas la entendieron de otra manera. En el siglo XX los arqueólogos encontraron pesas pequeñas de piedra con la inscripción «pim», y así se confirmó que era una medida de peso usada como precio. Era lo que los filisteos cobraban por afilar las herramientas de los israelitas. Nota: el texto hebreo etiquetado asigna a פִים el número H6310, que en el diccionario de Strong corresponde a פֶּה (peh), «boca»; los diccionarios modernos tratan «pim» como una palabra aparte.",
+        "en_otros_textos": [],
+        "buscar": [
+          "pim"
+        ]
       }
     ]
   }
