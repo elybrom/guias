@@ -1,6 +1,6 @@
 /* Devocionales PWA */
 const PREFIX = "eli-devocionales-";
-const VERSION = PREFIX + "v4-20261230-2";
+const VERSION = PREFIX + "v5-20261231-1";
 const BASE = new URL("./", self.registration.scope);
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "atlas.json"];
 
@@ -27,7 +27,8 @@ self.addEventListener("activate", event => {
     for (const k of old) {
       const prev = await caches.open(k);
       for (const req of await prev.keys()) {
-        if ((req.url.includes("/biblia/rv1909/") || req.url.includes("/biblia/strong/")) || req.url.split("?")[0].endsWith("/diarios.json")) {
+        // No conservar textos bíblicos anteriores: ahora usan ortografía actualizada.
+        if ((req.url.includes("/biblia/rv1909/") && req.url.includes("?v=20261231")) || req.url.includes("/biblia/strong/") || req.url.split("?")[0].endsWith("/diarios.json")) {
           if (!(await cache.match(req))) {
             const res = await prev.match(req);
             if (res) await cache.put(req, res);
