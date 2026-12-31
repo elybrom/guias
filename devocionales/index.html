@@ -508,6 +508,17 @@ figcaption .bref{text-decoration-style:dotted}
 .bv.speaking{background:linear-gradient(90deg,var(--ama),#fff4c9);box-shadow:0 0 0 2px var(--ama2)}
 .bv .vempty{font-style:italic;color:var(--cafe2);font-size:.95rem}
 .bib-chap-h{font-family:var(--fd);font-weight:700;color:var(--cafe);font-size:1.35rem;margin:14px 0 6px}
+.bib-sec-h{margin:14px 0 4px;font-family:var(--fd);font-style:italic;font-size:.98rem;font-weight:700;color:var(--cafe2);letter-spacing:.01em}
+.rv60-card{position:relative;margin:14px 0 18px;padding:18px 15px 15px;background:linear-gradient(165deg,#fffaf2,#fceef2);border:1.5px dashed var(--rosa2);border-radius:16px 8px 16px 8px;box-shadow:var(--shadow-soft)}
+.rv60-card .tape{top:-10px;left:18px}
+.rv60-card h3{font-family:var(--fd);font-size:1.25rem;color:var(--cafe);margin:2px 0 6px}
+.rv60-card p{margin:.35em 0;font-size:.94rem;color:var(--ink)}
+.rv60-form{display:flex;flex-direction:column;gap:9px;margin-top:10px}
+.rv60-input-wrap{display:flex;gap:6px;align-items:stretch}
+.rv60-input-wrap input{flex:1;min-width:0;font:inherit;font-size:1rem;padding:10px 12px;border-radius:12px;border:1.5px solid var(--cafe3);background:#fff;color:var(--ink)}
+.rv60-eye{flex:0 0 auto;min-width:44px;border-radius:12px;border:1.5px solid var(--cafe3);background:#fffdf8;color:var(--cafe);font-size:1.08rem;cursor:pointer}
+.rv60-err{margin:2px 0 0;color:#a63434;font-weight:700;font-size:.9rem;min-height:1.1em}
+.rv60-status{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 .bib-end{height:1px}
 .bib-loading{padding:18px 6px;color:var(--cafe2);font-family:var(--fh);font-size:1.3rem}
 .suggest{margin:12px 0 4px;background:var(--rosita);border-radius:14px;padding:12px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;animation:fadein .4s ease both}
@@ -3811,6 +3822,22 @@ button:disabled.hl-small,.hl-list-play button:disabled{opacity:.5}
     } else if (act === "cal-prev") { calMonth = shiftMonth(calMonth || todayMX().slice(0, 7), -1); calSel = null; render(); return; }
     else if (act === "cal-next") { calMonth = shiftMonth(calMonth || todayMX().slice(0, 7), 1); calSel = null; render(); return; }
     else if (act === "cal-day") { var cd = t.getAttribute("data-date"); calSel = calSel === cd ? null : cd; var y0 = window.pageYOffset; render(); window.scrollTo(0, y0); return; }
+    else if (act === "rv60-eye") {
+      var wrap = t.closest(".rv60-input-wrap");
+      var inp = wrap ? wrap.querySelector("input") : null;
+      if (inp) {
+        var show = inp.type === "password";
+        inp.type = show ? "text" : "password";
+        t.textContent = show ? "🙈" : "👁️";
+        t.setAttribute("aria-label", show ? "Ocultar contraseña" : "Mostrar contraseña");
+        t.title = show ? "Ocultar contraseña" : "Mostrar contraseña";
+      }
+      return;
+    }
+    else if (act === "rv60-lock") {
+      lockRVR1960();
+      return;
+    }
     else if (act === "av-copy") {
       var code = JSON.stringify(exportObj());
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code).then(function () { ioMsg("Código copiado ✅ Guárdalo en tus notas."); }, function () { var ta = $("#av-import"); if (ta) { ta.value = code; ta.select(); } ioMsg("Copia el código del cuadro de abajo."); });
@@ -4089,6 +4116,190 @@ function findRefs(text, ctxBook) {
     bibleCache = {}; biblePending = {};
     hlClose(); ttsStop(true); render();
   }
+
+  /* ——— Biblia privada Reina-Valera 1960 (cifrada con contraseña) ——— */
+  var rv1909Source = bibleSource;
+  var RVR60_BASE = "biblia/rvr1960/";
+  var RVR60_LABEL = "Reina-Valera 1960 · © Sociedades Bíblicas en América Latina, 1960; renovado © Sociedades Bíblicas Unidas, 1988 · copia personal";
+  var RVR60_SHORT = "Reina-Valera 1960";
+  var RVR60_CHECK = "RVR1960-OK-ELI-v1";
+  var RVR60_IDB_NAME = "eli-biblia-1960";
+  var RVR60_IDB_STORE = "keys";
+  var RVR60_LS_FALLBACK = "devocionales.rvr1960.key.v1";
+  var rv60Unlocked = false;
+  var rv60Key = null;
+  var rv60IndexPromise = null;
+
+  function rv60B64ToBytes(b64) {
+    var bin = atob(b64);
+    var out = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  function rv60BytesToB64(bytes) {
+    var s = "";
+    for (var i = 0; i < bytes.length; i++) s += String.fromCharCode(bytes[i]);
+    return btoa(s);
+  }
+  function rv60IdbOpen() {
+    return new Promise(function (resolve, reject) {
+      if (!window.indexedDB) return reject(new Error("Sin IndexedDB"));
+      var req = indexedDB.open(RVR60_IDB_NAME, 1);
+      req.onupgradeneeded = function () {
+        var db = req.result;
+        if (!db.objectStoreNames.contains(RVR60_IDB_STORE)) db.createObjectStore(RVR60_IDB_STORE);
+      };
+      req.onsuccess = function () { resolve(req.result); };
+      req.onerror = function () { reject(req.error || new Error("Error IndexedDB")); };
+    });
+  }
+  function rv60SaveKey(cryptoKey, rawBits) {
+    return rv60IdbOpen().then(function (db) {
+      return new Promise(function (resolve, reject) {
+        var tx = db.transaction(RVR60_IDB_STORE, "readwrite");
+        tx.objectStore(RVR60_IDB_STORE).put(cryptoKey, "aes-key");
+        tx.oncomplete = function () { db.close(); try { localStorage.removeItem(RVR60_LS_FALLBACK); } catch (e) {} resolve(); };
+        tx.onerror = function () { db.close(); reject(tx.error || new Error("Error guardando llave")); };
+      });
+    }).catch(function () {
+      try { localStorage.setItem(RVR60_LS_FALLBACK, rv60BytesToB64(new Uint8Array(rawBits))); } catch (e) {}
+    });
+  }
+  function rv60LoadKey() {
+    if (!window.crypto || !crypto.subtle) return Promise.resolve(null);
+    return rv60IdbOpen().then(function (db) {
+      return new Promise(function (resolve, reject) {
+        var tx = db.transaction(RVR60_IDB_STORE, "readonly");
+        var req = tx.objectStore(RVR60_IDB_STORE).get("aes-key");
+        req.onsuccess = function () { db.close(); resolve(req.result || null); };
+        req.onerror = function () { db.close(); reject(req.error); };
+      });
+    }).catch(function () { return null; }).then(function (key) {
+      if (key) return key;
+      var rawB64 = null;
+      try { rawB64 = localStorage.getItem(RVR60_LS_FALLBACK); } catch (e) {}
+      if (!rawB64) return null;
+      try {
+        var bytes = rv60B64ToBytes(rawB64);
+        return crypto.subtle.importKey("raw", bytes, { name: "AES-GCM" }, false, ["decrypt"]);
+      } catch (e) { return null; }
+    });
+  }
+  function rv60ClearKey() {
+    try { localStorage.removeItem(RVR60_LS_FALLBACK); } catch (e) {}
+    return rv60IdbOpen().then(function (db) {
+      return new Promise(function (resolve) {
+        var tx = db.transaction(RVR60_IDB_STORE, "readwrite");
+        tx.objectStore(RVR60_IDB_STORE).delete("aes-key");
+        tx.oncomplete = tx.onerror = function () { db.close(); resolve(); };
+      });
+    }).catch(function () {});
+  }
+  function rv60DecryptText(ivB64, ctB64, key) {
+    var iv = rv60B64ToBytes(ivB64);
+    var ct = rv60B64ToBytes(ctB64);
+    return crypto.subtle.decrypt({ name: "AES-GCM", iv: iv }, key, ct).then(function (buf) {
+      return new TextDecoder("utf-8").decode(buf);
+    });
+  }
+  function rv60LoadIndex(noStore) {
+    if (!noStore && rv60IndexPromise) return rv60IndexPromise;
+    var p = fetch(RVR60_BASE + "index.json", { cache: noStore ? "no-store" : "default" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); });
+    if (!noStore) rv60IndexPromise = p;
+    return p;
+  }
+  function rv60MakeSource(key) {
+    return {
+      id: "rvr1960",
+      label: RVR60_LABEL,
+      short: RVR60_SHORT,
+      loadBook: function (slug) {
+        return fetch(RVR60_BASE + slug + ".enc.json", { cache: "default" })
+          .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+          .then(function (enc) { return rv60DecryptText(enc.iv, enc.ct, key); })
+          .then(function (txt) { return JSON.parse(txt); })
+          .catch(function (err) {
+            if (err && err.name === "OperationError") { lockRVR1960(); }
+            throw err;
+          });
+      }
+    };
+  }
+  function unlockRVR1960(password) {
+    if (!window.crypto || !crypto.subtle) {
+      return Promise.reject(new Error("Tu navegador necesita HTTPS para desbloquear la Biblia 1960."));
+    }
+    if (!password) {
+      return Promise.reject(new Error("Escribe tu contraseña primero."));
+    }
+    return rv60LoadIndex(true).then(function (idx) {
+      var enc = new TextEncoder();
+      var salt = rv60B64ToBytes(idx.salt);
+      var iters = Number(idx.iterations) || 310000;
+      return crypto.subtle.importKey("raw", enc.encode(password), "PBKDF2", false, ["deriveBits"])
+        .then(function (baseKey) {
+          return crypto.subtle.deriveBits({ name: "PBKDF2", salt: salt, iterations: iters, hash: "SHA-256" }, baseKey, 256);
+        })
+        .then(function (rawBits) {
+          return crypto.subtle.importKey("raw", rawBits, { name: "AES-GCM" }, false, ["decrypt"])
+            .then(function (cryptoKey) {
+              return rv60DecryptText(idx.check.iv, idx.check.ct, cryptoKey)
+                .then(function (plain) {
+                  if (plain !== RVR60_CHECK) throw new Error("Contraseña incorrecta. Revisa las letras y vuelve a intentarlo.");
+                  return rv60SaveKey(cryptoKey, rawBits).then(function () {
+                    new Uint8Array(rawBits).fill(0);
+                    rv60Key = cryptoKey;
+                    rv60Unlocked = true;
+                    setBibleSource(rv60MakeSource(cryptoKey));
+                  });
+                }, function () {
+                  new Uint8Array(rawBits).fill(0);
+                  throw new Error("Contraseña incorrecta. Revisa las letras y vuelve a intentarlo.");
+                });
+            });
+        });
+    });
+  }
+  function lockRVR1960() {
+    rv60Unlocked = false;
+    rv60Key = null;
+    rv60ClearKey();
+    setBibleSource(rv1909Source);
+  }
+  function restoreRVR1960() {
+    return rv60LoadKey().then(function (key) {
+      if (!key) return false;
+      rv60Key = key;
+      rv60Unlocked = true;
+      setBibleSource(rv60MakeSource(key));
+      return true;
+    }).catch(function () { return false; });
+  }
+  function rv60CardHTML(opts) {
+    opts = opts || {};
+    if (rv60Unlocked) {
+      if (!opts.inAvance) return "";
+      return '<div class="section-h"><h3>Tu Biblia 1960</h3></div>' +
+        '<section class="rv60-card"><span class="tape pink"></span>' +
+        '<div class="rv60-status"><div><h3>🔓 Tu Biblia 1960 está activa</h3>' +
+        '<p class="muted">Estás leyendo y escuchando la Reina-Valera 1960 en este celular.</p></div>' +
+        '<button type="button" class="btn" data-act="rv60-lock">Cerrar Biblia 1960 en este celular</button></div></section>';
+    }
+    var h = (opts.inAvance ? '<div class="section-h"><h3>Tu Biblia 1960</h3></div>' : '') +
+      '<section class="rv60-card" aria-label="Desbloquear Reina-Valera 1960"><span class="tape pink"></span>' +
+      '<h3>🔒 Tu Biblia 1960</h3>' +
+      '<p>Escribe tu contraseña una sola vez para leer y escuchar la Biblia completa en <b>Reina-Valera 1960</b> en este celular. Mientras tanto ves la Reina-Valera 1909.</p>' +
+      '<form class="rv60-form" data-rv60-form>' +
+      '<div class="rv60-input-wrap">' +
+      '<input type="password" name="rv60pass" autocomplete="current-password" placeholder="Tu contraseña" aria-label="Contraseña de Tu Biblia 1960" required>' +
+      '<button type="button" class="rv60-eye" data-act="rv60-eye" aria-label="Mostrar contraseña" title="Mostrar contraseña">👁️</button>' +
+      '</div>' +
+      '<div class="actions" style="margin:0"><button type="submit" class="btn btn-pri" data-rv60-submit>Desbloquear Biblia 1960</button></div>' +
+      '<p class="rv60-err" data-rv60-err role="alert" aria-live="polite"></p>' +
+      '</form></section>';
+    return h;
+  }
   function loadBook(slug) {
     if (bibleCache[slug]) return Promise.resolve(bibleCache[slug]);
     if (biblePending[slug]) return biblePending[slug];
@@ -4237,7 +4448,11 @@ function findRefs(text, ctxBook) {
       var vs = chapterArray(slug, ch);
       if (!vs) { h += '<p class="muted">No encontré ' + esc(bookNameOf(slug)) + " " + ch + ".</p>"; return; }
       if (chapters.length > 1) h += '<div class="bib-chap-h">' + esc(bookNameOf(slug)) + " " + ch + "</div>";
-      vs.forEach(function (t, i) { h += verseHTMLBib(slug, ch, i + 1, t); });
+      var secH = b.titulos && b.titulos[String(ch)] ? b.titulos[String(ch)] : null;
+      vs.forEach(function (t, i) {
+        if (secH && secH[String(i + 1)]) h += '<div class="bib-sec-h">' + esc(secH[String(i + 1)]) + "</div>";
+        h += verseHTMLBib(slug, ch, i + 1, t);
+      });
     });
     return h + "</div>";
   }
@@ -4265,6 +4480,7 @@ function findRefs(text, ctxBook) {
     h += '<div class="bib-head"><h2>' + (opts.free ? esc(label) : "Lee el capítulo") + "</h2></div>";
     h += '<p class="kicker" style="margin:0">' + esc(label) + "</p>";
     h += '<div><span class="bib-label">Texto completo: ' + esc(bibleVersionLabel()) + '</span></div>';
+    h += rv60CardHTML();
     h += timeInfoHTML(key);
     h += playerHTML(key);
     h += autoToggleHTML(key);
@@ -4685,9 +4901,15 @@ function findRefs(text, ctxBook) {
   /* ——— marcar palabras dentro del texto del capítulo ——— */
   function palNeedles(p) {
     var arr = [];
-    if (Array.isArray(p.buscar)) arr = p.buscar.slice();
-    else if (typeof p.buscar === "string") arr = [p.buscar];
-    arr.push(p.palabra);
+    if (bibleSource && bibleSource.id === "rvr1960") {
+      if (p.palabra) arr.push(p.palabra);
+      if (Array.isArray(p.buscar)) arr = arr.concat(p.buscar);
+      else if (typeof p.buscar === "string") arr.push(p.buscar);
+    } else {
+      if (Array.isArray(p.buscar)) arr = p.buscar.slice();
+      else if (typeof p.buscar === "string") arr = [p.buscar];
+      arr.push(p.palabra);
+    }
     return arr.filter(Boolean);
   }
   function palFindIn(text, needle) {
@@ -5187,6 +5409,7 @@ function findRefs(text, ctxBook) {
       });
       html += "</section>";
     }
+    html += rv60CardHTML({ inAvance: true });
     html += '<div class="section-h"><h3>Guardar mi avance</h3></div><section class="torn io-box">';
     html += '<p class="muted" style="font-size:.92rem">Tu avance, tus subrayados y tus notas de versículos se guardan solo en este teléfono o navegador. Si cambias de teléfono, exporta un código o un archivo e impórtalo en el nuevo.</p>';
     html += '<div class="actions"><button type="button" class="btn btn-pri" data-act="av-copy">Copiar código</button><button type="button" class="btn" data-act="av-download">Descargar archivo</button></div>';
@@ -6859,7 +7082,26 @@ function findRefs(text, ctxBook) {
         }, 160);
       }
     });
+    document.body.addEventListener("submit", function (e) {
+      var form = e.target && e.target.closest ? e.target.closest("[data-rv60-form]") : null;
+      if (!form) return;
+      e.preventDefault();
+      var inp = form.querySelector('input[name="rv60pass"]');
+      var btn = form.querySelector("[data-rv60-submit]");
+      var errEl = form.querySelector("[data-rv60-err]");
+      var pw = inp ? inp.value : "";
+      if (errEl) errEl.textContent = "";
+      if (btn) { btn.disabled = true; btn.textContent = "Verificando contraseña…"; }
+      unlockRVR1960(pw).then(function () {
+        if (inp) inp.value = "";
+      }, function (err) {
+        if (btn) { btn.disabled = false; btn.textContent = "Desbloquear Biblia 1960"; }
+        if (errEl) errEl.textContent = (err && err.message) ? err.message : "No se pudo desbloquear. Intenta de nuevo.";
+        if (inp) { inp.focus(); inp.select(); }
+      });
+    });
     if (!location.hash) location.hash = "#/hoy";
+    restoreRVR1960();
     render();
     if (!S.welcomed) document.body.insertAdjacentHTML("beforeend", welcomeHTML());
     fetch("atlas.json?t=" + Date.now(), { cache: "no-store" })

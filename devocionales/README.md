@@ -246,3 +246,14 @@ Tipografías: Fraunces, Cormorant Garamond, Caveat y Outfit (Google Fonts). Movi
 - **Mis subrayados** (#/subrayados) guarda las marcas por libro, capítulo y versículo en devocionales.subrayados.v1. Se incluyen al exportar e importar el avance.
 - El texto completo se obtiene con getChapter(libro, capítulo), que devuelve los versículos y la etiqueta de versión; loadChapter lo carga si hace falta. setBibleSource permite conectar otra fuente. La Reina-Valera 1909 original se conserva en biblia/rv1909-original/.
 - Para regenerar y verificar la ortografía, desde la raíz del repositorio: python3 tools/normalizar_rv1909.py. Para solo verificar: python3 tools/normalizar_rv1909.py --check.
+
+## Biblia Reina-Valera 1960 cifrada (copia privada)
+
+- El texto completo de la **Reina-Valera 1960** se guarda **cifrado** en `biblia/rvr1960/<libro>.enc.json` (más `biblia/rvr1960/index.json` con la sal, las iteraciones y un bloque de verificación). Nunca debe subirse en texto plano al repositorio público.
+- Cifrado: **PBKDF2-SHA256** (sal aleatoria de 16 bytes, 310,000 iteraciones) → **AES-256-GCM** (IV aleatorio de 12 bytes por archivo).
+- Al escribir su contraseña una vez en la tarjeta «🔒 Tu Biblia 1960», la app deriva la llave con WebCrypto, valida el bloque de verificación y guarda solo la llave derivada en el dispositivo (IndexedDB como `CryptoKey` no extraíble, con respaldo en `localStorage` si IndexedDB no está disponible; nunca guarda la contraseña). Los libros se descifran bajo demanda y se mantienen solo en memoria. Mientras esté bloqueada, la app usa la Reina-Valera 1909.
+- El Service Worker puede cachear los archivos cifrados (`biblia/rvr1960/`), nunca texto plano.
+- **Rutina diaria:** no debe modificar `biblia/rvr1960/` ni guardar texto completo de la RVR1960 en texto plano dentro del repositorio.
+- **Cómo regenerar** (fuera del repositorio, usando la variable de entorno `DEVO_RVR1960_PASS`):
+  - Recolectar: `python3 /workspace/rvr1960-private/fetch_rvr1960.py`
+  - Validar y cifrar: `python3 /workspace/rvr1960-private/validate_and_encrypt.py --encrypt`

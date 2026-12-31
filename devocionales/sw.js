@@ -1,6 +1,6 @@
 /* Devocionales PWA */
 const PREFIX = "eli-devocionales-";
-const VERSION = PREFIX + "v5-20261231-1";
+const VERSION = PREFIX + "v6-20261231-rvr1960";
 const BASE = new URL("./", self.registration.scope);
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "atlas.json"];
 
@@ -28,7 +28,7 @@ self.addEventListener("activate", event => {
       const prev = await caches.open(k);
       for (const req of await prev.keys()) {
         // No conservar textos bíblicos anteriores: ahora usan ortografía actualizada.
-        if ((req.url.includes("/biblia/rv1909/") && req.url.includes("?v=20261231")) || req.url.includes("/biblia/strong/") || req.url.split("?")[0].endsWith("/diarios.json")) {
+        if ((req.url.includes("/biblia/rv1909/") && req.url.includes("?v=20261231")) || req.url.includes("/biblia/rvr1960/") || req.url.includes("/biblia/strong/") || req.url.split("?")[0].endsWith("/diarios.json")) {
           if (!(await cache.match(req))) {
             const res = await prev.match(req);
             if (res) await cache.put(req, res);
@@ -102,7 +102,7 @@ self.addEventListener("fetch", event => {
   if (u.pathname.endsWith("/sw.js")) return;
 
   const rel = u.pathname.slice(BASE.pathname.length);
-  if (rel.startsWith("biblia/rv1909/") || rel.startsWith("biblia/strong/") || rel.startsWith("img/") || rel.startsWith("icons/")) {
+  if (rel.startsWith("biblia/rv1909/") || rel.startsWith("biblia/rvr1960/") || rel.startsWith("biblia/strong/") || rel.startsWith("img/") || rel.startsWith("icons/")) {
     event.respondWith(cacheFirst(req, event));
     return;
   }
